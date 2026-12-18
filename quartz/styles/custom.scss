@@ -1,0 +1,92 @@
+// Reading comfort for The Inclusion Slipbox.
+// Based on dyslexia-friendly guidance: larger text, 1.5x+ line spacing,
+// a little extra letter and word spacing, short lines, no pure black on pure white.
+
+:root {
+  --slipbox-text-size: 1.15rem;
+}
+
+body {
+  font-size: var(--slipbox-text-size);
+  letter-spacing: 0.02em;
+  word-spacing: 0.08em;
+}
+
+article {
+  line-height: 1.75;
+  max-width: 70ch;
+
+  p,
+  li {
+    margin-bottom: 0.9em;
+  }
+
+  // Italics are harder to read: show emphasis as weight instead.
+  em {
+    font-style: normal;
+    font-weight: 600;
+  }
+
+  // Links always underlined, so they never depend on colour alone.
+  a.internal,
+  a.external {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  h1,
+  h2,
+  h3 {
+    line-height: 1.35;
+    margin-top: 1.6em;
+  }
+
+  // Tables: a little more room in each cell.
+  table td,
+  table th {
+    padding: 0.5rem 0.75rem;
+    line-height: 1.5;
+  }
+}
+
+// "In short" summary callouts stand out a little more.
+.callout[data-callout="summary"] {
+  font-size: 1.05em;
+}
+
+// Collapsible "Read the full note" sections, so a page opens short and expands on demand.
+article details {
+  margin: 0.4em 0;
+
+  > summary {
+    cursor: pointer;
+    list-style: none;
+    padding: 0.5em 0;
+    font-weight: 600;
+    color: var(--secondary);
+    display: flex;
+    align-items: center;
+    gap: 0.55em;
+
+    &::-webkit-details-marker { display: none; }
+
+    // Notion / Docs style disclosure triangle that rotates open.
+    &::before {
+      content: "";
+      width: 0;
+      height: 0;
+      border-left: 7px solid currentColor;
+      border-top: 5px solid transparent;
+      border-bottom: 5px solid transparent;
+      transition: transform 0.15s ease;
+      flex: 0 0 auto;
+    }
+
+    &:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+  }
+
+  &[open] > summary {
+    margin-bottom: 0.2em;
+    &::before { transform: rotate(90deg); }
+  }
+}

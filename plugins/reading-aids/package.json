@@ -1,0 +1,18 @@
+{
+  "name": "reading-aids",
+  "version": "1.0.0",
+  "description": "A small Reading menu for The Inclusion Slipbox: line highlight and warm or cool page tint, remembered per reader.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": "./dist/index.js" },
+  "scripts": { "build": "node -e \"process.exit(0)\"" },
+  "license": "MIT",
+  "files": ["dist"],
+  "quartz": {
+    "name": "reading-aids",
+    "displayName": "Reading aids",
+    "category": "transformer",
+    "quartzVersion": ">=5.0.0"
+  }
+}

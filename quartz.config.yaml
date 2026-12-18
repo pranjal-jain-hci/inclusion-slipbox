@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jackyzha0/quartz/v5/quartz/plugins/quartz-plugins.schema.json
+# Settings for The Inclusion Slipbox. Quartz defaults apply to anything not listed here.
+extends: default
+configuration:
+  pageTitle: The Inclusion Slipbox
+  pageTitleSuffix: " | Who gets online?"
+  locale: en-GB
+  baseUrl: pranjal-jain-hci.github.io/inclusion-slipbox
+  analytics: null
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+  theme:
+    fontOrigin: googleFonts
+    cdnCaching: true
+    typography:
+      header: Lexend
+      body: Atkinson Hyperlegible
+      code: IBM Plex Mono
+    colors:
+      # Light mode: dark grey text on a cream page, no pure black or white.
+      lightMode:
+        light: "#fbf7ee"
+        lightgray: "#e8e1d3"
+        gray: "#6b6458"
+        darkgray: "#3a3631"
+        dark: "#2b2925"
+        secondary: "#1d5a8a"
+        tertiary: "#6a4fa3"
+        highlight: "rgba(29, 90, 138, 0.10)"
+        textHighlight: "#ffe58f99"
+      # Dark mode: warm light text on a soft dark page.
+      darkMode:
+        light: "#1f1d1a"
+        lightgray: "#3a3630"
+        gray: "#9a9184"
+        darkgray: "#e3dccd"
+        dark: "#f1ebdd"
+        secondary: "#8cc0ec"
+        tertiary: "#c2aef0"
+        highlight: "rgba(140, 192, 236, 0.12)"
+        textHighlight: "#b38f0088"
+plugins:
+  - source: "@quartz-community/tag-list"
+    enabled: true
+    layout:
+      position: beforeBody
+      priority: 30
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        GitHub: https://github.com/pranjal-jain-hci/inclusion-slipbox
+        "Content licence (CC BY 4.0)": https://creativecommons.org/licenses/by/4.0/
+  # GitHub Pages sets the address itself, so no CNAME file is needed.
+  - source: "@quartz-community/cname"
+    enabled: false
+  # Show tags once, as chips under the title, and hide the long properties box.
+  - source: "@quartz-community/note-properties"
+    enabled: true
+    options:
+      includeAll: false
+      includedProperties:
+        - description
+        - tags
+        - aliases
+      excludedProperties: []
+      hidePropertiesView: true
+  - source: ./plugins/reading-aids
+    enabled: true
