@@ -5,37 +5,21 @@ type: map
 ---
 
 > [!summary] In short
-> The Inclusion Slipbox is an open research notebook on digital inclusion. We collect evidence as small linked notes, find patterns, and ask what policy should do next.
+> An open research notebook on digital inclusion. We collect evidence as small linked notes, then ask what policy should do next.
+
+## What do you want to do?
+
+### [[How to make a note]]
+Three steps. Start here if you are new.
+
+### [[Research synthesis December 2026]]
+What we have found so far, in one page.
+
+### [[Everything in the slipbox]]
+Every map, reading list and data source.
+
+---
 
 Networks now reach almost everyone. The question has moved on: **who can get what they need online, safely, with or without help?**
 
-We start with the UK and Wales, then Italy and India, and compare the Global North and the Global South.
-
-## Start here
-
-- New to the system? Read [[Start here]].
-- Want the main findings? Read [[Research synthesis December 2026]].
-
-## Explore by question
-
-| Question | Map |
-| --- | --- |
-| What problems exist? | [[Problems map]] |
-| What is happening? | [[What is happening map]] |
-| What more needs to happen? | [[What needs to happen map]] |
-
-## Explore by place
-
-- [[UK and Wales map]]
-- [[Italy map]]
-- [[India map]]
-- [[Global North and South map]]
-
-## Explore the evidence
-
-- [[UK reading list]]
-- [[Data sources map]]
-- [[Codebook]]
-
-> [!note] We are building in the open
-> This site grows a little every week. Many notes are stubs. Editors: Pranjal, Fabio and Nervo.
+We start with the UK and Wales, then Italy and India. Many notes are still stubs. Editors: Pranjal, Fabio and Nervo.

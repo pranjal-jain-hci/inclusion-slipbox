@@ -1,6 +1,6 @@
 ---
-title: Start here
+title: The method
 ---
 
 > [!summary] In short
-> How The Inclusion Slipbox works and how to add to it.
+> How to write notes here, plus the background behind the method.
