@@ -6,9 +6,6 @@ cssclasses:
   - doors
 ---
 
-> [!summary] In short
-> An open research notebook on digital inclusion. We collect evidence as small linked notes, then ask what policy should do next.
-
 ## What do you want to do?
 
 ### [[How to make a note]]

@@ -121,3 +121,15 @@ article.doors .el-h3 + .el-p {
     color: var(--darkgray);
   }
 }
+
+// Purpose line under the site title in the sidebar
+.page-title::after {
+  content: "An open research notebook on digital inclusion: who gets online, who does not, and what policy should do about it.";
+  display: block;
+  margin-top: 0.45rem;
+  font-family: var(--bodyFont);
+  font-size: 0.78rem;
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--gray);
+}
