@@ -5,3 +5,5 @@ public/
 content/.obsidian/workspace*.json
 content/private/*
 !content/private/README.md
+quartz.lock.json
+.quartz/
