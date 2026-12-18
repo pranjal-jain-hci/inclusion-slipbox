@@ -2,6 +2,8 @@
 title: Who gets online?
 id: 202612172100
 type: map
+cssclasses:
+  - doors
 ---
 
 > [!summary] In short
