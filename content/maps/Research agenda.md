@@ -87,6 +87,10 @@ RQ2 and RQ5 are the ones with a direct route into policy. If household-level cap
 
 The soil, in the terms of the tree on [[The MDLS framework]], is improved by RQ5. The rest is finding out what the soil is actually made of.
 
+## Has anyone done this elsewhere
+
+No. Seven countries were checked, and none measures supported or proxy use against a threshold standard at household level. India comes closest by separating device ownership from internet use, which makes shared access visible. See [[What other countries do]].
+
 ## Honest limits
 
 None of this is funded, and none of it has ethics approval. These are questions, not a programme.

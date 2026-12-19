@@ -17,6 +17,7 @@ tags:
 ## Where we are going
 
 - [[Research agenda]] the hypothesis and the five questions
+- [[What other countries do]] what Wales can adopt from seven other places
 
 ## By question
 

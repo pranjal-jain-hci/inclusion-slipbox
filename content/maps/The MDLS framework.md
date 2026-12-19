@@ -98,6 +98,8 @@ For households with children, digital safety came out as a key component, which 
 
 What the picture is for is the question at the bottom of it: how do you improve the soil? Four of the five answers are somebody else's to act on. The fifth is ours, and it is set out in [[Research agenda]].
 
+Other countries have tried some of these answers already. See [[What other countries do]].
+
 ## Where we go from here
 
 Use MDLS as the baseline. For each of the three components, ask what the UK and Welsh evidence actually measures, and record what it does not.
