@@ -34,6 +34,9 @@ That is a decision with a reason, which is the whole point of [[Decisions so far
 
 ![[how-we-organise.svg]]
 
+> [!warning] This diagram is ours
+> The lineage along the top and the CODE row are our arrangement. CODE and its four step names are Tiago Forte's, set out in his book. The mapping of those four steps onto our note types, and everything in the box at the bottom, is ours. Forte does not describe his method this way, and this is not a figure from his book.
+
 ## The loop, in words
 
 Capture. One source gets one literature note, saying what it measured, what it found, and where to find it. See [[The four note types]].

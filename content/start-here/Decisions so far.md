@@ -31,6 +31,7 @@ The rule: when we decide something, it gets a row here the same day. A decision 
 | 11 | Who can edit | The three of us. No outside pull requests | Decided |
 | 12 | Policy anchors in the footer | UK plan, Welsh policy and delivery, Senedd and Lords scrutiny | Decided |
 | 13 | References | Nothing is asserted without a reference. A claim with no source is a fault to fix | Decided |
+| 15 | Diagrams of other people's frameworks | Label them as our interpretation, say which parts are theirs and which are ours, and point to their publication for the citable version | Decided |
 | 14 | Provocations | Questions we cannot yet answer are written down as questions, marked as such, and kept separate from claims. See [[Why we ask who gets online]] | Decided |
 
 ## Design decisions
@@ -53,7 +54,9 @@ These exist because Pranjal reads this site every day, and because a notebook no
 
 ## Still open
 
-- Whether the two MDLS definitions differ on purpose, and what it means that the 2025 one drops the word support
+- Whether the two MDLS definitions really differ, or whether we misread a quotation. See [[The MDLS framework]]
+- Whether the MDLS reports contain an official framework figure we should defer to
+- Which institution led the MDLS research, from the reports' own author lists
 - Whether to publish a short public summary separate from the working notes
 - How to test the Swansea contrast in [[Why we ask who gets online]] against small area data
 

@@ -25,17 +25,28 @@ The version for households with children reads:
 
 > A minimum digital standard of living includes, but is more than, having accessible internet, adequate equipment, and the skills, knowledge and support people need.
 
-The 2025 report, which widens the work to UK households generally, states it slightly differently:
+The wording we have seen quoted from the 2025 work, which widens it to UK households generally, reads:
 
 > A minimum digital standard of living includes having accessible internet, adequate equipment, and the skills and knowledge people need.
 
-The second drops "but is more than" and drops "support". That is not a typo, and it is worth a note of its own: see [[Recording disagreements]].
+We first read that as dropping "but is more than" and dropping "support", and wrote it up as a change in meaning. That was too quick. The MDLS website itself still says the standard goes beyond accessible internet, adequate equipment, and the skills and knowledge people need, which is the same "more than" idea in different words.
+
+So the honest position: we have seen two phrasings, we have not established that the definition changed, and we should not claim it did.
+
+To verify: read both full reports and compare the definitions as printed, not as quoted by others. If there is a real change, it deserves a note under [[Recording disagreements]]. If there is not, this paragraph should be deleted.
 
 ## The framework
 
 ![[mdls-framework.svg]]
 
-The three white and blue boxes across the top are the MDLS contents. The blue ones are where our notes concentrate.
+> [!warning] This diagram is ours, not theirs
+> The MDLS project does not publish an official diagram of its framework. Its own website presents the standard in prose, with no wheel, pyramid or model figure, and does not set the components out as a labelled structure.
+>
+> So the diagram above is our interpretation. The component names in the top row are taken from how the MDLS materials describe the contents of the standard. The arrangement, the household band beneath, and the three blue boxes at the bottom are ours. The blue boxes are not part of MDLS at all: they are where we have decided to work.
+>
+> Do not cite this diagram as the MDLS framework. Cite the reports, linked at the bottom of this page.
+>
+> To verify: whether the full reports contain an official figure that we should defer to instead. Nobody has checked the PDFs page by page yet.
 
 ## What makes it different from a skills score
 
@@ -49,7 +60,11 @@ Household based, which matters because it puts shared and proxy use inside the u
 
 ## How it was built
 
-It borrows the Minimum Income Standard method: deliberative focus groups with members of the public negotiating what is enough. The work was carried out by the Centre for Research in Social Policy at Loughborough with partners, and the evidence base includes a survey of more than 1,500 households, focus groups with professionals, and interviews with families.
+It borrows the Minimum Income Standard method: deliberative focus groups with members of the public negotiating what is enough. The evidence base includes a survey of more than 1,500 households, focus groups with professionals, and interviews with families.
+
+On who did it, we should be careful. The MDLS website gives the University of Liverpool, School of the Arts, as its contact address, and shows Loughborough University, Good Things Foundation, Nominet, the Nuffield Foundation, the Welsh Government, City St George's University of London, and the Scottish Government among partners and funders. The site does not separate who carried out the research from who funded it.
+
+To verify: which institution led the research, from the reports' own author lists, before we attribute it to anyone in writing.
 
 For households with children, digital safety came out as a key component, which is why critical skills sit alongside practical ones rather than underneath them.
 
