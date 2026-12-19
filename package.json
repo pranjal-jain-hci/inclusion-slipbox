@@ -41,6 +41,11 @@
   "dependencies": {
     "@clack/prompts": "^1.8.0",
     "@floating-ui/dom": "^1.7.4",
+    "@fontsource/atkinson-hyperlegible": "^5.3.1",
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/lexend": "^5.3.1",
+    "@fontsource/public-sans": "^5.3.1",
+    "@fontsource/work-sans": "^5.3.1",
     "@myriaddreamin/rehype-typst": "^0.7.0",
     "@napi-rs/simple-git": "1.2.0",
     "@quartz-community/alias-redirects": "^1.0.7",

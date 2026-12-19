@@ -23,7 +23,9 @@ tags:
 ## If you are editing with others
 
 - [[Linking and tagging rules]]
+- [[Recording disagreements]]
 - [[Working together]]
+- [[Setting up Obsidian Git]]
 - [[Decisions so far]]
 
 ## If reading is hard going

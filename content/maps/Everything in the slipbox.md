@@ -20,9 +20,8 @@ tags:
 ## By place
 
 - [[UK and Wales map]]
-- [[Italy map]]
-- [[India map]]
-- [[Global North and South map]]
+
+Parked until the UK and Wales work is further along: [[Italy map]], [[India map]], [[Global North and South map]].
 
 ## The evidence
 
@@ -30,8 +29,13 @@ tags:
 - [[Data sources map]]
 - [[Codebook]]
 
+## The argument
+
+- [[Why we ask who gets online]]
+
 ## The method
 
 - [[About this site]]
 - [[How to make a note]]
+- [[Recording disagreements]]
 - [[More about the method]]

@@ -11,6 +11,9 @@ tags:
 > [!summary] In short
 > The North and South differ in who is left out, not in how exclusion works. We treat North and South as a range by income, not two boxes.
 
+> [!warning] Parked
+> We are working on the UK and Wales only for now. This map is a placeholder so the structure is ready. Nobody is filling it yet.
+
 | | Global North (UK, Italy) | Global South (India) |
 | --- | --- | --- |
 | Main excluded groups | Older, poorer and disabled people, deprived regions | Women, rural people, people with low literacy |

@@ -10,6 +10,9 @@ tags:
 > [!summary] In short
 > Coverage is almost universal, but skills, gender and rural gaps remain large, and some digital welfare systems exclude people.
 
+> [!warning] Parked
+> We are working on the UK and Wales only for now. This map is a placeholder so the structure is ready. Nobody is filling it yet.
+
 ## Key ideas
 
 - [[Coverage is not use]]

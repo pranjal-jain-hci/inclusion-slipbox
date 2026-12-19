@@ -17,17 +17,21 @@ The rule: when we decide something, it gets a row here the same day. A decision 
 | --- | --- | --- | --- |
 | 1 | Platform | Quartz, MIT licence | Decided |
 | 2 | Vault | New vault in the repo `inclusion-slipbox`. Editors: Pranjal, Fabio, Nervo | Decided |
-| 2b | How three people sync edits | Obsidian Git plugin or GitHub Desktop | Open |
+| 2b | How three people sync edits | Obsidian Git plugin. Chosen, not yet set up. See [[Setting up Obsidian Git]] | Decided, not done |
 | 3 | Who the site is for | Researchers first, policy and scrutiny staff second, us third. See [[About this site]] | Decided |
 | 4 | How we differ from existing bodies | They deliver services. We track evidence and compare countries | Decided |
 | 5 | Note method | Zettelkasten, map notes, tag groups, abductive coding | Partly decided |
-| 6 | Scope | UK notes first. Then Italy and India. Global North and South comparison | Partly decided |
+| 5b | Contradictions between sources | Write a note about the disagreement itself, tagged `type/disagreement`. Method: refutational synthesis, Noblit and Hare 1988. See [[Recording disagreements]] | Decided |
+| 6b | Adjacent lenses | Read digital inclusion alongside financial inclusion and health inclusion | Decided |
+| 6 | Scope | UK and Wales only for now. Italy, India and the Global North and South comparison are parked | Decided |
 | 7 | Data sources layer | One note per database, with a gaps section | Decided |
 | 8 | Name | The Inclusion Slipbox, tagline "Who gets online?" | Decided |
-| 9 | Licences | Code: MIT. Our writing: CC BY 4.0 | Decided |
+| 9 | Licences | Code: MIT, because that is the licence Quartz gave us and we must pass it on. Our writing: CC BY 4.0. Two licences because they cover different things, not because they conflict | Decided |
 | 10 | Where it lives | A separate site, linked from Pranjal's personal website | Decided |
 | 11 | Who can edit | The three of us. No outside pull requests | Decided |
 | 12 | Policy anchors in the footer | UK plan, Welsh policy and delivery, Senedd and Lords scrutiny | Decided |
+| 13 | References | Nothing is asserted without a reference. A claim with no source is a fault to fix | Decided |
+| 14 | Provocations | Questions we cannot yet answer are written down as questions, marked as such, and kept separate from claims. See [[Why we ask who gets online]] | Decided |
 
 ## Design decisions
 
@@ -35,7 +39,7 @@ These exist because Pranjal reads this site every day, and because a notebook no
 
 | Choice | What we did | Why |
 | --- | --- | --- |
-| Typeface | Atkinson Hyperlegible for everything | Designed by the Braille Institute so that letters which usually blur into each other, like capital I, lowercase l and 1, stay distinct. One typeface across headings and body, because switching between two adds work for no gain |
+| Typeface | Atkinson Hyperlegible for everything. Under review | Designed by the Braille Institute so that letters which usually blur into each other, like capital I, lowercase l and 1, stay distinct. One typeface, because switching between two adds work for no gain. Pranjal finds it too plain for the project's character, so a specimen of five faces is being compared |
 | Text size and spacing | Larger base size, line height 1.75, extra letter and word spacing | The strongest evidence for easier reading is spacing and size, not a special font |
 | Line length | Capped at 70 characters | Long lines make the eye lose its place on the return sweep |
 | Page colour | Dark grey text on cream, not black on white | Full contrast glares and makes letters swim |
@@ -47,8 +51,9 @@ These exist because Pranjal reads this site every day, and because a notebook no
 
 ## Still open
 
-- How the three of us sync edits without standing on each other
-- Whether Italy and India get their own reading lists or sit inside the UK one
+- Which typeface the site settles on
+- Whether to self-host the fonts instead of loading them from Google, so the site works on restricted networks and sends nothing to a third party
 - Whether to publish a short public summary separate from the working notes
+- How to test the Swansea contrast in [[Why we ask who gets online]] against small area data
 
 Next: [[Glossary]]

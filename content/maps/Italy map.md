@@ -10,6 +10,9 @@ tags:
 > [!summary] In short
 > A high-income country with low basic digital skills, a large gap for older people, and a South that lags behind the North.
 
+> [!warning] Parked
+> We are working on the UK and Wales only for now. This map is a placeholder so the structure is ready. Nobody is filling it yet.
+
 ## Key ideas
 
 - [[Skills gaps persist after access]]
