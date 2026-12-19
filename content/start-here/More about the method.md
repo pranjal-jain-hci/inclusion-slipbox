@@ -12,6 +12,7 @@ tags:
 ## If you want to know why we do it this way
 
 - [[What is Zettelkasten]]
+- [[How we organise, and where it comes from]]
 - [[The four note types]]
 - [[How our system fits together]]
 

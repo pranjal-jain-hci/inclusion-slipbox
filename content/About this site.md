@@ -21,7 +21,7 @@ So we read each source once and write down what it says in a short note, with a 
 
 ## The rule on references
 
-Nothing on this site is asserted without a reference. Every claim either links to a source note, which links to the original document, or it links to the original directly. If a note makes a claim with no reference, that is a fault to fix, not a style choice.
+Nothing on this site is asserted without a reference. Every claim either links to a source note, which links to the original document, or it links to the original directly. If a note makes a claim with no reference, that is a fault to fix, not a style choice. Everything we have read is listed in [[References]].
 
 ## What we look at
 
@@ -83,7 +83,9 @@ Want the findings? [[Research synthesis December 2026]].
 
 Want one idea? Every note opens with a line called In short. Read that, and open the fold only if you want the detail.
 
-Want the sources? [[UK reading list]] has all 35, with links to the originals.
+Want the sources? [[References]] groups all 35 by theme, and each links to the original.
+
+Want the baseline we build on? [[The MDLS framework]].
 
 ## Can you use it, or join?
 
