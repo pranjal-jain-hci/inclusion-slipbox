@@ -12,11 +12,11 @@ configuration:
     - templates
     - .obsidian
   theme:
-    fontOrigin: googleFonts
+    fontOrigin: local
     cdnCaching: true
     typography:
-      header: Atkinson Hyperlegible
-      body: Atkinson Hyperlegible
+      header: Lexend
+      body: Lexend
       code: IBM Plex Mono
     colors:
       # Light mode: dark grey text on a cream page, no pure black or white.

@@ -39,7 +39,9 @@ These exist because Pranjal reads this site every day, and because a notebook no
 
 | Choice | What we did | Why |
 | --- | --- | --- |
-| Typeface | Atkinson Hyperlegible for everything. Under review | Designed by the Braille Institute so that letters which usually blur into each other, like capital I, lowercase l and 1, stay distinct. One typeface, because switching between two adds work for no gain. Pranjal finds it too plain for the project's character, so a specimen of five faces is being compared |
+| Typeface, prose | Lexend | Drawn to improve reading proficiency, open and warm. Shobhika, the IIT Bombay font, was the other candidate and was ruled out because its Latin is built on PT Serif, and we do not want serifs |
+| Typeface, furniture | IBM Plex Mono on tags, dates, breadcrumbs, callout labels and the footer. Never on prose | A slipbox is index cards, and the typewriter face says so. It stays off prose because equal letter widths distort word shapes and slow reading |
+| Where fonts load from | Self-hosted in the repository, not Google Fonts | No reader request goes to a third party, the site works on restricted networks, and there is no fallback to a serif when the font cannot load. Relevant for a site about digital inclusion |
 | Text size and spacing | Larger base size, line height 1.75, extra letter and word spacing | The strongest evidence for easier reading is spacing and size, not a special font |
 | Line length | Capped at 70 characters | Long lines make the eye lose its place on the return sweep |
 | Page colour | Dark grey text on cream, not black on white | Full contrast glares and makes letters swim |
@@ -51,8 +53,7 @@ These exist because Pranjal reads this site every day, and because a notebook no
 
 ## Still open
 
-- Which typeface the site settles on
-- Whether to self-host the fonts instead of loading them from Google, so the site works on restricted networks and sends nothing to a third party
+- Whether the two MDLS definitions differ on purpose, and what it means that the 2025 one drops the word support
 - Whether to publish a short public summary separate from the working notes
 - How to test the Swansea contrast in [[Why we ask who gets online]] against small area data
 

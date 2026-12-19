@@ -133,3 +133,78 @@ article.doors .el-h3 + .el-p {
   line-height: 1.55;
   color: var(--gray);
 }
+
+// Self-hosted fonts. No request leaves the reader's browser for a third party,
+// the site works on restricted networks, and there is no serif fallback flash.
+@font-face {
+  font-family: "Lexend";
+  src: url("static/fonts/lexend-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lexend";
+  src: url("static/fonts/lexend-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("static/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("static/fonts/ibm-plex-mono-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+// Index card furniture is set in the typewriter face: the labels, dates, tags
+// and breadcrumbs that sit around a note. Prose is never set in it, because
+// equal letter widths distort word shapes and slow reading down.
+%furniture {
+  font-family: var(--codeFont);
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.content-meta {
+  @extend %furniture;
+  font-size: 0.82rem;
+  text-transform: lowercase;
+}
+
+.tag-link {
+  @extend %furniture;
+  font-size: 0.78rem;
+}
+
+.breadcrumb-container {
+  @extend %furniture;
+  font-size: 0.82rem;
+}
+
+// The callout label only. The sentence inside stays in the reading face.
+.callout-title .callout-title-inner {
+  @extend %furniture;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+footer {
+  @extend %furniture;
+  font-size: 0.78rem;
+}
+
+// The purpose line under the site title is furniture too, but it is a sentence,
+// so it keeps the reading face and only loses the heading weight.
+.page-title::after {
+  font-family: var(--bodyFont);
+}
