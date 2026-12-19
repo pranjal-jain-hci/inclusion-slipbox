@@ -25,28 +25,45 @@ The version for households with children reads:
 
 > A minimum digital standard of living includes, but is more than, having accessible internet, adequate equipment, and the skills, knowledge and support people need.
 
-The wording we have seen quoted from the 2025 work, which widens it to UK households generally, reads:
+The 2025 report, which widens the work to UK households generally, prints it in section 1.1 as a minimum digital standard of living including having accessible internet, adequate equipment, and the skills and knowledge that people need. It then adds: it is about being able to communicate, connect, and engage with opportunities safely and with confidence.
 
-> A minimum digital standard of living includes having accessible internet, adequate equipment, and the skills and knowledge people need.
+Two things changed, and we have now checked both against the printed report rather than against quotations.
 
-We first read that as dropping "but is more than" and dropping "support", and wrote it up as a change in meaning. That was too quick. The MDLS website itself still says the standard goes beyond accessible internet, adequate equipment, and the skills and knowledge people need, which is the same "more than" idea in different words.
+The "but is more than" clause is gone from the sentence itself, but the idea survives in the sentence that follows, which is about being able to communicate, connect and engage safely and with confidence. So the standard still claims to be more than its parts.
 
-So the honest position: we have seen two phrasings, we have not established that the definition changed, and we should not claim it did.
+The word "support" is genuinely gone from the headline definition. The version for households with children asked for the skills, knowledge and support people need. The 2025 version asks for the skills and knowledge. Whoever helps you is no longer named in the definition.
 
-To verify: read both full reports and compare the definitions as printed, not as quoted by others. If there is a real change, it deserves a note under [[Recording disagreements]]. If there is not, this paragraph should be deleted.
+That second one is worth a note of its own, because the person who helps is exactly who disappears from statistics as well. See [[Proxy and shared use is invisible in statistics]] and [[Recording disagreements]].
 
 ## The framework
 
-![[mdls-framework.svg]]
+### What is in it
 
-> [!warning] This diagram is ours, not theirs
-> The MDLS project does not publish an official diagram of its framework. Its own website presents the standard in prose, with no wheel, pyramid or model figure, and does not set the components out as a labelled structure.
+![[mdls-contents.svg]]
+
+> [!note] Redrawn, not invented
+> The grouping, the wording and the items above are the report's own, taken from its Tables 1 to 3. We have laid them out as a picture because the report contains no diagram of any kind.
 >
-> So the diagram above is our interpretation. The component names in the top row are taken from how the MDLS materials describe the contents of the standard. The arrangement, the household band beneath, and the three blue boxes at the bottom are ours. The blue boxes are not part of MDLS at all: they are where we have decided to work.
+> Cite the report, not this drawing.
+
+The report presents the contents thematically, as a core set of goods, services, knowledge and skills relevant across households. Note that internet connection is its own section, separate from digital goods and services. We had this wrong in an earlier version of this page, which merged the two.
+
+Functional skills are grouped as getting set up, doing tasks and activities online, and managing and maintaining devices and connection. Critical skills cover managing security, evaluating information seen online, evaluating what to share online, and thinking about digital wellbeing. The report's own summary is that functional skills cover practical input and useful outputs, while critical skills cover digital safety and wellbeing.
+
+### What the UK can measure of it
+
+![[mdls-evidence-gaps.svg]]
+
+> [!warning] This one is ours
+> The four groups are the report's. Everything else above is our judgement: which datasets speak to which component, how well, and where the holes are. The MDLS project has not said any of this.
 >
-> Do not cite this diagram as the MDLS framework. Cite the reports, linked at the bottom of this page.
->
-> To verify: whether the full reports contain an official figure that we should defer to instead. Nobody has checked the PDFs page by page yet.
+> We think it is defensible and we expect to be argued with. If you disagree with a rating, that is a disagreement worth a note of its own. See [[Recording disagreements]].
+
+The shape of it matters more than any single rating. Connection is measured well, skills are measured partially, and the critical skills that the standard treats as equal in weight are barely measured at all against this framework.
+
+That is not an accident. Connection is countable from the supply side without asking anyone anything, and the rest is not.
+
+Underneath all four sits a mismatch we keep running into. MDLS defines a household standard. Most UK sources measure individuals, and [[UK-33 Digital Exclusion Risk Index (DERI)]] measures small areas. Nothing in the list measures the unit that MDLS actually defines.
 
 ## What makes it different from a skills score
 
@@ -62,9 +79,7 @@ Household based, which matters because it puts shared and proxy use inside the u
 
 It borrows the Minimum Income Standard method: deliberative focus groups with members of the public negotiating what is enough. The evidence base includes a survey of more than 1,500 households, focus groups with professionals, and interviews with families.
 
-On who did it, we should be careful. The MDLS website gives the University of Liverpool, School of the Arts, as its contact address, and shows Loughborough University, Good Things Foundation, Nominet, the Nuffield Foundation, the Welsh Government, City St George's University of London, and the Scottish Government among partners and funders. The site does not separate who carried out the research from who funded it.
-
-To verify: which institution led the research, from the reports' own author lists, before we attribute it to anyone in writing.
+The 2025 report is by Katherine Hill, Chloe Blackwell, Eleanor Balchin, Emma Stone and Simeon Yates. It records ethical clearance from Loughborough University's ethics committee and funding from the Nuffield Foundation. The MDLS website gives the University of Liverpool, School of the Arts, as its contact address, and lists Loughborough University, Good Things Foundation, Nominet, the Nuffield Foundation, the Welsh Government, City St George's University of London and the Scottish Government among partners and funders.
 
 For households with children, digital safety came out as a key component, which is why critical skills sit alongside practical ones rather than underneath them.
 

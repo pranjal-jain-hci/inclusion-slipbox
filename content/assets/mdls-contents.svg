@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 840 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four groups of the Minimum Digital Living Standard and the items within each, redrawn from the 2025 report tables">
+  <style>
+    .ttl { font: 700 17px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2b2925; }
+    .sub { font: 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #6b6458; }
+    .hd  { font: 700 14px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d5a8a; }
+    .it  { font: 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2b2925; }
+    .cap { font: 12px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #6b6458; }
+    .col { fill: #ffffff; stroke: #c9bfa9; stroke-width: 1.5; }
+    .hbar{ fill: #e3eef6; }
+    .band{ fill: #efe8d8; stroke: #c9bfa9; stroke-width: 1.5; }
+    .num { font: 700 12px system-ui, sans-serif; fill: #1d5a8a; }
+  </style>
+  <rect x="0" y="0" width="840" height="500" fill="#fbf7ee"/>
+  <text x="20" y="28" class="ttl">What is in the Minimum Digital Living Standard</text>
+  <text x="20" y="48" class="sub">A household needs all four groups. Missing any one puts the household below the standard.</text>
+
+  <rect x="20"  y="64" width="192" height="300" rx="10" class="col"/>
+  <rect x="20"  y="64" width="192" height="46"  rx="10" class="hbar"/>
+  <rect x="20"  y="96" width="192" height="14"  class="hbar"/>
+  <text x="34" y="83" class="hd">Digital goods</text>
+  <text x="34" y="101" class="hd">and services</text>
+  <text x="34" y="134" class="it">Mobile phone</text>
+  <text x="34" y="158" class="it">Landline</text>
+  <text x="34" y="182" class="it">Large-screen device</text>
+  <text x="34" y="206" class="it">Television and viewing</text>
+  <text x="34" y="230" class="it">Gaming</text>
+  <text x="34" y="254" class="it">Headphones</text>
+  <text x="34" y="290" class="cap">Table 1 in the report</text>
+
+  <rect x="228" y="64" width="192" height="300" rx="10" class="col"/>
+  <rect x="228" y="64" width="192" height="46"  rx="10" class="hbar"/>
+  <rect x="228" y="96" width="192" height="14"  class="hbar"/>
+  <text x="242" y="83" class="hd">Internet</text>
+  <text x="242" y="101" class="hd">connection</text>
+  <text x="242" y="134" class="it">Home broadband</text>
+  <text x="242" y="158" class="it">Mobile data</text>
+  <text x="242" y="200" class="cap">A separate section in</text>
+  <text x="242" y="218" class="cap">the report, not part of</text>
+  <text x="242" y="236" class="cap">goods and services</text>
+
+  <rect x="436" y="64" width="192" height="300" rx="10" class="col"/>
+  <rect x="436" y="64" width="192" height="46"  rx="10" class="hbar"/>
+  <rect x="436" y="96" width="192" height="14"  class="hbar"/>
+  <text x="450" y="83" class="hd">Functional</text>
+  <text x="450" y="101" class="hd">knowledge and skills</text>
+  <text x="450" y="134" class="it">Getting set up</text>
+  <text x="450" y="166" class="it">Doing tasks and</text>
+  <text x="450" y="184" class="it">activities online</text>
+  <text x="450" y="216" class="it">Managing and</text>
+  <text x="450" y="234" class="it">maintaining devices</text>
+  <text x="450" y="252" class="it">and connection</text>
+  <text x="450" y="290" class="cap">Table 2. Practical input</text>
+  <text x="450" y="308" class="cap">and useful outputs</text>
+
+  <rect x="644" y="64" width="176" height="300" rx="10" class="col"/>
+  <rect x="644" y="64" width="176" height="46"  rx="10" class="hbar"/>
+  <rect x="644" y="96" width="176" height="14"  class="hbar"/>
+  <text x="658" y="83" class="hd">Critical</text>
+  <text x="658" y="101" class="hd">knowledge and skills</text>
+  <text x="658" y="134" class="it">Managing security</text>
+  <text x="658" y="166" class="it">Evaluating information</text>
+  <text x="658" y="184" class="it">seen online</text>
+  <text x="658" y="216" class="it">Evaluating what to</text>
+  <text x="658" y="234" class="it">share online</text>
+  <text x="658" y="266" class="it">Thinking about</text>
+  <text x="658" y="284" class="it">digital wellbeing</text>
+  <text x="658" y="320" class="cap">Table 3. Digital safety</text>
+  <text x="658" y="338" class="cap">and wellbeing</text>
+
+  <text x="213" y="222" class="num">+</text>
+  <text x="421" y="222" class="num">+</text>
+  <text x="629" y="222" class="num">+</text>
+
+  <rect x="20" y="380" width="800" height="54" rx="10" class="band"/>
+  <text x="34" y="404" class="hd">Measured per household, not per person</text>
+  <text x="34" y="424" class="sub">So sharing one device, or one person doing another's banking, sits inside the unit rather than being hidden by it.</text>
+
+  <text x="20" y="462" class="cap">Redrawn from Tables 1 to 3 of A Minimum Digital Living Standard for UK Households, 2025. The grouping and wording are the report's.</text>
+  <text x="20" y="480" class="cap">The report itself contains no diagram. Hill, Blackwell, Balchin, Stone and Yates. Funded by the Nuffield Foundation.</text>
+</svg>

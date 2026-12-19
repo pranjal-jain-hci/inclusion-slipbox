@@ -54,9 +54,8 @@ These exist because Pranjal reads this site every day, and because a notebook no
 
 ## Still open
 
-- Whether the two MDLS definitions really differ, or whether we misread a quotation. See [[The MDLS framework]]
-- Whether the MDLS reports contain an official framework figure we should defer to
-- Which institution led the MDLS research, from the reports' own author lists
+- Whether anyone disagrees with our coverage ratings in [[The MDLS framework]], which are judgements and not measurements
+- Why the word support was dropped from the 2025 MDLS definition, and whether that was deliberate
 - Whether to publish a short public summary separate from the working notes
 - How to test the Swansea contrast in [[Why we ask who gets online]] against small area data
 

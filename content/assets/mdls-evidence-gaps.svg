@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 840 580" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Our mapping of which UK datasets can measure each part of the Minimum Digital Living Standard, showing strong coverage of connection and weak coverage of critical skills">
+  <style>
+    .ttl { font: 700 17px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2b2925; }
+    .sub { font: 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #6b6458; }
+    .hd  { font: 700 14px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d5a8a; }
+    .it  { font: 12.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2b2925; }
+    .cap { font: 12px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #6b6458; }
+    .lv  { font: 700 13px system-ui, sans-serif; fill: #2b2925; }
+    .col { fill: #ffffff; stroke: #c9bfa9; stroke-width: 1.5; }
+    .band{ fill: #efe8d8; stroke: #c9bfa9; stroke-width: 1.5; }
+    .gapbox { fill: #f6ecd9; stroke: #b8892a; stroke-width: 1.5; }
+  </style>
+  <rect x="0" y="0" width="840" height="580" fill="#fbf7ee"/>
+  <text x="20" y="28" class="ttl">What UK data can actually see, and what it cannot</text>
+  <text x="20" y="48" class="sub">The same four groups. The bar shows how well existing UK sources measure each one.</text>
+  <text x="20" y="66" class="sub">This mapping is our judgement, not the report's.</text>
+
+  <rect x="20"  y="82" width="192" height="330" rx="10" class="col"/>
+  <text x="34" y="106" class="hd">Digital goods</text>
+  <text x="34" y="124" class="hd">and services</text>
+  <rect x="34" y="136" width="164" height="9" rx="4.5" fill="#e8e1d3"/>
+  <rect x="34" y="136" width="98"  height="9" rx="4.5" fill="#1d5a8a" opacity="0.75"/>
+  <text x="34" y="164" class="lv">Partial</text>
+  <text x="34" y="190" class="it">Ofcom exclusion data</text>
+  <text x="34" y="210" class="it">ONS household access</text>
+  <text x="34" y="230" class="it">Media Use and Attitudes</text>
+  <text x="34" y="266" class="cap">Devices are counted, but</text>
+  <text x="34" y="284" class="cap">not as the MDLS basket.</text>
+  <text x="34" y="302" class="cap">Nobody asks about</text>
+  <text x="34" y="320" class="cap">headphones or gaming</text>
+  <text x="34" y="338" class="cap">as a need.</text>
+
+  <rect x="228" y="82" width="192" height="330" rx="10" class="col"/>
+  <text x="242" y="106" class="hd">Internet</text>
+  <text x="242" y="124" class="hd">connection</text>
+  <rect x="242" y="136" width="164" height="9" rx="4.5" fill="#e8e1d3"/>
+  <rect x="242" y="136" width="156" height="9" rx="4.5" fill="#1d5a8a"/>
+  <text x="242" y="164" class="lv">Strong</text>
+  <text x="242" y="190" class="it">Connected Nations</text>
+  <text x="242" y="210" class="it">ONS internet users</text>
+  <text x="242" y="230" class="it">National Survey for Wales</text>
+  <text x="242" y="250" class="it">Ofcom data poverty</text>
+  <text x="242" y="286" class="cap">The best measured part</text>
+  <text x="242" y="304" class="cap">by a distance, and the</text>
+  <text x="242" y="322" class="cap">one policy most often</text>
+  <text x="242" y="340" class="cap">mistakes for the whole.</text>
+
+  <rect x="436" y="82" width="192" height="330" rx="10" class="col"/>
+  <text x="450" y="106" class="hd">Functional</text>
+  <text x="450" y="124" class="hd">knowledge and skills</text>
+  <rect x="450" y="136" width="164" height="9" rx="4.5" fill="#e8e1d3"/>
+  <rect x="450" y="136" width="82"  height="9" rx="4.5" fill="#1d5a8a" opacity="0.6"/>
+  <text x="450" y="164" class="lv">Partial</text>
+  <text x="450" y="190" class="it">Essential Digital Skills</text>
+  <text x="450" y="210" class="it">Consumer Digital Index</text>
+  <text x="450" y="230" class="it">DWP customer research</text>
+  <text x="450" y="266" class="cap">Essential Digital Skills</text>
+  <text x="450" y="284" class="cap">covers doing tasks, but</text>
+  <text x="450" y="302" class="cap">maps poorly onto getting</text>
+  <text x="450" y="320" class="cap">set up and maintaining.</text>
+
+  <rect x="644" y="82" width="176" height="330" rx="10" class="col"/>
+  <text x="658" y="106" class="hd">Critical</text>
+  <text x="658" y="124" class="hd">knowledge and skills</text>
+  <rect x="658" y="136" width="148" height="9" rx="4.5" fill="#e8e1d3"/>
+  <rect x="658" y="136" width="34"  height="9" rx="4.5" fill="#1d5a8a" opacity="0.45"/>
+  <text x="658" y="164" class="lv">Weak</text>
+  <text x="658" y="190" class="it">Media Use and Attitudes</text>
+  <text x="658" y="210" class="it">touches some of it</text>
+  <text x="658" y="246" class="cap">No UK source measures</text>
+  <text x="658" y="264" class="cap">evaluating what to share,</text>
+  <text x="658" y="282" class="cap">or digital wellbeing, at</text>
+  <text x="658" y="300" class="cap">population scale against</text>
+  <text x="658" y="318" class="cap">this framework.</text>
+  <text x="658" y="348" class="cap">This is the hole.</text>
+
+  <rect x="20" y="428" width="800" height="72" rx="10" class="band"/>
+  <text x="34" y="452" class="hd">A mismatch underneath all four</text>
+  <text x="34" y="472" class="sub">MDLS is a household standard. Most UK sources measure individuals, and DERI measures</text>
+  <text x="34" y="490" class="sub">small areas. Nothing in the list measures the unit that MDLS actually defines.</text>
+
+  <text x="20" y="532" class="cap">Our mapping, December 2026, against the four groups in the 2025 MDLS report. Coverage judgements are ours and open to challenge.</text>
+  <text x="20" y="550" class="cap">Sources named are the ten data source notes in this slipbox. Not a finding of the MDLS project.</text>
+</svg>
