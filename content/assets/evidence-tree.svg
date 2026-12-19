@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 880 760" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The evidence base drawn as a tree: four branches for the MDLS components, roots for the datasets that feed them, soil for the measurement infrastructure. The critical skills branch is bare because no dataset feeds it.">
+  <style>
+    .ttl { font: 700 17px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2b2925; }
+    .sub { font: 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #6b6458; }
+    .hd  { font: 700 13.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d5a8a; }
+    .lb  { font: 12.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2b2925; }
+    .cap { font: 11.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #6b6458; }
+    .bare{ font: 700 12.5px system-ui, sans-serif; fill: #a8521f; }
+    .wood{ fill: none; stroke: #8a6a4a; stroke-linecap: round; }
+  </style>
+  <rect x="0" y="0" width="880" height="760" fill="#fbf7ee"/>
+  <text x="20" y="28" class="ttl">The evidence base as a tree</text>
+  <text x="20" y="48" class="sub">Policy grows on the branches. Branches are fed by roots, which are the datasets.</text>
+  <text x="20" y="66" class="sub">Roots draw on the soil, which is who funds and runs measurement.</text>
+
+  <rect x="20" y="430" width="470" height="78" fill="#e9dcc3"/>
+  <rect x="20" y="430" width="470" height="4" fill="#c9bfa9"/>
+
+  <path class="wood" stroke-width="26" d="M250 432 L250 300"/>
+  <path class="wood" stroke-width="13" d="M250 312 C 212 284, 156 270, 118 248"/>
+  <path class="wood" stroke-width="13" d="M250 320 C 230 276, 214 232, 200 190"/>
+  <path class="wood" stroke-width="13" d="M250 320 C 270 276, 288 234, 302 194"/>
+  <path class="wood" stroke-width="10" d="M250 310 C 300 286, 350 272, 388 256"/>
+  <path class="wood" stroke-width="4"  d="M388 256 L 412 246 M388 256 L 406 270 M396 259 L 402 240"/>
+
+  <circle cx="112" cy="236" r="36" fill="#7f9a72" opacity=".9"/>
+  <circle cx="92"  cy="256" r="23" fill="#7f9a72" opacity=".8"/>
+  <circle cx="136" cy="257" r="21" fill="#7f9a72" opacity=".8"/>
+  <text x="42" y="312" class="hd">Connection</text>
+  <text x="42" y="328" class="cap">Full canopy.</text>
+  <text x="42" y="342" class="cap">Policy can be</text>
+  <text x="42" y="356" class="cap">made here.</text>
+
+  <circle cx="196" cy="172" r="29" fill="#7f9a72" opacity=".75"/>
+  <circle cx="179" cy="190" r="16" fill="#7f9a72" opacity=".6"/>
+  <text x="130" y="116" class="hd">Goods and services</text>
+  <text x="130" y="132" class="cap">Thinner. Devices are counted,</text>
+  <text x="130" y="146" class="cap">but not the MDLS basket.</text>
+
+  <circle cx="306" cy="176" r="25" fill="#7f9a72" opacity=".6"/>
+  <circle cx="323" cy="193" r="13" fill="#7f9a72" opacity=".45"/>
+  <text x="330" y="128" class="hd">Functional skills</text>
+  <text x="330" y="144" class="cap">Partial. Essential Digital</text>
+  <text x="330" y="158" class="cap">Skills covers some of it.</text>
+
+  <text x="372" y="300" class="bare">Critical skills</text>
+  <text x="372" y="316" class="cap">Bare. Nothing grows</text>
+  <text x="372" y="330" class="cap">here because nothing</text>
+  <text x="372" y="344" class="cap">feeds it.</text>
+
+  <path class="wood" stroke-width="12" opacity=".85" d="M244 436 C 212 462, 170 474, 140 486"/>
+  <path class="wood" stroke-width="7"  opacity=".85" d="M250 436 C 248 462, 244 480, 238 498"/>
+  <path class="wood" stroke-width="5"  opacity=".85" d="M256 436 C 288 460, 316 472, 338 482"/>
+  <path class="wood" stroke-width="1.6" opacity=".9" stroke-dasharray="4 5" d="M262 436 C 304 450, 346 456, 384 460"/>
+  <text x="392" y="464" class="bare">No root</text>
+
+  <text x="34" y="534" class="hd">The soil: who funds and runs measurement</text>
+  <text x="34" y="552" class="cap">Survey budgets, sampling frames, the unit of analysis, and whether anyone is obliged</text>
+  <text x="34" y="568" class="cap">to measure this at all. Thin soil grows thin roots.</text>
+
+  <text x="34" y="600" class="hd">The roots, thickest first</text>
+  <rect x="34" y="612" width="30" height="8" rx="4" fill="#8a6a4a" opacity=".85"/>
+  <text x="76" y="620" class="lb">Connected Nations, ONS internet users, National Survey for Wales</text>
+  <rect x="34" y="636" width="22" height="6" rx="3" fill="#8a6a4a" opacity=".85"/>
+  <text x="76" y="643" class="lb">Ofcom exclusion data, ONS household access</text>
+  <rect x="34" y="660" width="16" height="5" rx="2.5" fill="#8a6a4a" opacity=".85"/>
+  <text x="76" y="666" class="lb">Essential Digital Skills, Consumer Digital Index, DWP research</text>
+  <rect x="34" y="684" width="16" height="2" rx="1" fill="#a8521f"/>
+  <text x="76" y="689" class="lb">Nothing, for critical skills and digital wellbeing</text>
+
+  <rect x="516" y="86" width="344" height="200" rx="10" fill="#ffffff" stroke="#c9bfa9" stroke-width="1.5"/>
+  <text x="532" y="112" class="hd">Reading the tree</text>
+  <text x="532" y="136" class="lb">Canopy</text>
+  <text x="532" y="152" class="cap">Policy you can make with confidence.</text>
+  <text x="532" y="176" class="lb">Branch</text>
+  <text x="532" y="192" class="cap">One of the four parts of the standard.</text>
+  <text x="532" y="216" class="lb">Root</text>
+  <text x="532" y="232" class="cap">A dataset. Thickness is how much it carries.</text>
+  <text x="532" y="256" class="lb">Soil</text>
+  <text x="532" y="272" class="cap">The infrastructure that makes data exist.</text>
+
+  <rect x="516" y="302" width="344" height="252" rx="10" fill="#f6ecd9" stroke="#b8892a" stroke-width="1.5"/>
+  <text x="532" y="328" class="hd">How to improve the soil</text>
+  <text x="532" y="352" class="cap">Fund measurement at the household level, which is</text>
+  <text x="532" y="368" class="cap">the unit the standard is written in.</text>
+  <text x="532" y="392" class="cap">Put critical skills and digital wellbeing into an</text>
+  <text x="532" y="408" class="cap">existing national survey rather than a new one.</text>
+  <text x="532" y="432" class="cap">Measure supported and proxy use directly, so the</text>
+  <text x="532" y="448" class="cap">person who helps stops being invisible.</text>
+  <text x="532" y="472" class="cap">Attach a duty to the standard. Nobody currently has</text>
+  <text x="532" y="488" class="cap">to get a household to the line.</text>
+  <text x="532" y="512" class="cap">Validate the gaps with fieldwork before commissioning</text>
+  <text x="532" y="528" class="cap">a survey that repeats the error.</text>
+
+  <text x="20" y="718" class="cap">A metaphor, not a model. Evidence does not grow by itself, and a tree implies one organism where this is many institutions with competing</text>
+  <text x="20" y="734" class="cap">reasons to measure. Use it for dependency: a branch cannot carry policy if no root feeds it. Branches follow the four groups of the 2025</text>
+  <text x="20" y="750" class="cap">MDLS report. Root thickness and canopy size are our judgement, December 2026.</text>
+</svg>

@@ -14,6 +14,10 @@ tags:
 - [[References]] every source we have read, grouped by theme
 - [[The MDLS framework]] the baseline we build on
 
+## Where we are going
+
+- [[Research agenda]] the hypothesis and the five questions
+
 ## By question
 
 | Question | Map |

@@ -87,6 +87,17 @@ For households with children, digital safety came out as a key component, which 
 
 3.69 million households with children in the UK do not meet the MDLS definition, because they miss one or more of its aspects.
 
+### The same thing as a tree
+
+![[evidence-tree.svg]]
+
+> [!warning] A metaphor, not a model
+> This is the same judgement as the diagram above, drawn as dependency rather than as bars. It shows something the bars cannot: policy sits on branches, branches are fed by roots, and roots draw on soil. A branch with no root under it cannot carry weight, however much anyone wants it to.
+>
+> Treat the metaphor carefully. Evidence does not grow on its own, and a tree implies a single organism where this is a set of institutions with competing reasons to measure or not measure.
+
+What the picture is for is the question at the bottom of it: how do you improve the soil? Four of the five answers are somebody else's to act on. The fifth is ours, and it is set out in [[Research agenda]].
+
 ## Where we go from here
 
 Use MDLS as the baseline. For each of the three components, ask what the UK and Welsh evidence actually measures, and record what it does not.

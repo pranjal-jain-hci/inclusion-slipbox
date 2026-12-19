@@ -90,3 +90,5 @@ We have not shown that fibre investment fails to reach deprived areas. We have s
 We have not shown that AI will worsen exclusion. We have written down the questions we think need answering.
 
 Turning any of these into a claim requires evidence, a source note, and a reference.
+
+The questions we think are worth answering first, with the methods that could answer them, are in [[Research agenda]].
