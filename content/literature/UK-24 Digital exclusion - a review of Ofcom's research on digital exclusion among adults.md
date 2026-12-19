@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Who is digitally excluded, why, and the effect of Covid-19.
 
-**Source:** [Digital exclusion: a review of Ofcom's research on digital exclusion among adults](https://www.ofcom.org.uk/__data/assets/pdf_file/0022/234364/digital-exclusion-review-2022.pdf)  
-**By:** Ofcom  
-**Year:** 2022
+Source: [Digital exclusion: a review of Ofcom's research on digital exclusion among adults](https://www.ofcom.org.uk/__data/assets/pdf_file/0022/234364/digital-exclusion-review-2022.pdf)  
+By: Ofcom  
+Year: 2022
 
 <details>
 <summary>Read the full note</summary>

@@ -32,5 +32,6 @@ tags:
 
 ## The method
 
+- [[About this site]]
 - [[How to make a note]]
 - [[More about the method]]

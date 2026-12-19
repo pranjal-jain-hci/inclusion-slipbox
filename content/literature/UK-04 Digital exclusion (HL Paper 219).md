@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Lords inquiry into digital exclusion and the cost of living. Asked the government for a new strategy.
 
-**Source:** [Digital exclusion (HL Paper 219)](https://dera.ioe.ac.uk/id/eprint/39923/1/digitalexclusion.pdf)  
-**By:** House of Lords Communications and Digital Committee  
-**Year:** 2023
+Source: [Digital exclusion (HL Paper 219)](https://dera.ioe.ac.uk/id/eprint/39923/1/digitalexclusion.pdf)  
+By: House of Lords Communications and Digital Committee  
+Year: 2023
 
 <details>
 <summary>Read the full note</summary>

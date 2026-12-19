@@ -20,9 +20,9 @@ tags:
 > [!summary] In short
 > Yearly report on broadband and mobile coverage, with a report for each nation and data downloads.
 
-**Source:** [Connected Nations 2025](https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-20252)  
-**By:** Ofcom  
-**Year:** 2025
+Source: [Connected Nations 2025](https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-20252)  
+By: Ofcom  
+Year: 2025
 
 <details>
 <summary>Read the full note</summary>

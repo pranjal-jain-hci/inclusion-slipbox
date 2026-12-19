@@ -21,10 +21,10 @@ article {
     margin-bottom: 0.9em;
   }
 
-  // Italics are harder to read: show emphasis as weight instead.
+  // Italics are harder to read: show emphasis as a colour change, not bold.
   em {
     font-style: normal;
-    font-weight: 600;
+    color: var(--secondary);
   }
 
   // Links always underlined, so they never depend on colour alone.

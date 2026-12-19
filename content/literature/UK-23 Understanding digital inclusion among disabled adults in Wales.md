@@ -20,9 +20,9 @@ tags:
 > [!summary] In short
 > Part of the Digital Inclusion for Connection programme. Looks beyond simple internet use.
 
-**Source:** [Understanding digital inclusion among disabled adults in Wales](https://www.gov.uk/government/publications/digital-inclusion-for-connection-digital-inclusion-for-disabled-adults/appendix-understanding-digital-inclusion-among-disabled-adults-in-wales)  
-**By:** PwC for Welsh Government  
-**Year:** 2026
+Source: [Understanding digital inclusion among disabled adults in Wales](https://www.gov.uk/government/publications/digital-inclusion-for-connection-digital-inclusion-for-disabled-adults/appendix-understanding-digital-inclusion-among-disabled-adults-in-wales)  
+By: PwC for Welsh Government  
+Year: 2026
 
 <details>
 <summary>Read the full note</summary>

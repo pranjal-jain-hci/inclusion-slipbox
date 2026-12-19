@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Class and age each predict limited internet use, separately from each other.
 
-**Source:** [Digital media use: differences and inequalities in relation to class and age](https://shura.shu.ac.uk/13080)  
-**By:** Yates, Kirby, Lockley  
-**Year:** 2015
+Source: [Digital media use: differences and inequalities in relation to class and age](https://shura.shu.ac.uk/13080)  
+By: Yates, Kirby, Lockley  
+Year: 2015
 
 <details>
 <summary>Read the full note</summary>

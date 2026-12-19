@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Guide to the main UK datasets on digital inclusion and their gaps.
 
-**Source:** [Digital inclusion: what the main UK datasets tell us](https://www.goodthingsfoundation.org/policy-and-research/research-and-evidence/research-2024/digital-inclusion-datasets)  
-**By:** Good Things Foundation  
-**Year:** 2024
+Source: [Digital inclusion: what the main UK datasets tell us](https://www.goodthingsfoundation.org/policy-and-research/research-and-evidence/research-2024/digital-inclusion-datasets)  
+By: Good Things Foundation  
+Year: 2024
 
 <details>
 <summary>Read the full note</summary>

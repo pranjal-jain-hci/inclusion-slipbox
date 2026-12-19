@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Six missions. Mission 2 covers digital inclusion.
 
-**Source:** [Digital Strategy for Wales](https://www.gov.wales/digital-strategy-wales)  
-**By:** Welsh Government  
-**Year:** 2021
+Source: [Digital Strategy for Wales](https://www.gov.wales/digital-strategy-wales)  
+By: Welsh Government  
+Year: 2021
 
 <details>
 <summary>Read the full note</summary>

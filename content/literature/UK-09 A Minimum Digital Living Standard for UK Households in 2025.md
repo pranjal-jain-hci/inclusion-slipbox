@@ -20,9 +20,9 @@ tags:
 > [!summary] In short
 > A benchmark, agreed with the public, of the devices, connection and skills a household needs.
 
-**Source:** [A Minimum Digital Living Standard for UK Households in 2025](https://www.goodthingsfoundation.org/policy-and-research/research-and-evidence/research-2025/mdls-full-report)  
-**By:** Good Things Foundation and university partners  
-**Year:** 2025
+Source: [A Minimum Digital Living Standard for UK Households in 2025](https://www.goodthingsfoundation.org/policy-and-research/research-and-evidence/research-2025/mdls-full-report)  
+By: Good Things Foundation and university partners  
+Year: 2025
 
 <details>
 <summary>Read the full note</summary>

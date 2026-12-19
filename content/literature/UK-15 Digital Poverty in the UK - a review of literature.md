@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Literature review on who is affected by digital poverty and why.
 
-**Source:** [Digital Poverty in the UK: a review of literature](https://www.thebritishacademy.ac.uk/publications/digital-poverty-in-the-uk-a-review-of-literature/)  
-**By:** Holmes, Karampour, Burgess (British Academy)  
-**Year:** 2022
+Source: [Digital Poverty in the UK: a review of literature](https://www.thebritishacademy.ac.uk/publications/digital-poverty-in-the-uk-a-review-of-literature/)  
+By: Holmes, Karampour, Burgess (British Academy)  
+Year: 2022
 
 <details>
 <summary>Read the full note</summary>

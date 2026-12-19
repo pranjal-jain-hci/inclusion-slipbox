@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Evaluation of the 2019 to 2025 national programme delivered by Cwmpas.
 
-**Source:** [Digital Communities Wales: final evaluation](https://www.gov.wales/digital-communities-wales-digital-confidence-health-and-well-being-final-evaluation-summary-html)  
-**By:** Welsh Government  
-**Year:** 2025
+Source: [Digital Communities Wales: final evaluation](https://www.gov.wales/digital-communities-wales-digital-confidence-health-and-well-being-final-evaluation-summary-html)  
+By: Welsh Government  
+Year: 2025
 
 <details>
 <summary>Read the full note</summary>

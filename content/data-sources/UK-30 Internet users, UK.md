@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Official estimates of internet use by age, sex, disability and region.
 
-**Source:** [Internet users, UK](https://www.ons.gov.uk/businessindustryandtrade/itandinternetindustry/bulletins/internetusers/2020)  
-**By:** Office for National Statistics  
-**Year:** 2021
+Source: [Internet users, UK](https://www.ons.gov.uk/businessindustryandtrade/itandinternetindustry/bulletins/internetusers/2020)  
+By: Office for National Statistics  
+Year: 2021
 
 <details>
 <summary>Read the full note</summary>

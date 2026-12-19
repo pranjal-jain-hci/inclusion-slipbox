@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Review of 644 HCI papers. Finds ageing is mostly framed as a problem for technology to manage.
 
-**Source:** [An Age-Old Problem: examining the discourses of ageing in HCI](https://researchportal.northumbria.ac.uk/en/publications/an-age-old-problem-examining-the-discourses-of-ageing-in-hci-and-/)  
-**By:** Vines, Pritchard, Wright, Olivier, Brittain  
-**Year:** 2015
+Source: [An Age-Old Problem: examining the discourses of ageing in HCI](https://researchportal.northumbria.ac.uk/en/publications/an-age-old-problem-examining-the-discourses-of-ageing-in-hci-and-/)  
+By: Vines, Pritchard, Wright, Olivier, Brittain  
+Year: 2015
 
 <details>
 <summary>Read the full note</summary>

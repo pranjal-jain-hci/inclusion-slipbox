@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Named in Good Things Foundation's dataset guide. Details to check.
 
-**Source:** [Digital Youth Index](https://digitalyouthindex.uk/)  
-**By:** Nominet  
-**Year:** to check
+Source: [Digital Youth Index](https://digitalyouthindex.uk/)  
+By: Nominet  
+Year: to check
 
 <details>
 <summary>Read the full note</summary>

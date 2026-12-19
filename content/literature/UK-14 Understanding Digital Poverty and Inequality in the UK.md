@@ -20,9 +20,9 @@ tags:
 > [!summary] In short
 > Draws on six projects from the social sciences, humanities and arts.
 
-**Source:** [Understanding Digital Poverty and Inequality in the UK](https://britac.ac.uk/publications/understanding-digital-poverty-and-inequality-in-the-uk/)  
-**By:** British Academy  
-**Year:** 2022
+Source: [Understanding Digital Poverty and Inequality in the UK](https://britac.ac.uk/publications/understanding-digital-poverty-and-inequality-in-the-uk/)  
+By: British Academy  
+Year: 2022
 
 <details>
 <summary>Read the full note</summary>

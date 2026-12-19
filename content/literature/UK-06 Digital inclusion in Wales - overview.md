@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > The current Welsh approach: the Digital Inclusion Wales service, the minimum digital living standard, and how inclusion is measured.
 
-**Source:** [Digital inclusion in Wales: overview](https://www.gov.wales/digital-inclusion-overview)  
-**By:** Welsh Government  
-**Year:** 2025
+Source: [Digital inclusion in Wales: overview](https://www.gov.wales/digital-inclusion-overview)  
+By: Welsh Government  
+Year: 2025
 
 <details>
 <summary>Read the full note</summary>

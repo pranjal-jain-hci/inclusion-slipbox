@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Sets out five drivers of digital poverty.
 
-**Source:** [UK Digital Poverty Evidence Review 2022](https://staffblogs.le.ac.uk/socscilibrarians/2022/07/01/digital-poverty-uk/)  
-**By:** Digital Poverty Alliance  
-**Year:** 2022
+Source: [UK Digital Poverty Evidence Review 2022](https://staffblogs.le.ac.uk/socscilibrarians/2022/07/01/digital-poverty-uk/)  
+By: Digital Poverty Alliance  
+Year: 2022
 
 <details>
 <summary>Read the full note</summary>

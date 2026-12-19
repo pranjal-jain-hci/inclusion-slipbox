@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > What about 800 respondents said the government should do next.
 
-**Source:** [Digital Inclusion Action Plan: summary of responses](https://www.gov.uk/government/calls-for-evidence/digital-inclusion-action-plan/outcome/digital-inclusion-action-plan-summary-of-responses-published-17-july-2025)  
-**By:** DSIT, UK Government  
-**Year:** 2025
+Source: [Digital Inclusion Action Plan: summary of responses](https://www.gov.uk/government/calls-for-evidence/digital-inclusion-action-plan/outcome/digital-inclusion-action-plan-summary-of-responses-published-17-july-2025)  
+By: DSIT, UK Government  
+Year: 2025
 
 <details>
 <summary>Read the full note</summary>

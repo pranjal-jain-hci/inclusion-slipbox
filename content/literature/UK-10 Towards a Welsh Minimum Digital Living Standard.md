@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > The Welsh version of the standard. Reports in English and Welsh.
 
-**Source:** [Towards a Welsh Minimum Digital Living Standard](https://www.liverpool.ac.uk/humanities-and-social-sciences/research/research-themes/centre-for-digital-humanities/projects/digital-living-standard/reports)  
-**By:** University of Liverpool for Welsh Government  
-**Year:** to check
+Source: [Towards a Welsh Minimum Digital Living Standard](https://www.liverpool.ac.uk/humanities-and-social-sciences/research/research-themes/centre-for-digital-humanities/projects/digital-living-standard/reports)  
+By: University of Liverpool for Welsh Government  
+Year: to check
 
 <details>
 <summary>Read the full note</summary>

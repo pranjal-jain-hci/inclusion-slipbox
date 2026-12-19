@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Named in Good Things Foundation's dataset guide. Details to check.
 
-**Source:** [Digital skills, channel preferences and access needs of DWP customers](https://www.gov.uk/government/publications/digital-skills-channel-preferences-and-access-needs-dwp-customers)  
-**By:** Department for Work and Pensions  
-**Year:** to check
+Source: [Digital skills, channel preferences and access needs of DWP customers](https://www.gov.uk/government/publications/digital-skills-channel-preferences-and-access-needs-dwp-customers)  
+By: Department for Work and Pensions  
+Year: to check
 
 <details>
 <summary>Read the full note</summary>

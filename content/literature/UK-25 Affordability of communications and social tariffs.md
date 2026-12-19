@@ -20,9 +20,9 @@ tags:
 > [!summary] In short
 > Tracks cheaper broadband tariffs for people on benefits. Most eligible households still do not know they exist.
 
-**Source:** [Affordability of communications and social tariffs](https://www.ofcom.org.uk/phones-and-broadband/saving-money/affordability)  
-**By:** Ofcom  
-**Year:** to check
+Source: [Affordability of communications and social tariffs](https://www.ofcom.org.uk/phones-and-broadband/saving-money/affordability)  
+By: Ofcom  
+Year: to check
 
 <details>
 <summary>Read the full note</summary>

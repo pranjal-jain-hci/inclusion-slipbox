@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > The main measure of digital inclusion in Wales. Runs every year.
 
-**Source:** [National Survey for Wales: internet and media](https://www.gov.wales/node/14062)  
-**By:** Welsh Government  
-**Year:** to check
+Source: [National Survey for Wales: internet and media](https://www.gov.wales/node/14062)  
+By: Welsh Government  
+Year: to check
 
 <details>
 <summary>Read the full note</summary>

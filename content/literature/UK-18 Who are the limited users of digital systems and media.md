@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Groups people by type of use, not only by access and skills.
 
-**Source:** [Who are the limited users of digital systems and media?](https://shura.shu.ac.uk/26626)  
-**By:** Yates, Carmi, Lockley and others  
-**Year:** 2020
+Source: [Who are the limited users of digital systems and media?](https://shura.shu.ac.uk/26626)  
+By: Yates, Carmi, Lockley and others  
+Year: 2020
 
 <details>
 <summary>Read the full note</summary>

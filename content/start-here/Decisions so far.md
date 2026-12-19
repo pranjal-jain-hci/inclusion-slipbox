@@ -7,19 +7,48 @@ tags:
 ---
 
 > [!summary] In short
-> We take one decision at a time and build in small steps.
+> Every choice on this site is written down here, with the reason. One decision at a time. If a choice is not in this list, it has not been made yet.
+
+The rule: when we decide something, it gets a row here the same day. A decision with no recorded reason gets re-argued six months later.
+
+## Project decisions
 
 | # | Decision | What we chose | Status |
 | --- | --- | --- | --- |
 | 1 | Platform | Quartz, MIT licence | Decided |
 | 2 | Vault | New vault in the repo `inclusion-slipbox`. Editors: Pranjal, Fabio, Nervo | Decided |
 | 2b | How three people sync edits | Obsidian Git plugin or GitHub Desktop | Open |
-| 3 | Reading experience | Cream page, larger text, wider spacing, "In short" boxes. Settings panel to come | Partly decided |
-| 4 | Thematic structure | Zettelkasten, map notes, tag groups, abductive coding | Partly decided |
-| 5 | Scope | UK notes first. Evidence from the UK, Italy and India. Global North and South comparison | Partly decided |
-| 6 | Data sources layer | One note per database, with a gaps section | Decided |
-| 7 | Name | The Inclusion Slipbox, tagline "Who gets online?" | Decided |
-| 8 | Licences | Code: MIT. Our writing: CC BY 4.0 | Decided |
-| 9 | Where it lives | A separate site, linked from Pranjal's personal website | Decided |
+| 3 | Who the site is for | Researchers first, policy and scrutiny staff second, us third. See [[About this site]] | Decided |
+| 4 | How we differ from existing bodies | They deliver services. We track evidence and compare countries | Decided |
+| 5 | Note method | Zettelkasten, map notes, tag groups, abductive coding | Partly decided |
+| 6 | Scope | UK notes first. Then Italy and India. Global North and South comparison | Partly decided |
+| 7 | Data sources layer | One note per database, with a gaps section | Decided |
+| 8 | Name | The Inclusion Slipbox, tagline "Who gets online?" | Decided |
+| 9 | Licences | Code: MIT. Our writing: CC BY 4.0 | Decided |
+| 10 | Where it lives | A separate site, linked from Pranjal's personal website | Decided |
+| 11 | Who can edit | The three of us. No outside pull requests | Decided |
+| 12 | Policy anchors in the footer | UK plan, Welsh policy and delivery, Senedd and Lords scrutiny | Decided |
+
+## Design decisions
+
+These exist because Pranjal reads this site every day, and because a notebook nobody wants to open is a notebook nobody writes in.
+
+| Choice | What we did | Why |
+| --- | --- | --- |
+| Typeface | Atkinson Hyperlegible for everything | Designed by the Braille Institute so that letters which usually blur into each other, like capital I, lowercase l and 1, stay distinct. One typeface across headings and body, because switching between two adds work for no gain |
+| Text size and spacing | Larger base size, line height 1.75, extra letter and word spacing | The strongest evidence for easier reading is spacing and size, not a special font |
+| Line length | Capped at 70 characters | Long lines make the eye lose its place on the return sweep |
+| Page colour | Dark grey text on cream, not black on white | Full contrast glares and makes letters swim |
+| Emphasis | Italics are replaced with a colour change, not bold | Italics are hard going. Turning every italic into bold just moved the problem |
+| Bold | At most one or two per page, for the single thing worth taking away. Labels are plain text | A page where six things are bold has nothing bold |
+| Note shape | In short at the top, always visible. The rest folded behind a triangle | You decide whether to read the detail. You are not made to scroll past it |
+| Reading aids | A Reading button, bottom right: line highlight, warm tint, cool tint | Tested four options. The dim-everything spotlight was rejected as too heavy |
+| Home page | One question and three cards | The first version offered thirteen links and nobody could tell where to start |
+
+## Still open
+
+- How the three of us sync edits without standing on each other
+- Whether Italy and India get their own reading lists or sit inside the UK one
+- Whether to publish a short public summary separate from the working notes
 
 Next: [[Glossary]]

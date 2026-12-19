@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Yearly survey of UK adults' media and internet use. Welsh summary available.
 
-**Source:** [Adults' Media Use and Attitudes](https://www.ofcom.org.uk/media-use-and-attitudes/media-habits-adults/adults-media-use-and-attitudes/)  
-**By:** Ofcom  
-**Year:** 2026
+Source: [Adults' Media Use and Attitudes](https://www.ofcom.org.uk/media-use-and-attitudes/media-habits-adults/adults-media-use-and-attitudes/)  
+By: Ofcom  
+Year: 2026
 
 <details>
 <summary>Read the full note</summary>

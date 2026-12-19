@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > How Universal Credit claimants experience a digital-by-default system.
 
-**Source:** [Precarious experiences: citizens' frustrations with an online welfare benefit system](https://eprints.ncl.ac.uk/298518)  
-**By:** Watson, Parnaby, Kharrufa (Newcastle University)  
-**Year:** 2024
+Source: [Precarious experiences: citizens' frustrations with an online welfare benefit system](https://eprints.ncl.ac.uk/298518)  
+By: Watson, Parnaby, Kharrufa (Newcastle University)  
+Year: 2024
 
 <details>
 <summary>Read the full note</summary>

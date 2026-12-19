@@ -15,7 +15,7 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Lexend
+      header: Atkinson Hyperlegible
       body: Atkinson Hyperlegible
       code: IBM Plex Mono
     colors:
@@ -51,6 +51,12 @@ plugins:
     enabled: true
     options:
       links:
+        "UK policy: Digital Inclusion Action Plan (DSIT)": https://www.gov.uk/government/publications/digital-inclusion-action-plan-first-steps
+        "UK progress: One Year On, March 2026": https://www.gov.uk/government/publications/digital-inclusion-action-plan-one-year-on
+        "Wales policy: digital inclusion (Welsh Government)": https://www.gov.wales/digital-inclusion-overview
+        "Wales delivery: Digital Inclusion Wales (Cwmpas)": https://cwmpas.coop/digital-inclusion-wales/
+        "Senedd scrutiny: Equality, Human Rights and Social Justice Committee": https://senedd.wales/committees/equality-human-rights-and-social-justice-committee/
+        "Lords scrutiny: Communications and Digital Committee": https://committees.parliament.uk/committee/170/communications-and-digital-committee/
         GitHub: https://github.com/pranjal-jain-hci/inclusion-slipbox
         "Content licence (CC BY 4.0)": https://creativecommons.org/licenses/by/4.0/
   # GitHub Pages sets the address itself, so no CNAME file is needed.

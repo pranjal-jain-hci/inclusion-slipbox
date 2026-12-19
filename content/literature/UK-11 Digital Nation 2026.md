@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Yearly summary of UK figures. The 2026 edition uses new Indicators of Digital Inclusion.
 
-**Source:** [Digital Nation 2026](https://www.goodthingsfoundation.org/policy-and-research/research-and-evidence/research-2024/digital-nation)  
-**By:** Good Things Foundation  
-**Year:** 2026
+Source: [Digital Nation 2026](https://www.goodthingsfoundation.org/policy-and-research/research-and-evidence/research-2024/digital-nation)  
+By: Good Things Foundation  
+Year: 2026
 
 <details>
 <summary>Read the full note</summary>

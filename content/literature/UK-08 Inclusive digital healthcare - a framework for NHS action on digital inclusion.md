@@ -20,9 +20,9 @@ tags:
 > [!summary] In short
 > Five areas for NHS action. Keeps non-digital routes alongside digital ones.
 
-**Source:** [Inclusive digital healthcare: a framework for NHS action on digital inclusion](https://www.england.nhs.uk/long-read/inclusive-digital-healthcare-a-framework-for-nhs-action-on-digital-inclusion/)  
-**By:** NHS England  
-**Year:** 2023
+Source: [Inclusive digital healthcare: a framework for NHS action on digital inclusion](https://www.england.nhs.uk/long-read/inclusive-digital-healthcare-a-framework-for-nhs-action-on-digital-inclusion/)  
+By: NHS England  
+Year: 2023
 
 <details>
 <summary>Read the full note</summary>

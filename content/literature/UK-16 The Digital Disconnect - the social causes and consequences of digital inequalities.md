@@ -20,9 +20,9 @@ tags:
 > [!summary] In short
 > How social and digital inequalities are linked, and what that means in daily life.
 
-**Source:** [The Digital Disconnect: the social causes and consequences of digital inequalities](https://eprints.lse.ac.uk/108985)  
-**By:** Ellen Helsper (LSE)  
-**Year:** 2021
+Source: [The Digital Disconnect: the social causes and consequences of digital inequalities](https://eprints.lse.ac.uk/108985)  
+By: Ellen Helsper (LSE)  
+Year: 2021
 
 <details>
 <summary>Read the full note</summary>

@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Household internet access and what people do online.
 
-**Source:** [Internet access: households and individuals, Great Britain](https://www.ons.gov.uk/peoplepopulationandcommunity/householdcharacteristics/homeinternetandsocialmediausage/bulletins/internetaccesshouseholdsandindividuals/2020)  
-**By:** Office for National Statistics  
-**Year:** 2020
+Source: [Internet access: households and individuals, Great Britain](https://www.ons.gov.uk/peoplepopulationandcommunity/householdcharacteristics/homeinternetandsocialmediausage/bulletins/internetaccesshouseholdsandindividuals/2020)  
+By: Office for National Statistics  
+Year: 2020
 
 <details>
 <summary>Read the full note</summary>

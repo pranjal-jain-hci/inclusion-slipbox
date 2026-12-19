@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Claimants and advisers suggest other routes into Universal Credit.
 
-**Source:** [Digital justice journeys: reimagining access to welfare benefits in England](https://kar.kent.ac.uk/118211/)  
-**By:** Taha, Creutzfeldt, Varnava  
-**Year:** 2026
+Source: [Digital justice journeys: reimagining access to welfare benefits in England](https://kar.kent.ac.uk/118211/)  
+By: Taha, Creutzfeldt, Varnava  
+Year: 2026
 
 <details>
 <summary>Read the full note</summary>

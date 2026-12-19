@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > First UK government plan on digital inclusion in about ten years. Sets 5 first actions and 4 areas for later work.
 
-**Source:** [Digital Inclusion Action Plan: First Steps](https://www.gov.uk/government/publications/digital-inclusion-action-plan-first-steps)  
-**By:** DSIT, UK Government  
-**Year:** 2025
+Source: [Digital Inclusion Action Plan: First Steps](https://www.gov.uk/government/publications/digital-inclusion-action-plan-first-steps)  
+By: DSIT, UK Government  
+Year: 2025
 
 <details>
 <summary>Read the full note</summary>

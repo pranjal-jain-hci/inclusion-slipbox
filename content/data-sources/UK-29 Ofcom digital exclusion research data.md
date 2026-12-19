@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Data tables on home internet, devices, data poverty and skills, by group.
 
-**Source:** [Ofcom digital exclusion research data](https://www.ofcom.org.uk/phones-and-broadband/accessibility/exclusion/)  
-**By:** Ofcom  
-**Year:** 2022
+Source: [Ofcom digital exclusion research data](https://www.ofcom.org.uk/phones-and-broadband/accessibility/exclusion/)  
+By: Ofcom  
+Year: 2022
 
 <details>
 <summary>Read the full note</summary>

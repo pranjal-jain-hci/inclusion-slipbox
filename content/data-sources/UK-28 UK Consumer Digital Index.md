@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Yearly study of digital and financial capability. Includes the Essential Digital Skills measure.
 
-**Source:** [UK Consumer Digital Index](https://www.lloydsbank.com/consumer-digital-index.html)  
-**By:** Lloyds Banking Group  
-**Year:** 2025
+Source: [UK Consumer Digital Index](https://www.lloydsbank.com/consumer-digital-index.html)  
+By: Lloyds Banking Group  
+Year: 2025
 
 <details>
 <summary>Read the full note</summary>

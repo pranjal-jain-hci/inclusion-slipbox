@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Looks at how CHI papers treat age, and at the age-based digital divide.
 
-**Source:** [Not Just a Number: a multidimensional approach to ageing in HCI](https://arxiv.org/html/2501.12924v1)  
-**By:** Knowles and others  
-**Year:** 2025
+Source: [Not Just a Number: a multidimensional approach to ageing in HCI](https://arxiv.org/html/2501.12924v1)  
+By: Knowles and others  
+Year: 2025
 
 <details>
 <summary>Read the full note</summary>

@@ -19,9 +19,9 @@ tags:
 > [!summary] In short
 > Progress report one year after the action plan.
 
-**Source:** [Digital Inclusion Action Plan: One Year On](https://www.gov.uk/government/publications/digital-inclusion-action-plan-one-year-on)  
-**By:** DSIT, UK Government  
-**Year:** 2026
+Source: [Digital Inclusion Action Plan: One Year On](https://www.gov.uk/government/publications/digital-inclusion-action-plan-one-year-on)  
+By: DSIT, UK Government  
+Year: 2026
 
 <details>
 <summary>Read the full note</summary>

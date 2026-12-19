@@ -20,9 +20,9 @@ tags:
 > [!summary] In short
 > Risk score from 0 to 10 for small areas in England, Wales and Scotland.
 
-**Source:** [Digital Exclusion Risk Index (DERI)](https://www.greatermanchester-ca.gov.uk/what-we-do/digital/get-online-greater-manchester/greater-manchester-wide-support/digital-exclusion-risk-index-deri)  
-**By:** Greater Manchester Combined Authority  
-**Year:** 2021
+Source: [Digital Exclusion Risk Index (DERI)](https://www.greatermanchester-ca.gov.uk/what-we-do/digital/get-online-greater-manchester/greater-manchester-wide-support/digital-exclusion-risk-index-deri)  
+By: Greater Manchester Combined Authority  
+Year: 2021
 
 <details>
 <summary>Read the full note</summary>
