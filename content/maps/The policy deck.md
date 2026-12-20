@@ -38,6 +38,12 @@ Slide 13 carries the same six open decisions as [[Decisions Wales still has to t
 
 ## Template guideline
 
+The deck now opens with three introduction slides: who is speaking and from where, what the Inclusion Slipbox is and why it is open, and how to read the briefing. It closes with a design guideline slide, kept in the file so anyone editing it later has the rules to hand.
+
+The progress strip at the foot of each slide is drawn as a rail line. Track behind you is gold, track ahead is dim, and the filled station is where you are. Wales reads network maps this way already, so the device needs no explaining. The appendix carries no rail, because an appendix is off the line.
+
+Every slide carries a footer: the project name, the content licence, and the slide number.
+
 The full design system, covering the website as well as the deck, is in [[Design system]]. The deck is built from a theme and four layouts, so it can be restyled in one place rather than slide by slide. If you make another deck for this project, follow this.
 
 ### Colour

@@ -214,6 +214,22 @@ These need Pranjal's answer before work continues on them.
 
 Newest first. Each entry says what was produced and what it rests on.
 
+### 20 December 2026, tenth session
+
+Restructured [[References]] so the title leads, then authors and venue, then our note, matching the house style on pranjal-jain-hci.github.io. Thirty-seven entries converted by script, two by hand. Weight and colour carry the hierarchy through CSS, so there is no bold markup in the source.
+
+Softened the explorer sidebar, where folder names were set in heavy bold and read poorly.
+
+Attached the repair work from its published record: the ECSCW 2025 study of repair as embodied practice, the doctoral colloquium paper, and the COMPASS 2021 study of low-income merchants and digital payments. Added as R40, R41 and R42. The COMPASS paper supplies the financial inclusion half of our widened lens from our own work rather than borrowed, which partly answers N3.
+
+Rewrote the footer so it explains itself: what the six policy links are for, that they are what the work answers to rather than what it rests on, and why the GitHub link is there.
+
+Wrote [[The handover service]], designing the service that should accompany a SIM card and the Microsoft Form to record it.
+
+Rebuilt the deck. Three introduction slides, a design guideline slide, a footer on every slide carrying the project name, the licence and the page number, and the progress strip redrawn as a rail line. Three overflow faults were found in rendering and fixed before shipping.
+
+Closed N2: no AI page, on Pranjal's instruction.
+
 ### 20 December 2026, ninth session
 
 Made the typography consistent across site and deck, which had been documented as a deviation rather than fixed. The deck now uses Lexend, matching the website. Lexend was converted to TTF so the deck could be checked visually rather than guessed at, the deck was rebuilt and revalidated, and every slide was inspected for overflow, because Lexend is wider than Calibri. One citation that wrapped badly was fixed. Portability is now handled by shipping the PDF, which embeds the font, rather than by using a different typeface.

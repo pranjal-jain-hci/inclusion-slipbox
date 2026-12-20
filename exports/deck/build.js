@@ -35,6 +35,10 @@ const C = pres.SchemeColor;
 pres.defineSlideMaster({
   title: "COVER", background: { color: BG },
   objects: [
+    { text: { text: "The Inclusion Slipbox  ·  Who gets online?", options: { x: 0.95, y: 7.18, w: 6.0, h: 0.24,
+      fontSize: 8.5, color: FADE, isTextBox: true, margin: 0, valign: "middle", objectName: "footer project" } } },
+    { text: { text: "CC BY 4.0", options: { x: 10.4, y: 7.18, w: 1.6, h: 0.24,
+      fontSize: 8.5, color: FADE, align: "right", isTextBox: true, margin: 0, valign: "middle", objectName: "footer licence" } } },
     { placeholder: { options: { name: "title", type: "title", x: 0.95, y: 2.5, w: 11.4, h: 1.7,
       fontSize: 44, bold: false, color: INK, valign: "bottom", align: "left" }, text: "" } },
     { placeholder: { options: { name: "body", type: "body", x: 0.95, y: 4.35, w: 11.4, h: 1.5,
@@ -45,6 +49,10 @@ pres.defineSlideMaster({
 pres.defineSlideMaster({
   title: "DIVIDER", background: { color: BG },
   objects: [
+    { text: { text: "The Inclusion Slipbox  ·  Who gets online?", options: { x: 0.95, y: 7.18, w: 6.0, h: 0.24,
+      fontSize: 8.5, color: FADE, isTextBox: true, margin: 0, valign: "middle", objectName: "footer project" } } },
+    { text: { text: "CC BY 4.0", options: { x: 10.4, y: 7.18, w: 1.6, h: 0.24,
+      fontSize: 8.5, color: FADE, align: "right", isTextBox: true, margin: 0, valign: "middle", objectName: "footer licence" } } },
     { placeholder: { options: { name: "title", type: "title", x: 0.95, y: 2.8, w: 11.4, h: 1.1,
       fontSize: 36, bold: false, color: GOLD, valign: "middle", align: "left" }, text: "" } },
     { placeholder: { options: { name: "body", type: "body", x: 0.95, y: 3.95, w: 11.4, h: 1.0,
@@ -55,26 +63,35 @@ pres.defineSlideMaster({
 pres.defineSlideMaster({
   title: "CONTENT", background: { color: BG },
   objects: [
+    { text: { text: "The Inclusion Slipbox  ·  Who gets online?", options: { x: 0.95, y: 7.18, w: 6.0, h: 0.24,
+      fontSize: 8.5, color: FADE, isTextBox: true, margin: 0, valign: "middle", objectName: "footer project" } } },
+    { text: { text: "CC BY 4.0", options: { x: 10.4, y: 7.18, w: 1.6, h: 0.24,
+      fontSize: 8.5, color: FADE, align: "right", isTextBox: true, margin: 0, valign: "middle", objectName: "footer licence" } } },
     { placeholder: { options: { name: "title", type: "title", x: 0.95, y: 0.55, w: 11.4, h: 0.8,
       fontSize: 27, bold: false, color: INK, valign: "middle", align: "left" }, text: "" } },
-    { placeholder: { options: { name: "slideNumber", type: "sldNum", x: 12.45, y: 0.62, w: 0.4, h: 0.3,
-      fontSize: 10, color: FADE, align: "right" }, text: "" } },
   ],
 });
 
 /* ---------- helpers ---------- */
 function rail(s, activeIdx) {
-  const y = 6.72, x0 = 1.45, step = 2.09;
-  s.addShape(pres.ShapeType.line, { x: x0, y: y + 0.05, w: step * (STAGES.length - 1), h: 0,
-    line: { color: LINE, width: 1 }, objectName: "flow line" });
+  // Drawn as a rail line: the track already travelled is gold, the track ahead
+  // is dim, and each stage is a station. Wales reads its own map this way.
+  const y = 6.72, x0 = 1.45, step = 2.09, span = step * (STAGES.length - 1);
+  s.addShape(pres.ShapeType.line, { x: x0, y: y + 0.05, w: span, h: 0,
+    line: { color: LINE, width: 2.25 }, objectName: "line ahead" });
+  if (activeIdx > 0) {
+    s.addShape(pres.ShapeType.line, { x: x0, y: y + 0.05, w: step * activeIdx, h: 0,
+      line: { color: GOLD, width: 2.25 }, objectName: "line travelled" });
+  }
   STAGES.forEach((label, i) => {
     const cx = x0 + step * i, on = i === activeIdx, done = i < activeIdx;
-    const r = on ? 0.085 : 0.055;
+    const r = on ? 0.095 : 0.062;
     s.addShape(pres.ShapeType.ellipse, { x: cx - r, y: y + 0.05 - r, w: r * 2, h: r * 2,
-      fill: { color: on ? GOLD : (done ? FADE : LINE) }, line: { color: on ? GOLD : LINE, width: 1 },
-      objectName: "stage dot " + label });
-    s.addText(label, { x: cx - 0.95, y: y + 0.22, w: 1.9, h: 0.3,
-      fontSize: on ? 10.5 : 9.5, color: on ? GOLD : FADE, align: "center",
+      fill: { color: on ? GOLD : BG },
+      line: { color: on ? GOLD : (done ? GOLD : LINE), width: on ? 2 : 1.5 },
+      objectName: "station " + label });
+    s.addText(label, { x: cx - 0.95, y: y + 0.22, w: 1.9, h: 0.28,
+      fontSize: on ? 10.5 : 9.5, color: on ? GOLD : (done ? MUTED : FADE), align: "center",
       isTextBox: true, margin: 0, objectName: "stage " + label });
   });
 }
@@ -116,10 +133,23 @@ function src(s, t) {
     italic: true, isTextBox: true, margin: 0 });
 }
 
+
+/* Slide numbers drawn explicitly: the master placeholder does not render
+   reliably outside PowerPoint, and the numbers have to be visible. */
+let slideNo = 0;
+function newSlide(masterName, sectionTitle) {
+  const sl = pres.addSlide({ masterName, sectionTitle });
+  slideNo += 1;
+  sl.addText(String(slideNo), { x: 12.05, y: 7.18, w: 0.8, h: 0.24, fontSize: 8.5,
+    color: FADE, align: "right", isTextBox: true, margin: 0, valign: "middle",
+    objectName: "slide number" });
+  return sl;
+}
+
 /* ================= SLIDES ================= */
 pres.addSection({ title: "Introduction" });
 
-let s = pres.addSlide({ masterName: "COVER", sectionTitle: "Introduction" });
+let s = newSlide("COVER", "Introduction");
 s.addText("Who gets online?", { placeholder: "title" });
 s.addText([
   { text: "What Wales can learn from Ireland and Scotland", options: { breakLine: true, fontSize: 19, color: GOLD } },
@@ -128,9 +158,77 @@ s.addText([
 s.addShape(pres.ShapeType.line, { x: 0.95, y: 2.35, w: 1.6, h: 0, line: { color: GOLD, width: 2 }, objectName: "mark" });
 s.addNotes("The argument: the evidence for what works already exists next door. Wales does not need to discover it.");
 
+/* --- Introduction: who we are --- */
+s = newSlide("CONTENT", "Introduction");
+s.addText("Who is speaking, and from where", { placeholder: "title" });
+focusText(s, 0.95, 1.6, 6.5, 3.9, [
+  { t: "Pranjal Jain, PhD researcher at the Computational Foundry, Swansea University.", on: true },
+  { t: "Research on tacit knowledge: the expertise people hold but cannot easily explain, studied in community repair cafes across South Wales.", on: false },
+  { t: "Working with Fabio and Nervo on this project.", on: true },
+  { t: "An IEEE SIGHT group, with Dyfatty Junction in Swansea as our community partner. It is a hub in the National Digital Inclusion Network.", on: false },
+], 14.5);
+panel(s, 7.9, 1.6, 4.45, 3.9, "What that makes us", [
+  "Researchers who also volunteer at a hub.",
+  "",
+  "Not a lobby group and not a delivery charity.",
+  "",
+  "We hand out SIM cards on a Saturday and read the evidence base on a Monday, and we can tell you where the two disagree.",
+  "",
+  "That is the whole reason this briefing exists.",
+]);
+rail(s, 0);
+s.addNotes("Establish standing without overclaiming. The volunteering is what gives us something the published evidence lacks.");
+
+/* --- Introduction: what we are building --- */
+s = newSlide("CONTENT", "Introduction");
+s.addText("What we are building, and why it is open", { placeholder: "title" });
+focusText(s, 0.95, 1.6, 11.4, 1.5, [
+  { t: "The Inclusion Slipbox is a public research site on digital inclusion in Wales and the UK.", on: true, size: 17 },
+  { t: "pranjal-jain-hci.github.io/inclusion-slipbox", gold: true, size: 14 },
+], 15);
+panel(s, 0.95, 3.25, 3.6, 2.5, "An open toolkit", [
+  "Reusable, not just readable.",
+  "",
+  "Figures and tables carry citable identifiers, so a policy paper can reference them directly.",
+]);
+panel(s, 4.85, 3.25, 3.6, 2.5, "Checkable by anyone", [
+  "Every claim is marked verified, partly verified, or reported only.",
+  "",
+  "The full source history is public, so you can see how a claim was reached.",
+]);
+panel(s, 8.75, 3.25, 3.6, 2.5, "Free to reuse", [
+  "Content under CC BY 4.0.",
+  "",
+  "Take the figures, the decision table and the method into your own work. Attribution is all we ask.",
+]);
+src(s, "The site is live and still being built. Sections marked as stubs are stubs, and say so.");
+rail(s, 0);
+s.addNotes("The toolkit point matters to funders: this is infrastructure others can use, not a one-off report.");
+
+/* --- Introduction: how to read this --- */
+s = newSlide("CONTENT", "Introduction");
+s.addText("How to read this briefing", { placeholder: "title" });
+focusText(s, 0.95, 1.55, 6.6, 4.1, [
+  { t: "Wales already reads a line map.", on: true, size: 17 },
+  { t: "A network map tells you three things at once: where the line goes, which stations are on it, and where you are standing right now. Transport for Wales maps work this way, and so does every route map in the country.", on: false },
+  { t: "The strip at the foot of every slide is this deck's line.", on: true },
+  { t: "Gold track behind you is ground already covered. Dim track ahead is still to come. The filled station is where you are.", on: false },
+  { t: "You can leave at any station and know what you missed.", gold: true },
+], 14);
+panel(s, 8.0, 1.55, 4.35, 4.1, "The six stations", [
+  "Introduction  ·  who we are",
+  "Background  ·  what the UK measures",
+  "Problem  ·  why that gap matters here",
+  "Evidence  ·  Ireland, Scotland, five more",
+  "Lessons  ·  six decisions still open",
+  "Ask  ·  what we want from you",
+]);
+rail(s, 0);
+s.addNotes("The rail metaphor is not decoration. It tells a reader who joins late exactly where they are.");
+
 pres.addSection({ title: "Background" });
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Background" });
+s = newSlide("CONTENT", "Background");
 s.addText("The question has moved on", { placeholder: "title" });
 focusText(s, 0.95, 1.65, 7.1, 3.0, [
   { t: "Networks now reach almost everyone. Policy has largely solved the problem of laying cable." },
@@ -142,7 +240,7 @@ panel(s, 8.4, 1.65, 3.95, 3.0, "Where this briefing comes from",
 rail(s, 1);
 s.addNotes("Frame the briefing. The bright line is the only sentence that matters here.");
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Background" });
+s = newSlide("CONTENT", "Background");
 s.addText("What we can measure, and what we cannot", { placeholder: "title" });
 stat(s, 0.95, 1.7, 3.5, "Strong", "Connection", "Connected Nations, ONS, National Survey for Wales. Countable from the supply side.");
 stat(s, 5.0, 1.7, 3.5, "Partial", "Skills", "Essential Digital Skills covers doing tasks, but maps poorly onto setting up and maintaining.");
@@ -154,7 +252,7 @@ rail(s, 1);
 
 pres.addSection({ title: "Problem" });
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Problem" });
+s = newSlide("CONTENT", "Problem");
 s.addText("Three findings that hold across six countries", { placeholder: "title" });
 panel(s, 0.95, 1.65, 3.6, 3.9, "1. Human help is infrastructure",
   ["Italy funds it.", "India institutionalises it.", "New Zealand names it as a role of government.", "",
@@ -173,12 +271,12 @@ rail(s, 2);
 
 pres.addSection({ title: "Evidence" });
 
-s = pres.addSlide({ masterName: "DIVIDER", sectionTitle: "Evidence" });
+s = newSlide("DIVIDER", "Evidence");
 s.addText("Ireland", { placeholder: "title" });
 s.addText("Name it as a risk before you write a strategy", { placeholder: "body" });
 rail(s, 3);
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
+s = newSlide("CONTENT", "Evidence");
 s.addText("Ireland changed the sequence", { placeholder: "title" });
 focusText(s, 0.95, 1.65, 7.1, 3.4, [
   { t: "Digital exclusion entered Ireland's National Risk Assessment for 2021 to 2022." },
@@ -192,12 +290,12 @@ panel(s, 8.4, 1.65, 3.95, 3.4, "Who Irish evidence says is excluded",
 src(s, "Sources: references 22, 23 and 24.");
 rail(s, 3);
 
-s = pres.addSlide({ masterName: "DIVIDER", sectionTitle: "Evidence" });
+s = newSlide("DIVIDER", "Evidence");
 s.addText("Scotland", { placeholder: "title" });
 s.addText("Deliver at scale, then evaluate four times", { placeholder: "body" });
 rail(s, 3);
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
+s = newSlide("CONTENT", "Evidence");
 s.addText("Connecting Scotland", { placeholder: "title" });
 focusText(s, 0.95, 1.6, 11.4, 1.1, [
   { t: "Devices, connectivity and skills support for people on low incomes. More than 60,000 households across three phases." },
@@ -209,7 +307,7 @@ stat(s, 9.05, 3.1, 3.3, "4", "published evaluations", "Three phases plus a quali
 src(s, "Sources: references 18, 19, 20 and 21.");
 rail(s, 3);
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
+s = newSlide("CONTENT", "Evidence");
 s.addText("The finding that changes how you measure", { placeholder: "title" });
 s.addShape(pres.ShapeType.roundRect, { x: 0.95, y: 1.65, w: 5.5, h: 3.9, rectRadius: 0.06,
   fill: { color: PANEL }, line: { color: GOLD, width: 1.5 }, objectName: "headline stat" });
@@ -225,7 +323,7 @@ src(s, "Source: reference 19, Connecting Scotland phase 2 evaluation.");
 rail(s, 3);
 s.addNotes("The most quotable number in the deck. Pause here.");
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
+s = newSlide("CONTENT", "Evidence");
 s.addText("The cliff at the end of a device programme", { placeholder: "title" });
 focusText(s, 0.95, 1.65, 7.1, 3.2, [
   { t: "While on the programme, only 15 per cent of phase 1 users reported cost as a concern." },
@@ -239,7 +337,7 @@ panel(s, 8.4, 1.65, 3.95, 3.2, "The design lesson",
 src(s, "Sources: references 18 and 21.");
 rail(s, 3);
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
+s = newSlide("CONTENT", "Evidence");
 s.addText("Is England behind? Partly, and not as usually claimed", { placeholder: "title" });
 focusText(s, 0.95, 1.65, 7.3, 3.9, [
   { t: "What is true", gold: true, size: 14, gap: 5 },
@@ -258,7 +356,7 @@ s.addNotes("Hold the line here. Timing and delivery gap, not absence. The rights
 
 pres.addSection({ title: "Lessons" });
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Lessons" });
+s = newSlide("CONTENT", "Lessons");
 s.addText("Four things Wales can adopt", { placeholder: "title" });
 panel(s, 0.95, 1.65, 5.5, 2.0, "1. Put it in the risk register",
   ["Follow Ireland. Classify digital exclusion as a social risk, not only a digital policy objective. Cost: nothing."],
@@ -274,7 +372,7 @@ panel(s, 6.85, 3.85, 5.5, 2.0, "4. Fund the human help",
   { headColor: GOLDL });
 rail(s, 4);
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Lessons" });
+s = newSlide("CONTENT", "Lessons");
 s.addText("Six decisions still open for Wales", { placeholder: "title" });
 s.addText("Each has been settled somewhere else. The gold option is where the published evidence points, not our recommendation.",
   { x: 0.95, y: 1.32, w: 11.4, h: 0.32, fontSize: 12, color: FADE, isTextBox: true, margin: 0 });
@@ -312,7 +410,7 @@ s.addNotes("Figure IS-F-005 on the site carries the same six decisions with full
 
 pres.addSection({ title: "Ask" });
 
-s = pres.addSlide({ masterName: "COVER", sectionTitle: "Ask" });
+s = newSlide("COVER", "Ask");
 s.addText("What we are asking for", { placeholder: "title" });
 s.addText([
   { text: "Fieldwork in Welsh communities to test what a minimum digital life actually means here, using card sorting and focus groups, before anyone commissions another survey.", options: { breakLine: true, fontSize: 16, color: INK } },
@@ -321,7 +419,7 @@ s.addText([
 s.addShape(pres.ShapeType.line, { x: 0.95, y: 2.35, w: 1.6, h: 0, line: { color: GOLD, width: 2 }, objectName: "mark" });
 rail(s, 5);
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Ask" });
+s = newSlide("CONTENT", "Ask");
 s.addText("References", { placeholder: "title" });
 s.addText([
   { text: "4, 5   Department for Science, Innovation and Technology. 2025, 2026. Digital Inclusion Action Plan: First Steps; One Year On.", options: { breakLine: true, paraSpaceAfter: 7 } },
@@ -336,6 +434,42 @@ s.addText([
 s.addText("Full numbered reference list, with what each source is and how it is used: pranjal-jain-hci.github.io/inclusion-slipbox/maps/references",
   { x: 0.95, y: 5.35, w: 11.4, h: 0.4, fontSize: 12, color: GOLD, isTextBox: true, margin: 0 });
 rail(s, 5);
+
+/* --- Appendix: design guideline --- */
+pres.addSection({ title: "Appendix" });
+s = newSlide("CONTENT", "Appendix");
+s.addText("Design guideline for this deck", { placeholder: "title" });
+panel(s, 0.95, 1.5, 3.6, 4.3, "Type", [
+  "Lexend, the same typeface as the website.",
+  "Cover title 44pt",
+  "Divider title 36pt",
+  "Slide title 27pt",
+  "Lead line 17pt",
+  "Body 14 to 15pt",
+  "Panel body 12.5pt",
+  "Source note 10pt",
+  "Footer 8.5pt",
+]);
+panel(s, 4.85, 1.5, 3.6, 4.3, "Colour", [
+  "Background  1F1D1A, warm dark",
+  "Text  FBF7EE, warm cream",
+  "Supporting  B8B0A4",
+  "Faded  6B6458",
+  "Accent  D2A33C, gold",
+  "",
+  "One accent colour only. Gold marks the thing to look at, and nothing else.",
+]);
+panel(s, 8.75, 1.5, 3.6, 4.3, "Rules", [
+  "Fade what is not relevant, rather than removing it.",
+  "",
+  "No bold for emphasis. Weight and colour carry hierarchy.",
+  "",
+  "One message per slide.",
+  "",
+  "Every figure and table has a citable identifier.",
+]);
+src(s, "Send the PDF: it embeds Lexend. The .pptx needs Lexend installed to edit it. Full design system on the site.");
+s.addNotes("Keep this slide in the file. Anyone editing the deck later needs it.");
 
 (async () => {
   await pres.writeFile({ fileName: "wales-digital-inclusion.pptx" });
