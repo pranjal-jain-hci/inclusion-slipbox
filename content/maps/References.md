@@ -233,6 +233,26 @@ Tiago Forte. 2022. *Building a Second Brain: A Proven Method to Organise Your Di
 
 Source of the CODE method and of the digital commonplace book framing. Used in [[How we organise, and where it comes from]] and figure IS-F-004.
 
+## Analysis framework
+
+#### R36
+
+Virginia Braun and Victoria Clarke. 2022. *Thematic Analysis: A Practical Guide*. SAGE, Los Angeles. ISBN 978-1473953239.
+
+Verified December 2026. The definitive statement of reflexive thematic analysis, building on the authors' 2006 paper. Sets out six phases. Winner of the 2022 British Psychological Society Book Award, textbook category. Braun is a Professor at the University of Auckland; Clarke is Associate Professor in Qualitative and Critical Psychology at the University of the West of England, Bristol.
+
+Our analysis framework for primary data. See [[How we analyse]].
+
+#### R37
+
+Iddo Tavory and Stefan Timmermans. 2014. *Abductive Analysis: Theorizing Qualitative Research*. University of Chicago Press, Chicago. Published 30 September 2014. 176 pages. ISBN 978-0-226-18031-1 paperback, 978-0-226-18028-1 cloth.
+
+Verified December 2026. Note the author order: Tavory first, Timmermans second. Tavory is associate professor of sociology at New York University.
+
+Draws on the pragmatist philosopher Charles S. Peirce, specifically his theories of hypothetical reasoning and semiotics, to address how to conceptualise causality, how to manage the variation of observations, and how to leverage the researcher's community of inquiry.
+
+Paired with R36 as our analysis framework. See [[How we analyse]].
+
 ## Wales and Swansea
 
 #### R34

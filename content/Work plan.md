@@ -63,7 +63,7 @@ Australia and India are instructive. Scotland and Ireland are comparable. This w
 
 ## C. Theory and the HCI literature
 
-The analysis framework is not yet chosen. See the options at the foot of this page under Pending decisions.
+The analysis framework is now chosen: reflexive thematic analysis with an abductive step. See [[How we analyse]].
 
 Reading this as an HCI researcher rather than a policy analyst means the framings matter as much as the figures.
 
@@ -137,15 +137,42 @@ Added 20 December. The site currently treats Wales as one place and people as in
 | E2 | Write disagreement notes wherever two sources conflict | standing |
 | E3 | Keep this page current. A task finished and not logged is a task that gets done twice | standing |
 
+## J. Analysis framework, now chosen
+
+Framework settled 20 December 2026. See [[How we analyse]].
+
+| # | Task | Status |
+| --- | --- | --- |
+| J1 | Write the analysis framework page, with both sources verified | done |
+| J2 | Decide whether to use software for coding, and which | next |
+| J3 | Decide how Welsh language sorts are coded if coders' Welsh is uneven | next |
+| J4 | Decide whether card sort co-occurrence is its own strand or folded into themes | next |
+| J5 | Write the short note on why no inter-rater reliability, for the policy brief | later |
+| J6 | Write the reflexive positioning statements, one per coder | later |
+
 ## Pending decisions
 
 These need Pranjal's answer before work continues on them.
 
-**Which analysis framework.** Options are set out in the reply of 20 December. Nothing will be applied until one is chosen, because the framework determines the coding, the methodology and what counts as a finding.
+**Which analysis framework.** Resolved 20 December 2026. Braun and Clarke for reflexive thematic analysis, Tavory and Timmermans for abductive analysis. See [[How we analyse]] and decision 19.
+
+**Whether the Castle ward figures survive.** Depends on task A0b. Until then the Swansea passages carry a warning and should not be cited.
 
 ## Log of what has been done
 
 Newest first. Each entry says what was produced and what it rests on.
+
+### 20 December 2026, seventh session
+
+Analysis framework chosen and written up.
+
+Verified both citations by retrieval before writing anything. Braun and Clarke, *Thematic Analysis: A Practical Guide*, SAGE, Los Angeles, 2022, ISBN 978-1473953239. Tavory and Timmermans, *Abductive Analysis: Theorizing Qualitative Research*, University of Chicago Press, Chicago, published 30 September 2014, 176 pages, ISBN 978-0-226-18031-1. The author order on the second is Tavory first, which we had the wrong way round.
+
+Wrote [[How we analyse]]: the two sources, why both, what it means for three people coding, the six phases applied to the card sort study, the abductive loop laid over the top, what we will and will not report, and the objection we expect from a policy audience.
+
+Added both to [[References]] as R36 and R37 under a new analysis framework heading. Recorded decision 19. Updated the card sort study's analysis section. Opened workstream J for what the framework still leaves undecided.
+
+Nothing applied to data, because there is no data yet. This is the framework written down before fieldwork, not after.
 
 ### 20 December 2026, sixth session
 

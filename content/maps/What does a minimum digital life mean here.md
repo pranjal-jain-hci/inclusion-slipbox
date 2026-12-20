@@ -100,7 +100,9 @@ For necessity, the distribution per card, reported by section.
 
 For added cards, open coding, then a count of how many groups independently produced an item of the same kind. Independent reinvention across groups is the strong result.
 
-For the discussion, thematic analysis, with contradictions written up rather than resolved. See [[Recording disagreements]].
+For the discussion, reflexive thematic analysis following Braun and Clarke [[References#r36|36]], with the abductive step from Tavory and Timmermans [[References#r37|37]] applied explicitly after themes are first generated and again after they are named. Contradictions are written up rather than resolved. See [[How we analyse]] for the full procedure and [[Recording disagreements]] for how disagreement is recorded.
+
+The three of us code independently before discussing. We do not report an inter-rater reliability coefficient, and the methods section will say why.
 
 ## What comes out of it
 

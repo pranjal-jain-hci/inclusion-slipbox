@@ -56,6 +56,16 @@ These exist because Pranjal reads this site every day, and because a notebook no
 | Reading aids | A Reading button, bottom right: line highlight, warm tint, cool tint | Tested four options. The dim-everything spotlight was rejected as too heavy |
 | Home page | One question and three cards | The first version offered thirteen links and nobody could tell where to start |
 
+## 19. Reflexive thematic analysis plus abductive analysis, for primary data
+
+Decided 20 December 2026.
+
+Braun and Clarke [[References#r36|36]] for the procedure, Tavory and Timmermans [[References#r37|37]] for the theorising. Noblit and Hare [[References#r31|31]] stays in place for synthesising other people's studies, which is a different job.
+
+Three consequences we are committing to. We code independently before discussing. We do not report inter-rater reliability, and we say why rather than leaving a reader to assume we forgot. Disagreements that survive discussion are published as disagreements.
+
+Written up in full at [[How we analyse]].
+
 ## Still open
 
 - Whether anyone disagrees with our coverage ratings in [[The MDLS framework]], which are judgements and not measurements
