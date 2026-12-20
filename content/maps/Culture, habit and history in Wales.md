@@ -49,11 +49,11 @@ Border and market towns. Oriented economically toward England, different service
 ## What we can already say, with sources
 
 > [!warning] Partly verified
-> The index itself is verified. The specific Swansea and Castle figures below come from a secondary summary and are not yet checked against the release. See [[Verification status]].
+> Verified December 2026 against Swansea Council's WIMD 2025 briefing note, read in full. See [[Verification status]]. Note Welsh Government's own caution: WIMD measures relative, not absolute, deprivation, and cannot be used to identify deprived people.
 
 Deprivation in Swansea is concentrated rather than spread. Seven small areas in Swansea account for almost a third of the areas in Wales that rank consistently among the fifty most deprived, nearly twice as many as the next local authority. Swansea's share of small areas in the most deprived tenth rose from 11.5 per cent in 2019 to 13.3 per cent in 2025, and the city is above the Welsh average on that measure, with above average proportions in the employment, income and health domains.
 
-Castle ward, covering the city centre, Brynmelin, Dyfatty, part of Mount Pleasant and Sandfields, has two of its seven small areas in the most deprived tenth in Wales.
+Castle ward, covering the city centre, has two of its seven small areas in the most deprived tenth in Wales. Penderry, with six of seven, and Townhill, with five of six, are the more deprived wards on the overall index. Castle's distinction is domain-level: it holds Swansea's most deprived area on health, on community safety and on physical environment.
 
 Concentration matters for this workstream, because it means a culture-and-place account is testable in a small number of named areas rather than requiring a national survey.
 

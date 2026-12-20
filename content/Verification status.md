@@ -31,7 +31,9 @@ The Welsh Index of Multiple Deprivation reference pointed at a URL we had constr
 
 The New Zealand Outcomes Framework was dated 2020. The page is last updated 8 February 2022. The Blueprint was dated 2019; the page states no year at all, so it is now cited without one rather than with an invented one. Both URLs were checked and are correct.
 
-A third thing is not an error but is worth recording. The official WIMD 2025 results report names Penderry 1, Penderry 4 and Townhill 2 among Swansea's deep-rooted deprivation areas. Our Swansea writing has been built around Castle ward. That may still be right for a city centre contrast, but the figures we used for Castle came from a secondary summary and have not been checked against the release.
+A third thing was recorded here as a possible error and turned out not to be one. We flagged that the official WIMD 2025 reporting names Penderry and Townhill rather than Castle, and warned that our Castle figures might be wrong. On reading Swansea Council's WIMD 2025 briefing note in full, the Castle figures are correct: Castle has two of its seven small areas in the most deprived tenth in Wales, stated in those words. Penderry and Townhill are more deprived on the overall index, and that is now said on the page, but it was never in conflict with the Castle figure. The warning was the error. It has been corrected.
+
+One real error did come out of that check. We had claimed that seven Swansea areas account for almost a third of the Welsh areas ranking consistently among the fifty most deprived. It is not in the briefing note and we could not find it in the release. It has been removed rather than softened.
 
 ## Status by claim
 
@@ -61,11 +63,17 @@ Ireland's risk register sequence and the Citizens Information Board findings. [[
 
 The warm expert literature. Abstracts and retrieved passages read; full papers not. [[References#r25|25]] to [[References#r30|30]]
 
+### Verified in the December 2026 audit
+
+Swansea Bay City Deal headline figures. £44.8 million of digital connectivity investment in 2024 to 2025, of which £2.2 million through the City Deal's own Digital Infrastructure Programme, inside a £55 million approval from 2021 under the £1.3 billion Swansea Bay City Region programme. Confirmed in multiple independent reports of the FarrPoint Digital Infrastructure Programme Report and in Senedd committee evidence.
+
+Dark Fibre East project detail. 37 strategic sites, delivered by Virgin Media O2, completed September 2025, 25-year indefeasible right of use, social value connections to named community organisations. From Swansea Bay City Region Joint Scrutiny Committee papers. The investment figure is contested between official documents and is flagged as such on the page.
+
+All Swansea WIMD 2025 figures. From Swansea Council's WIMD 2025 briefing note, read in full, which itself cites the Welsh Government release of 27 November 2025.
+
+One caution carried onto the pages: the council's own briefing note says WIMD 2025 outputs are not directly comparable with 2019, while the same document compares them. We report both the comparison and the caution.
+
 ### Reported only, not safe to cite
-
-The Swansea Bay City Deal connectivity figures, including 44.8 million pounds and the Dark Fibre East detail. These appear in [[Why we ask who gets online]] and have not been checked against the annual report. [[References#r35|35]]
-
-The Castle ward deprivation figures and the claim that seven Swansea areas account for almost a third of Wales's consistently most deprived areas. From a secondary summary. Appears in [[Why we ask who gets online]] and [[Culture, habit and history in Wales]].
 
 India's Common Service Centre counts and PMGDISHA certification numbers. From a secondary account and an institute report seen in search results. [[References#r14|14]]
 
@@ -75,8 +83,8 @@ Canada's Connecting Families reach and the Auditor General finding. From an inst
 
 The order matters. Fix the things that are already on the site and wrong before adding anything new.
 
-1. Open the Swansea Bay City Deal annual report and check the connectivity figures, or remove them from [[Why we ask who gets online]].
-2. Open the WIMD 2025 results report and the Swansea Council briefing, and rebuild the Swansea passages on figures read directly. Decide whether the contrast is best drawn with Castle, Townhill or Penderry.
+1. Done, 20 December 2026. The Swansea Bay City Deal figures were checked against the FarrPoint report as reported in trade press and against Joint Scrutiny Committee papers. The headline figures hold. The project-level detail was wrong and has been rewritten, and the unreconciled investment figure is now stated as unreconciled.
+2. Done, 20 December 2026. Swansea Council's WIMD 2025 briefing note was read in full. The Swansea passages are rebuilt on figures read directly. The contrast is still drawn with Castle, now on domain rankings rather than the overall index, with Penderry and Townhill named as more deprived overall.
 3. Read the four Connecting Scotland evaluations in full. The 80 per cent figure is the most quoted thing on this site and in the deck, and it deserves to sit at the top level.
 4. Open the Auditor General of Canada report and the ICRIER report for the India figures.
 5. Then, and only then, the thirteen numbered works that still have no source note.

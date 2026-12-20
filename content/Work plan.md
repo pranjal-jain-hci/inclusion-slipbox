@@ -156,7 +156,7 @@ These need Pranjal's answer before work continues on them.
 
 **Which analysis framework.** Resolved 20 December 2026. Braun and Clarke for reflexive thematic analysis, Tavory and Timmermans for abductive analysis. See [[How we analyse]] and decision 19.
 
-**Whether the Castle ward figures survive.** Depends on task A0b. Until then the Swansea passages carry a warning and should not be cited.
+**Whether the Castle ward figures survive.** Resolved 20 December 2026. They survive. They were correct all along.
 
 ## Log of what has been done
 

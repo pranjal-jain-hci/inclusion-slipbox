@@ -50,11 +50,15 @@ If it works, the test is simple: a Senedd committee adviser or a civil servant s
 ## Provocation one: the money went somewhere
 
 > [!warning] Not yet verified
-> The figures in this section come from programme reporting seen in search results, not from the Swansea Bay City Deal annual report read directly. Do not cite them. See [[Verification status]].
+> Verified December 2026. The headline investment figures are confirmed by the FarrPoint Digital Infrastructure Programme Report and by Swansea Bay City Region Joint Scrutiny Committee papers. Where the official documents disagree with each other, this page says so rather than picking one. See [[Verification status]].
 
 The Swansea Bay City Region secured £44.8 million of investment in digital connectivity during 2024 to 2025, of which £2.2 million came through the City Deal's own Digital Infrastructure Programme, funding Dark Fibre East and a full fibre build on the public sector network. This sits inside a £55 million digital infrastructure investment approved by the UK and Welsh Governments in 2021, under the £1.3 billion Swansea Bay City Region programme covering Swansea, Carmarthenshire, Neath Port Talbot and Pembrokeshire.
 
-Look at what the money bought. Dark Fibre East linked 36 public sector sites through 46 connections, delivered by Virgin Media O2 Business for just over £1.35 million. A separate £2 million joint investment with the Welsh Government's Local Broadband Fund drove full fibre to 69 publicly owned sites.
+Look at what the money bought. Dark Fibre East, delivered by Virgin Media O2, connected 37 strategic sites across Swansea and Neath Port Talbot, including Morriston and Singleton Hospitals and university locations, to a dedicated unlit fibre network. It completed in September 2025. Partners hold an indefeasible right of use for 25 years.
+
+The investment figure for that project is not settled in the official record. A progress update to the Joint Scrutiny Committee in October 2025 gives £1.3 million. The minutes of the same committee give just under £2 million. We have not reconciled them, and neither should anyone citing this page.
+
+One part of this does reach households directly. Under the project's social value commitment, Virgin Media O2 provided free fibre broadband connections to community organisations across Swansea, among them Swansea Foodbank, Swansea Mosque and Neath YMCA. That is a digital inclusion intervention sitting inside an infrastructure programme, and it was not designed as one.
 
 Those are good projects. They are also, almost entirely, infrastructure for institutions.
 
@@ -63,11 +67,21 @@ The question: when a hospital, a council office and a university campus get giga
 ## Provocation two: two miles
 
 > [!warning] Partly verified
-> The Welsh Index of Multiple Deprivation 2025 itself is verified: published 27 November 2025, covering 1,917 small areas. The Castle ward figures below come from a secondary summary and have not been checked against the release. The official report names Penderry 1, Penderry 4 and Townhill 2 among Swansea's deep-rooted deprivation areas. See [[Verification status]].
+> Verified December 2026 against Swansea Council's own WIMD 2025 briefing note, read in full. The Castle figures below are correct. An earlier version of this page warned that they might not be, and that warning was itself wrong. See [[Verification status]].
 
 Swansea University's Bay Campus sits on the coast east of the city centre, a short distance from Castle ward.
 
-Castle ward covers Swansea city centre, Brynmelin, Dyfatty, Mount Pleasant in part, and Sandfields. In the Welsh Index of Multiple Deprivation 2025, two of Castle's seven small areas fall in the most deprived tenth in Wales. Across Swansea the share of small areas in that most deprived tenth rose from 11.5 per cent in 2019 to 13.3 per cent in 2025, and Swansea is above the Welsh average for local authorities on that measure, with above average proportions in the employment, income and health domains. Seven small areas in Swansea account for almost a third of all the areas in Wales that rank consistently among the fifty most deprived, nearly twice as many as the next local authority.
+Castle ward covers Swansea city centre. In the Welsh Index of Multiple Deprivation 2025, two of Castle's seven small areas fall in the most deprived tenth in Wales.
+
+Across Swansea, 20 of 150 small areas sit in that most deprived tenth, which is 13.3 per cent, up from 17 areas and 11.5 per cent in 2019. Swansea has the sixth highest proportion of the 22 Welsh local authorities, behind Blaenau Gwent at 19.6 per cent, Newport at 18.0 and Cardiff at 17.0. Swansea is above average in the employment domain at 15.3 per cent, and in income and health at 14.7 per cent each.
+
+Castle is not the most deprived ward in Swansea on the overall index. Penderry has six of its seven small areas in the most deprived tenth and Townhill five of six, and the four most deprived areas in Swansea are Penderry 1, Penderry 4, Townhill 2 and Townhill 3.
+
+What makes Castle worth attention is the domains. Castle 9 is the most deprived area in Swansea on health and on community safety. Castle 8 is the most deprived on physical environment. A city centre area can rank moderately on the overall index while sitting at the top of the domains that bear most directly on whether somebody can get out of the house, trust a service, or stay well enough to use one.
+
+Two cautions belong with these numbers, and both come from the briefing note itself. Welsh Government says WIMD 2025 outputs are not directly comparable with 2019, because new datasets, methods and geographies were used, so the rise from 11.5 to 13.3 per cent is a comparison the council itself draws while its own document warns against drawing it directly. And WIMD cannot be used to identify deprived people: not everyone in a deprived area is deprived, and not all deprived people live in deprived areas.
+
+We previously claimed that seven small areas in Swansea account for almost a third of the areas in Wales ranking consistently among the fifty most deprived. That is not in the briefing note and we have not found it in the release. It has been removed.
 
 So within a couple of miles you have one of the best connected research campuses in Wales and some of the most persistently deprived small areas in the country.
 
