@@ -22,7 +22,7 @@ It is CC BY 4.0, like everything else we write. Use it with credit. See [[Decisi
 
 ## What it argues
 
-Thirteen slides. The argument runs: the question has moved past coverage; three findings hold across six countries; Ireland changed the sequence by naming exclusion as a national risk first; Scotland delivered at scale and evaluated four times; England is partly behind but not absent; four things Wales can adopt; what we are asking for.
+Fifteen slides. The argument runs: the question has moved past coverage; three findings hold across six countries; Ireland changed the sequence by naming exclusion as a national risk first; Scotland delivered at scale and evaluated four times; England is partly behind but not absent; four things Wales can adopt; what we are asking for.
 
 The quotable number is on slide eight. Eighty per cent of Connecting Scotland households with children were sharing a single device. That is the clearest available argument for measuring households rather than individuals.
 
@@ -32,9 +32,13 @@ The England slide says what is true and what is not true, side by side. Westmins
 
 The deck also carries an open question rather than an assertion: whether any of these governments frames digital access as a right rather than as a service or an economic good. We have not verified that framing in any of the documents, so we do not claim it. That is task C4 in [[Work plan]].
 
+## The decisions slide
+
+Slide 13 carries the same six open decisions as [[Decisions Wales still has to take]], figure IS-F-005. If one changes, change both. That is task I6 in [[Work plan]].
+
 ## Template guideline
 
-The deck is built from a theme and four layouts, so it can be restyled in one place rather than slide by slide. If you make another deck for this project, follow this.
+The full design system, covering the website as well as the deck, is in [[Design system]]. The deck is built from a theme and four layouts, so it can be restyled in one place rather than slide by slide. If you make another deck for this project, follow this.
 
 ### Colour
 

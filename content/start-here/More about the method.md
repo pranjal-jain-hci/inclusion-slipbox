@@ -31,5 +31,6 @@ tags:
 
 ## If reading is hard going
 
+- [[Design system]]
 - [[Reading focus]]
 - [[Glossary]]

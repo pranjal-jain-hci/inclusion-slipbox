@@ -18,6 +18,8 @@ tags:
 
 ## For funders and policymakers
 
+- [[Decisions Wales still has to take]] the six open decisions
+
 - [[The policy deck]] download, edit and use it
 
 ## Learning from elsewhere

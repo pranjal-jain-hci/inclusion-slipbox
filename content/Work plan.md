@@ -118,6 +118,7 @@ Added 20 December. The site currently treats Wales as one place and people as in
 | I2 | Template guideline, so later decks match | done |
 | I3 | Check the deck's reference numbers against [[References]] before any external use | standing |
 | I4 | A short version, four slides, for a meeting rather than a read | later |
+| I6 | Keep the deck's decision slide and IS-F-005 in step when either changes | standing |
 | I5 | Welsh language version | later |
 
 ## E. Method and upkeep
@@ -131,6 +132,14 @@ Added 20 December. The site currently treats Wales as one place and people as in
 ## Log of what has been done
 
 Newest first. Each entry says what was produced and what it rests on.
+
+### 20 December 2026, fifth session
+
+Rebuilt the deck in warm dark with a gold accent, on the site's own dark mode palette. Added a progress rail along the foot: the current stage is gold, passed stages mid grey, stages ahead dim. Within slides, supporting text is dimmed and only the line that matters stays at full strength.
+
+Added [[Decisions Wales still has to take]]: six open decisions as a tree, figure IS-F-005, and a decision table naming who decides each one in Wales. Three already-settled decisions are listed separately so the page does not reopen them. The same six decisions are slide 13 of the deck.
+
+Wrote [[Design system]], one page covering colour, type, headings, emphasis, reading comfort, citations, figure identifiers, diagrams and slides, with the reason beside each rule. Website and deck now follow one documented system.
 
 ### 20 December 2026, fourth session
 

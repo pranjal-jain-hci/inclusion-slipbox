@@ -1,251 +1,327 @@
 const pptxgen = require("pptxgenjs");
 
 const THEME = {
-  name: "Inclusion Slipbox",
+  name: "Inclusion Slipbox Dark",
   headFontFace: "Cambria",
   bodyFontFace: "Calibri",
   colors: {
-    dk1: "2B2925", lt1: "FBF7EE",
-    dk2: "173D5C", lt2: "E8E1D3",
-    accent1: "1D5A8A", accent2: "6A4FA3", accent3: "B8892A",
-    accent4: "5C7F6B", accent5: "8A6A4A", accent6: "A8521F",
-    hlink: "1D5A8A", folHlink: "6A4FA3",
+    dk1: "FBF7EE", lt1: "1F1D1A",      // dk1 is the TEXT colour on this dark deck
+    dk2: "D2A33C", lt2: "2A2621",
+    accent1: "D2A33C", accent2: "E3BE6B", accent3: "B8B0A4",
+    accent4: "6B6458", accent5: "3A352E", accent6: "FBF7EE",
+    hlink: "E3BE6B", folHlink: "D2A33C",
   },
 };
 
+const INK   = "FBF7EE";   // site cream: full attention
+const MUTED = "B8B0A4";   // supporting
+const FADE  = "6B6458";   // site gray: present, but not now
+const GOLD  = "D2A33C";
+const GOLDL = "E3BE6B";
+const BG    = "1F1D1A";   // site dark mode background, warm
+const PANEL = "2A2621";
+const LINE  = "3A352E";
+
+const STAGES = ["Introduction", "Background", "Problem", "Evidence", "Lessons", "Ask"];
+
 const pres = new pptxgen();
-pres.layout = "LAYOUT_WIDE";          // 13.3 x 7.5
+pres.layout = "LAYOUT_WIDE";
 pres.theme = { headFontFace: THEME.headFontFace, bodyFontFace: THEME.bodyFontFace };
 pres.author = "Pranjal Jain";
-pres.title = "Digital inclusion: what Wales can learn from Ireland and Scotland";
+pres.title = "Who gets online? What Wales can learn from Ireland and Scotland";
 const C = pres.SchemeColor;
-
-const FOOT = "The Inclusion Slipbox  |  pranjal-jain-hci.github.io/inclusion-slipbox";
 
 /* ---------- layouts ---------- */
 pres.defineSlideMaster({
-  title: "DARK_TITLE", background: { color: THEME.colors.dk2 },
+  title: "COVER", background: { color: BG },
   objects: [
-    { placeholder: { options: { name: "title", type: "title", x: 0.9, y: 2.3, w: 11.5, h: 1.9,
-      fontSize: 40, bold: false, color: C.background1, valign: "bottom", align: "left" }, text: "" } },
-    { placeholder: { options: { name: "body", type: "body", x: 0.9, y: 4.35, w: 11.5, h: 1.5,
-      fontSize: 17, color: THEME.colors.lt2, valign: "top", align: "left" }, text: "" } },
+    { placeholder: { options: { name: "title", type: "title", x: 0.95, y: 2.5, w: 11.4, h: 1.7,
+      fontSize: 44, bold: false, color: INK, valign: "bottom", align: "left" }, text: "" } },
+    { placeholder: { options: { name: "body", type: "body", x: 0.95, y: 4.35, w: 11.4, h: 1.5,
+      fontSize: 18, color: MUTED, valign: "top", align: "left" }, text: "" } },
   ],
 });
 
 pres.defineSlideMaster({
-  title: "DIVIDER", background: { color: THEME.colors.accent1 },
+  title: "DIVIDER", background: { color: BG },
   objects: [
-    { placeholder: { options: { name: "title", type: "title", x: 0.9, y: 2.7, w: 11.5, h: 1.3,
-      fontSize: 34, bold: false, color: C.background1, valign: "middle", align: "left" }, text: "" } },
-    { placeholder: { options: { name: "body", type: "body", x: 0.9, y: 4.0, w: 11.5, h: 1.1,
-      fontSize: 16, color: THEME.colors.lt2, align: "left" }, text: "" } },
+    { placeholder: { options: { name: "title", type: "title", x: 0.95, y: 2.8, w: 11.4, h: 1.1,
+      fontSize: 36, bold: false, color: GOLD, valign: "middle", align: "left" }, text: "" } },
+    { placeholder: { options: { name: "body", type: "body", x: 0.95, y: 3.95, w: 11.4, h: 1.0,
+      fontSize: 17, color: MUTED, align: "left" }, text: "" } },
   ],
 });
 
 pres.defineSlideMaster({
-  title: "CONTENT", background: { color: C.background1 },
+  title: "CONTENT", background: { color: BG },
   objects: [
-    { placeholder: { options: { name: "title", type: "title", x: 0.9, y: 0.52, w: 11.5, h: 0.85,
-      fontSize: 28, bold: false, color: THEME.colors.dk2, valign: "middle", align: "left" }, text: "" } },
-    { placeholder: { options: { name: "body", type: "body", x: 0.9, y: 1.6, w: 11.5, h: 4.9,
-      fontSize: 15, color: C.text1, valign: "top", align: "left" }, text: "" } },
-    { text: { text: FOOT, options: { x: 0.9, y: 6.86, w: 9.0, h: 0.3, fontSize: 9,
-      color: "8A8378", isTextBox: true, margin: 0 } } },
-    { placeholder: { options: { name: "slideNumber", type: "sldNum", x: 12.1, y: 6.86, w: 0.4, h: 0.3,
-      fontSize: 9, color: "8A8378", align: "right" }, text: "" } },
-  ],
-});
-
-pres.defineSlideMaster({
-  title: "TITLE_ONLY", background: { color: C.background1 },
-  objects: [
-    { placeholder: { options: { name: "title", type: "title", x: 0.9, y: 0.52, w: 11.5, h: 0.85,
-      fontSize: 28, bold: false, color: THEME.colors.dk2, valign: "middle", align: "left" }, text: "" } },
-    { text: { text: FOOT, options: { x: 0.9, y: 6.86, w: 9.0, h: 0.3, fontSize: 9,
-      color: "8A8378", isTextBox: true, margin: 0 } } },
-    { placeholder: { options: { name: "slideNumber", type: "sldNum", x: 12.1, y: 6.86, w: 0.4, h: 0.3,
-      fontSize: 9, color: "8A8378", align: "right" }, text: "" } },
+    { placeholder: { options: { name: "title", type: "title", x: 0.95, y: 0.55, w: 11.4, h: 0.8,
+      fontSize: 27, bold: false, color: INK, valign: "middle", align: "left" }, text: "" } },
+    { placeholder: { options: { name: "slideNumber", type: "sldNum", x: 12.45, y: 0.62, w: 0.4, h: 0.3,
+      fontSize: 10, color: FADE, align: "right" }, text: "" } },
   ],
 });
 
 /* ---------- helpers ---------- */
-function card(s, x, y, w, h, head, lines, opts = {}) {
-  s.addShape(pres.ShapeType.roundRect, { x, y, w, h, rectRadius: 0.07,
-    fill: { color: opts.fill || THEME.colors.lt2 }, line: { color: "D5CCB8", width: 1 },
-    objectName: head + " card" });
-  s.addText(head, { x: x + 0.3, y: y + 0.26, w: w - 0.6, h: 0.42, fontSize: 15,
-    color: opts.headColor || THEME.colors.dk2, isTextBox: true, margin: 0, valign: "top" });
-  s.addText(lines.map((t, i) => ({ text: t, options: { bullet: false, breakLine: i < lines.length - 1 } })),
-    { x: x + 0.3, y: y + 0.8, w: w - 0.6, h: h - 1.05, fontSize: 13, color: C.text1,
-      isTextBox: true, margin: 0, valign: "top", lineSpacingMultiple: 1.18 });
+function rail(s, activeIdx) {
+  const y = 6.72, x0 = 1.45, step = 2.09;
+  s.addShape(pres.ShapeType.line, { x: x0, y: y + 0.05, w: step * (STAGES.length - 1), h: 0,
+    line: { color: LINE, width: 1 }, objectName: "flow line" });
+  STAGES.forEach((label, i) => {
+    const cx = x0 + step * i, on = i === activeIdx, done = i < activeIdx;
+    const r = on ? 0.085 : 0.055;
+    s.addShape(pres.ShapeType.ellipse, { x: cx - r, y: y + 0.05 - r, w: r * 2, h: r * 2,
+      fill: { color: on ? GOLD : (done ? FADE : LINE) }, line: { color: on ? GOLD : LINE, width: 1 },
+      objectName: "stage dot " + label });
+    s.addText(label, { x: cx - 0.95, y: y + 0.22, w: 1.9, h: 0.3,
+      fontSize: on ? 10.5 : 9.5, color: on ? GOLD : FADE, align: "center",
+      isTextBox: true, margin: 0, objectName: "stage " + label });
+  });
 }
 
-function stat(s, x, y, w, big, label, sub) {
-  s.addText(big, { x, y, w, h: 1.1, fontSize: 54, color: THEME.colors.accent1,
-    isTextBox: true, margin: 0, align: "left", valign: "top" });
-  s.addText(label, { x, y: y + 1.05, w, h: 0.4, fontSize: 14, color: THEME.colors.dk2,
-    isTextBox: true, margin: 0 });
-  s.addText(sub, { x, y: y + 1.45, w, h: 0.9, fontSize: 12, color: "6B6458",
-    isTextBox: true, margin: 0, lineSpacingMultiple: 1.15 });
+// A block of text where only the lines you name stay bright.
+function focusText(s, x, y, w, h, lines, size = 15) {
+  s.addText(lines.map((l, i) => ({
+    text: l.t,
+    options: {
+      breakLine: i < lines.length - 1,
+      paraSpaceAfter: l.gap === undefined ? 12 : l.gap,
+      color: l.on ? INK : (l.gold ? GOLD : MUTED),
+      fontSize: l.size || size,
+      bold: false,
+    },
+  })), { x, y, w, h, isTextBox: true, margin: 0, valign: "top", lineSpacingMultiple: 1.25 });
+}
+
+function panel(s, x, y, w, h, head, lines, opts = {}) {
+  s.addShape(pres.ShapeType.roundRect, { x, y, w, h, rectRadius: 0.06,
+    fill: { color: opts.fill || PANEL }, line: { color: opts.border || LINE, width: 1 },
+    objectName: head + " panel" });
+  s.addText(head, { x: x + 0.32, y: y + 0.26, w: w - 0.64, h: 0.4, fontSize: 14.5,
+    color: opts.headColor || GOLD, isTextBox: true, margin: 0, valign: "top" });
+  s.addText(lines.map((t, i) => ({ text: t, options: { breakLine: i < lines.length - 1, paraSpaceAfter: 7 } })),
+    { x: x + 0.32, y: y + 0.82, w: w - 0.64, h: h - 1.08, fontSize: 12.5,
+      color: opts.bodyColor || MUTED, isTextBox: true, margin: 0, valign: "top", lineSpacingMultiple: 1.18 });
+}
+
+function stat(s, x, y, w, big, label, sub, bigSize = 50) {
+  s.addText(big, { x, y, w, h: 1.0, fontSize: bigSize, color: GOLD, isTextBox: true, margin: 0, valign: "top" });
+  s.addText(label, { x, y: y + 0.98, w, h: 0.42, fontSize: 13.5, color: INK, isTextBox: true, margin: 0, valign: "top" });
+  s.addText(sub, { x, y: y + 1.42, w, h: 0.95, fontSize: 11.5, color: FADE, isTextBox: true, margin: 0,
+    valign: "top", lineSpacingMultiple: 1.15 });
 }
 
 function src(s, t) {
-  s.addText(t, { x: 0.9, y: 6.5, w: 11.5, h: 0.3, fontSize: 10, color: "8A8378",
+  s.addText(t, { x: 0.95, y: 6.22, w: 11.4, h: 0.3, fontSize: 10, color: FADE,
     italic: true, isTextBox: true, margin: 0 });
 }
 
 /* ================= SLIDES ================= */
-pres.addSection({ title: "Opening" });
+pres.addSection({ title: "Introduction" });
 
-let s = pres.addSlide({ masterName: "DARK_TITLE", sectionTitle: "Opening" });
+let s = pres.addSlide({ masterName: "COVER", sectionTitle: "Introduction" });
 s.addText("Who gets online?", { placeholder: "title" });
 s.addText([
-  { text: "What Wales can learn from Ireland and Scotland", options: { breakLine: true, fontSize: 19 } },
-  { text: "A briefing for funders and policymakers  |  December 2026", options: { fontSize: 13, color: "A9B7C6" } },
+  { text: "What Wales can learn from Ireland and Scotland", options: { breakLine: true, fontSize: 19, color: GOLD } },
+  { text: "A briefing for funders and policymakers  |  December 2026", options: { fontSize: 13, color: FADE } },
 ], { placeholder: "body" });
-s.addShape(pres.ShapeType.rect, { x: 0, y: 7.12, w: 13.3, h: 0.38, fill: { color: THEME.colors.accent1 }, objectName: "base" });
-s.addNotes("Opening. The argument is that the evidence for what works already exists next door, and Wales does not need to discover it.");
+s.addShape(pres.ShapeType.line, { x: 0.95, y: 2.35, w: 1.6, h: 0, line: { color: GOLD, width: 2 }, objectName: "mark" });
+s.addNotes("The argument: the evidence for what works already exists next door. Wales does not need to discover it.");
 
-pres.addSection({ title: "The argument" });
+pres.addSection({ title: "Background" });
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "The argument" });
+s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Background" });
 s.addText("The question has moved on", { placeholder: "title" });
-s.addText([
-  { text: "Networks now reach almost everyone. Policy has largely solved the problem of laying cable.", options: { breakLine: true, paraSpaceAfter: 10 } },
-  { text: "Yet people are still shut out of benefits, appointments, banking and schooling.", options: { breakLine: true, paraSpaceAfter: 10 } },
-  { text: "So the question is no longer whether a connection exists. It is who can get what they need, safely, with or without help they may not have.", options: {} },
-], { x: 0.9, y: 1.6, w: 7.0, h: 2.6, fontSize: 16, color: C.text1, isTextBox: true, margin: 0, lineSpacingMultiple: 1.25 });
-card(s, 8.3, 1.6, 4.1, 2.6, "The gap this briefing addresses",
-  ["Coverage is measured well.", "Skills are measured partly.", "Judgement, safety and support are barely measured at all."]);
-s.addText("Ireland and Scotland have each tested an answer. Their evidence is published, evaluated, and transferable.",
-  { x: 0.9, y: 4.6, w: 11.5, h: 0.6, fontSize: 17, color: THEME.colors.accent1, isTextBox: true, margin: 0 });
-s.addNotes("Frame the briefing. Avoid claiming Wales does nothing; the claim is that the comparative evidence is unused.");
+focusText(s, 0.95, 1.65, 7.1, 3.0, [
+  { t: "Networks now reach almost everyone. Policy has largely solved the problem of laying cable." },
+  { t: "Yet people are still shut out of benefits, appointments, banking and schooling." },
+  { t: "The question is no longer whether a connection exists. It is who can get what they need, safely, with or without help they may not have.", on: true, size: 17 },
+]);
+panel(s, 8.4, 1.65, 3.95, 3.0, "Where this briefing comes from",
+  ["An open research notebook on digital inclusion.", "Every claim traces to a numbered reference.", "", "pranjal-jain-hci.github.io/inclusion-slipbox"]);
+rail(s, 1);
+s.addNotes("Frame the briefing. The bright line is the only sentence that matters here.");
 
-s = pres.addSlide({ masterName: "TITLE_ONLY", sectionTitle: "The argument" });
-s.addText("Three findings", { placeholder: "title" });
-card(s, 0.9, 1.7, 3.7, 4.0, "1. Human help is infrastructure",
-  ["Italy funds it. India institutionalises it. New Zealand names it as a role of government.",
-   "", "The UK's own standard dropped the word support from its definition in 2025."],
-  { fill: "E3EEF6" });
-card(s, 4.8, 1.7, 3.7, 4.0, "2. Voluntary schemes do not reach",
-  ["Canada's provider-funded scheme reached 85,000 households.",
-   "", "Roughly three million are estimated to struggle to afford a connection."],
-  { fill: "E3EEF6" });
-card(s, 8.7, 1.7, 3.7, 4.0, "3. Funding without duty is reversible",
-  ["The United States connected 23 million households, then disconnected them in one budget cycle.",
-   "", "No federal replacement has passed since."],
-  { fill: "E3EEF6" });
-src(s, "Sources: references 12 to 17 on the project site.");
-s.addNotes("These three findings come from six countries. Ireland and Scotland are the two closest to Wales and are covered next.");
+s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Background" });
+s.addText("What we can measure, and what we cannot", { placeholder: "title" });
+stat(s, 0.95, 1.7, 3.5, "Strong", "Connection", "Connected Nations, ONS, National Survey for Wales. Countable from the supply side.");
+stat(s, 5.0, 1.7, 3.5, "Partial", "Skills", "Essential Digital Skills covers doing tasks, but maps poorly onto setting up and maintaining.");
+stat(s, 9.05, 1.7, 3.3, "Weak", "Judgement", "No UK source measures evaluating what to share, or digital wellbeing, at population scale.");
+s.addText("The one thing you can count without asking anyone is the thing we measure best. Policy keeps mistaking it for the whole.",
+  { x: 0.95, y: 4.5, w: 11.4, h: 0.8, fontSize: 17, color: GOLD, isTextBox: true, margin: 0, lineSpacingMultiple: 1.2 });
+src(s, "Source: our mapping against the Minimum Digital Living Standard, December 2026. Figure IS-F-002.");
+rail(s, 1);
 
-pres.addSection({ title: "Ireland" });
+pres.addSection({ title: "Problem" });
 
-s = pres.addSlide({ masterName: "DIVIDER", sectionTitle: "Ireland" });
+s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Problem" });
+s.addText("Three findings that hold across six countries", { placeholder: "title" });
+panel(s, 0.95, 1.65, 3.6, 3.9, "1. Human help is infrastructure",
+  ["Italy funds it.", "India institutionalises it.", "New Zealand names it as a role of government.", "",
+   "The UK's own standard dropped the word support from its definition in 2025."],
+  { headColor: GOLDL });
+panel(s, 4.85, 1.65, 3.6, 3.9, "2. Voluntary schemes do not reach",
+  ["Canada's provider-funded scheme reached 85,000 households.", "",
+   "Roughly three million are estimated to struggle to afford a connection."],
+  { headColor: GOLDL });
+panel(s, 8.75, 1.65, 3.6, 3.9, "3. Funding without duty is reversible",
+  ["The United States connected 23 million households, then disconnected them in one budget cycle.", "",
+   "No federal replacement has passed since."],
+  { headColor: GOLDL });
+src(s, "Sources: references 12 to 17.");
+rail(s, 2);
+
+pres.addSection({ title: "Evidence" });
+
+s = pres.addSlide({ masterName: "DIVIDER", sectionTitle: "Evidence" });
 s.addText("Ireland", { placeholder: "title" });
 s.addText("Name it as a risk before you write a strategy", { placeholder: "body" });
+rail(s, 3);
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Ireland" });
+s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
 s.addText("Ireland changed the sequence", { placeholder: "title" });
-s.addText([
-  { text: "Digital exclusion entered Ireland's National Risk Assessment for 2021 to 2022, which noted the need for an inclusive approach to digital transformation to bridge digital divides.", options: { breakLine: true, paraSpaceAfter: 12 } },
-  { text: "The national framework, Harnessing Digital, followed in 2022. The Digital Inclusion Roadmap, Digital for Good, followed in 2023.", options: { breakLine: true, paraSpaceAfter: 12 } },
-  { text: "Putting exclusion in the national risk register makes it everyone's problem rather than the technology department's. That is a sequencing choice, and it is free.", options: {} },
-], { x: 0.9, y: 1.6, w: 7.1, h: 3.2, fontSize: 15, color: C.text1, isTextBox: true, margin: 0, lineSpacingMultiple: 1.25 });
-card(s, 8.4, 1.6, 4.0, 3.2, "Who Irish evidence says is excluded",
-  ["Older people, by a distance.", "Then people with literacy difficulties.", "Then rural residents.", "Then non-native English speakers.", "", "50% of people aged 65 to 74 had never used the internet (2018)."]);
+focusText(s, 0.95, 1.65, 7.1, 3.4, [
+  { t: "Digital exclusion entered Ireland's National Risk Assessment for 2021 to 2022." },
+  { t: "The national framework, Harnessing Digital, followed in 2022. The Digital Inclusion Roadmap followed in 2023." },
+  { t: "Putting exclusion in the national risk register makes it everyone's problem rather than the technology department's.", on: true, size: 17 },
+  { t: "That is a sequencing choice, and it costs nothing.", gold: true, size: 15 },
+]);
+panel(s, 8.4, 1.65, 3.95, 3.4, "Who Irish evidence says is excluded",
+  ["Older people, by a distance.", "Then people with literacy difficulties.", "Then rural residents.",
+   "Then non-native English speakers.", "", "50% of people aged 65 to 74 had never used the internet (2018)."]);
 src(s, "Sources: references 22, 23 and 24.");
-s.addNotes("The transferable move is the risk register, not the roadmap.");
+rail(s, 3);
 
-pres.addSection({ title: "Scotland" });
-
-s = pres.addSlide({ masterName: "DIVIDER", sectionTitle: "Scotland" });
+s = pres.addSlide({ masterName: "DIVIDER", sectionTitle: "Evidence" });
 s.addText("Scotland", { placeholder: "title" });
 s.addText("Deliver at scale, then evaluate four times", { placeholder: "body" });
+rail(s, 3);
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Scotland" });
+s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
 s.addText("Connecting Scotland", { placeholder: "title" });
-s.addText([
-  { text: "Devices, connectivity and skills support for people on low incomes who were digitally excluded. More than 60,000 households across three phases.", options: { breakLine: true, paraSpaceAfter: 12 } },
-  { text: "It was evaluated at every phase and published. That is what makes it worth more to Wales than a larger programme nobody measured.", options: {} },
-], { x: 0.9, y: 1.6, w: 11.5, h: 1.3, fontSize: 16, color: C.text1, isTextBox: true, margin: 0, lineSpacingMultiple: 1.25 });
-stat(s, 0.9, 3.1, 3.6, "60,000+", "households reached", "Across three phases, with a digital champion model attached.");
-stat(s, 5.0, 3.1, 3.6, "50%", "said it was essential to getting a job", "Of phase 3 users in work; a further 44 per cent said it helped.");
-stat(s, 9.1, 3.1, 3.6, "4", "published evaluations", "Three phase evaluations plus a qualitative study with delivery organisations.");
+focusText(s, 0.95, 1.6, 11.4, 1.1, [
+  { t: "Devices, connectivity and skills support for people on low incomes. More than 60,000 households across three phases." },
+  { t: "It was evaluated at every phase and published. That is what makes it worth more to Wales than a larger programme nobody measured.", on: true, size: 16 },
+], 15);
+stat(s, 0.95, 3.1, 3.5, "60,000+", "households reached", "Across three phases, with a digital champion attached to each.");
+stat(s, 5.0, 3.1, 3.5, "50%", "said it was essential to a job", "Of phase 3 users in work. A further 44 per cent said it helped.");
+stat(s, 9.05, 3.1, 3.3, "4", "published evaluations", "Three phases plus a qualitative study with delivery organisations.");
 src(s, "Sources: references 18, 19, 20 and 21.");
-s.addNotes("Scale plus evaluation. The next two slides are the findings Wales should act on.");
+rail(s, 3);
 
-s = pres.addSlide({ masterName: "TITLE_ONLY", sectionTitle: "Scotland" });
+s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
 s.addText("The finding that changes how you measure", { placeholder: "title" });
-s.addShape(pres.ShapeType.roundRect, { x: 0.9, y: 1.7, w: 5.6, h: 4.2, rectRadius: 0.07,
-  fill: { color: THEME.colors.dk2 }, line: { color: THEME.colors.dk2, width: 1 }, objectName: "sharing stat" });
-s.addText("80%", { x: 1.3, y: 2.3, w: 4.8, h: 1.3, fontSize: 72, color: "FFFFFF", isTextBox: true, margin: 0 });
+s.addShape(pres.ShapeType.roundRect, { x: 0.95, y: 1.65, w: 5.5, h: 3.9, rectRadius: 0.06,
+  fill: { color: PANEL }, line: { color: GOLD, width: 1.5 }, objectName: "headline stat" });
+s.addText("80%", { x: 1.35, y: 2.1, w: 4.7, h: 1.4, fontSize: 78, color: GOLD, isTextBox: true, margin: 0, valign: "top" });
 s.addText("of Connecting Scotland households with children were sharing one device",
-  { x: 1.3, y: 3.8, w: 4.8, h: 1.5, fontSize: 16, color: "CADCFC", isTextBox: true, margin: 0, lineSpacingMultiple: 1.2 });
-s.addText([
-  { text: "62 per cent were sharing the device with their children. A further 18 per cent were sharing with children and other adults.", options: { breakLine: true, paraSpaceAfter: 12 } },
-  { text: "Why it matters for policy", options: { breakLine: true, bold: true, color: THEME.colors.accent1, paraSpaceAfter: 6 } },
-  { text: "A device issued to a household is a device shared by a household. Any measure that counts devices per person will overstate what each person actually has.", options: { breakLine: true, paraSpaceAfter: 12 } },
-  { text: "The UK's own Minimum Digital Living Standard is defined per household, while almost every UK data source measures individuals. Nothing currently measures the unit the standard is written in.", options: {} },
-], { x: 6.9, y: 1.7, w: 5.5, h: 4.2, fontSize: 14, color: C.text1, isTextBox: true, margin: 0, lineSpacingMultiple: 1.22 });
+  { x: 1.35, y: 3.65, w: 4.7, h: 1.4, fontSize: 16, color: INK, isTextBox: true, margin: 0, lineSpacingMultiple: 1.2, valign: "top" });
+focusText(s, 6.85, 1.65, 5.5, 3.9, [
+  { t: "62 per cent were sharing with their children. A further 18 per cent with children and other adults." },
+  { t: "A device issued to a household is a device shared by a household. Any measure counting devices per person overstates what each person has.", on: true },
+  { t: "The UK's Minimum Digital Living Standard is defined per household, while almost every UK data source measures individuals. Nothing measures the unit the standard is written in." },
+], 14);
 src(s, "Source: reference 19, Connecting Scotland phase 2 evaluation.");
-s.addNotes("This is the single most quotable number in the deck.");
+rail(s, 3);
+s.addNotes("The most quotable number in the deck. Pause here.");
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Scotland" });
+s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
 s.addText("The cliff at the end of a device programme", { placeholder: "title" });
-s.addText([
-  { text: "While they were on the programme, only 15 per cent of phase 1 users reported cost as a concern.", options: { breakLine: true, paraSpaceAfter: 12 } },
-  { text: "Almost 30 per cent said they would not be able to afford their own connection once support ended.", options: { breakLine: true, paraSpaceAfter: 12 } },
-  { text: "Delivery organisations put it plainly: devices can be found, recycled or donated. Free data cannot.", options: {} },
-], { x: 0.9, y: 1.6, w: 7.1, h: 2.6, fontSize: 15, color: C.text1, isTextBox: true, margin: 0, lineSpacingMultiple: 1.25 });
-card(s, 8.4, 1.6, 4.0, 2.6, "The design lesson",
+focusText(s, 0.95, 1.65, 7.1, 3.2, [
+  { t: "While on the programme, only 15 per cent of phase 1 users reported cost as a concern." },
+  { t: "Almost 30 per cent said they could not afford their own connection once support ended.", on: true, size: 17 },
+  { t: "Delivery organisations put it plainly: devices can be found, recycled or donated. Free data cannot." },
+  { t: "No evaluation participant felt demand had been met.", gold: true, size: 16 },
+]);
+panel(s, 8.4, 1.65, 3.95, 3.2, "The design lesson",
   ["Fund the connection, not only the hardware.", "", "A device without sustained data moves the problem rather than solving it."],
-  { fill: "F6ECD9", headColor: THEME.colors.accent3 });
-s.addText("No evaluation participant felt demand had been met.",
-  { x: 0.9, y: 4.6, w: 11.5, h: 0.5, fontSize: 17, color: THEME.colors.accent1, isTextBox: true, margin: 0 });
+  { headColor: GOLDL, border: GOLD });
 src(s, "Sources: references 18 and 21.");
+rail(s, 3);
 
-pres.addSection({ title: "England" });
-
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "England" });
-s.addText("Is England behind? Partly, and not in the way usually claimed", { placeholder: "title" });
-s.addText([
-  { text: "What is true", options: { breakLine: true, bold: true, color: THEME.colors.accent1, paraSpaceAfter: 6 } },
-  { text: "Westminster came later to a dedicated plan. Scotland was delivering devices at scale from 2020; Ireland had digital exclusion in its national risk register by 2021. The UK Digital Inclusion Action Plan was published in 2025, with a progress report in 2026.", options: { breakLine: true, paraSpaceAfter: 12 } },
-  { text: "There is also no England-specific delivery programme comparable to Connecting Scotland.", options: { breakLine: true, paraSpaceAfter: 14 } },
-  { text: "What is not true", options: { breakLine: true, bold: true, color: THEME.colors.accent1, paraSpaceAfter: 6 } },
-  { text: "England has not been left alone. There is a plan, a dedicated unit in DSIT, a responsible minister, and parliamentary scrutiny through the Lords Communications and Digital Committee.", options: {} },
-], { x: 0.9, y: 1.6, w: 7.3, h: 4.0, fontSize: 14, color: C.text1, isTextBox: true, margin: 0, lineSpacingMultiple: 1.22 });
-card(s, 8.5, 1.6, 3.9, 3.3, "An open question we have not answered",
-  ["Whether any of these governments frames digital access as a right rather than as a service or an economic good.",
-   "", "We have not verified that framing in any of the documents, so we do not claim it."],
-  { fill: "EFE8D8", headColor: THEME.colors.accent6 });
+s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
+s.addText("Is England behind? Partly, and not as usually claimed", { placeholder: "title" });
+focusText(s, 0.95, 1.65, 7.3, 3.9, [
+  { t: "What is true", gold: true, size: 14, gap: 5 },
+  { t: "Westminster came later to a dedicated plan. Scotland was delivering devices at scale from 2020. Ireland had exclusion in its risk register by 2021. The UK plan arrived in 2025.", on: true, size: 14 },
+  { t: "There is also no England-specific delivery programme comparable to Connecting Scotland.", on: true, size: 14 },
+  { t: "What is not true", gold: true, size: 14, gap: 5 },
+  { t: "England has not been left alone. There is a plan, a dedicated unit in DSIT, a responsible minister, and Lords scrutiny.", size: 14 },
+]);
+panel(s, 8.55, 1.65, 3.8, 3.3, "An open question we have not answered",
+  ["Whether any of these governments frames digital access as a right rather than a service or an economic good.", "",
+   "We have not verified that framing, so we do not claim it."],
+  { headColor: "C98A4B" });
 src(s, "Sources: references 4, 5 and 7.");
-s.addNotes("Be careful here. The honest position is a timing and delivery gap, not an absence. The rights framing is unverified and is flagged as such.");
+rail(s, 3);
+s.addNotes("Hold the line here. Timing and delivery gap, not absence. The rights framing is unverified and flagged.");
 
-pres.addSection({ title: "What Wales can do" });
+pres.addSection({ title: "Lessons" });
 
-s = pres.addSlide({ masterName: "TITLE_ONLY", sectionTitle: "What Wales can do" });
+s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Lessons" });
 s.addText("Four things Wales can adopt", { placeholder: "title" });
-card(s, 0.9, 1.7, 5.6, 2.2, "1. Put it in the risk register",
-  ["Follow Ireland. Classify digital exclusion as a social risk, not only a digital policy objective.", "Cost: nothing."], { fill: "E3EEF6" });
-card(s, 6.8, 1.7, 5.6, 2.2, "2. Fund the connection, not just the device",
-  ["Follow Scotland's evidence. Sustained data is the part that fails when a programme ends."], { fill: "E3EEF6" });
-card(s, 0.9, 4.1, 5.6, 2.2, "3. Measure the household",
-  ["Eighty per cent of households with children shared one device. Counting by individual overstates what each person has."], { fill: "E3EEF6" });
-card(s, 6.8, 4.1, 5.6, 2.2, "4. Fund the human help",
-  ["Italy pays facilitators in libraries and job centres. Wales already has the venues and the staff."], { fill: "E3EEF6" });
-s.addNotes("Each one is traceable to a specific published evaluation, named in the references.");
+panel(s, 0.95, 1.65, 5.5, 2.0, "1. Put it in the risk register",
+  ["Follow Ireland. Classify digital exclusion as a social risk, not only a digital policy objective. Cost: nothing."],
+  { headColor: GOLDL });
+panel(s, 6.85, 1.65, 5.5, 2.0, "2. Fund the connection, not just the device",
+  ["Follow Scotland's evidence. Sustained data is the part that fails when a programme ends."],
+  { headColor: GOLDL });
+panel(s, 0.95, 3.85, 5.5, 2.0, "3. Measure the household",
+  ["Eighty per cent of households with children shared one device. Counting by individual overstates access."],
+  { headColor: GOLDL });
+panel(s, 6.85, 3.85, 5.5, 2.0, "4. Fund the human help",
+  ["Italy pays facilitators in libraries and job centres. Wales already has the venues and the staff."],
+  { headColor: GOLDL });
+rail(s, 4);
 
-s = pres.addSlide({ masterName: "DARK_TITLE", sectionTitle: "What Wales can do" });
+s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Lessons" });
+s.addText("Six decisions still open for Wales", { placeholder: "title" });
+s.addText("Each has been settled somewhere else. The gold option is where the published evidence points, not our recommendation.",
+  { x: 0.95, y: 1.32, w: 11.4, h: 0.32, fontSize: 12, color: FADE, isTextBox: true, margin: 0 });
+const DEC = [
+  ["Is exclusion a risk or a programme?", "A national risk, owned across government", "A digital policy objective", "Ireland [22]"],
+  ["What is the unit of measurement?", "The household, as the standard defines it", "The individual, as surveys do", "Scotland [19]"],
+  ["What gets funded?", "Sustained connection, with devices", "Devices alone", "Scotland [18]"],
+  ["Is human help paid for?", "Funded facilitators in existing venues", "Informal help from relatives", "Italy [12]"],
+  ["Is the standard a duty or a target?", "A duty on someone to meet it", "A target, funded year to year", "US [15] [16]"],
+  ["Who defines what counts as enough?", "Communities lead on their own measures", "Set nationally, applied locally", "New Zealand [11]"],
+];
+DEC.forEach((d, i) => {
+  const y = 1.78 + i * 0.75;
+  s.addShape(pres.ShapeType.ellipse, { x: 0.95, y: y + 0.12, w: 0.3, h: 0.3,
+    fill: { color: GOLD }, line: { color: GOLD, width: 1 }, objectName: "num " + (i + 1) });
+  s.addText(String(i + 1), { x: 0.95, y: y + 0.15, w: 0.3, h: 0.25, fontSize: 12, color: BG,
+    align: "center", isTextBox: true, margin: 0 });
+  s.addText(d[0], { x: 1.42, y: y + 0.08, w: 3.0, h: 0.6, fontSize: 12.5, color: INK,
+    isTextBox: true, margin: 0, valign: "middle" });
+  s.addShape(pres.ShapeType.roundRect, { x: 4.55, y: y, w: 3.5, h: 0.58, rectRadius: 0.1,
+    fill: { color: PANEL }, line: { color: GOLD, width: 1.5 }, objectName: "pick " + (i + 1) });
+  s.addText(d[1], { x: 4.7, y: y, w: 3.2, h: 0.58, fontSize: 11.5, color: INK,
+    isTextBox: true, margin: 0, valign: "middle" });
+  s.addShape(pres.ShapeType.roundRect, { x: 8.2, y: y, w: 2.9, h: 0.58, rectRadius: 0.1,
+    fill: { color: BG }, line: { color: LINE, width: 1 }, objectName: "alt " + (i + 1) });
+  s.addText(d[2], { x: 8.35, y: y, w: 2.6, h: 0.58, fontSize: 11.5, color: FADE,
+    isTextBox: true, margin: 0, valign: "middle" });
+  s.addText(d[3], { x: 11.25, y: y, w: 1.15, h: 0.58, fontSize: 10.5, color: MUTED,
+    isTextBox: true, margin: 0, valign: "middle" });
+});
+s.addText("Already settled: a UK plan exists, Wales has a delivery programme, and MDLS is the framework in use.",
+  { x: 0.95, y: 6.3, w: 11.4, h: 0.3, fontSize: 11, color: FADE, italic: true, isTextBox: true, margin: 0 });
+rail(s, 4);
+s.addNotes("Figure IS-F-005 on the site carries the same six decisions with full sources.");
+
+pres.addSection({ title: "Ask" });
+
+s = pres.addSlide({ masterName: "COVER", sectionTitle: "Ask" });
 s.addText("What we are asking for", { placeholder: "title" });
 s.addText([
-  { text: "Fieldwork in Welsh communities to test what a minimum digital life actually means here, using card sorting and focus groups, before anyone commissions another survey.", options: { breakLine: true, fontSize: 16 } },
-  { text: "The full research design, the evidence behind every claim in this deck, and the open questions are published and citable.", options: { fontSize: 13, color: "A9B7C6" } },
+  { text: "Fieldwork in Welsh communities to test what a minimum digital life actually means here, using card sorting and focus groups, before anyone commissions another survey.", options: { breakLine: true, fontSize: 16, color: INK } },
+  { text: "The research design, the evidence behind every claim in this deck, and the open questions are published and citable.", options: { fontSize: 13, color: FADE } },
 ], { placeholder: "body" });
-s.addShape(pres.ShapeType.rect, { x: 0, y: 7.12, w: 13.3, h: 0.38, fill: { color: THEME.colors.accent1 }, objectName: "base" });
+s.addShape(pres.ShapeType.line, { x: 0.95, y: 2.35, w: 1.6, h: 0, line: { color: GOLD, width: 2 }, objectName: "mark" });
+rail(s, 5);
 
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "What Wales can do" });
+s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Ask" });
 s.addText("References", { placeholder: "title" });
 s.addText([
   { text: "4, 5   Department for Science, Innovation and Technology. 2025, 2026. Digital Inclusion Action Plan: First Steps; One Year On.", options: { breakLine: true, paraSpaceAfter: 7 } },
@@ -255,8 +331,11 @@ s.addText([
   { text: "17   Institute for Research on Public Policy. 2023. Conquering the Next Frontier in Bridging the Digital Divide.", options: { breakLine: true, paraSpaceAfter: 7 } },
   { text: "18, 19, 20, 21   Scottish Government. 2021, 2022. Connecting Scotland evaluations, phases 1 to 3 and qualitative research.", options: { breakLine: true, paraSpaceAfter: 7 } },
   { text: "22, 23, 24   Government of Ireland. 2023. Digital for Good; Citizens Information Board. 2022. Digital Exclusion and e-Government in Ireland; Age and Opportunity. 2022. Research on digital access and older persons.", options: { breakLine: true, paraSpaceAfter: 10 } },
-  { text: "Full numbered reference list, with what each source is and how it is used: pranjal-jain-hci.github.io/inclusion-slipbox/maps/references", options: { color: THEME.colors.accent1 } },
-], { x: 0.9, y: 1.6, w: 11.5, h: 4.7, fontSize: 11.5, color: C.text1, isTextBox: true, margin: 0, lineSpacingMultiple: 1.15 });
+], { x: 0.95, y: 1.65, w: 11.4, h: 3.6, fontSize: 11.5, color: MUTED, isTextBox: true, margin: 0,
+     valign: "top", lineSpacingMultiple: 1.15 });
+s.addText("Full numbered reference list, with what each source is and how it is used: pranjal-jain-hci.github.io/inclusion-slipbox/maps/references",
+  { x: 0.95, y: 5.35, w: 11.4, h: 0.4, fontSize: 12, color: GOLD, isTextBox: true, margin: 0 });
+rail(s, 5);
 
 (async () => {
   await pres.writeFile({ fileName: "wales-digital-inclusion.pptx" });
