@@ -20,6 +20,9 @@ Three steps. Start here if you are new.
 ### [[Research synthesis December 2026]]
 What we have found so far, in one page.
 
+### [[Work plan]]
+What has been done, and what comes next.
+
 ### [[Everything in the slipbox]]
 Every map, reading list and data source.
 

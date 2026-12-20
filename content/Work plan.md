@@ -1,0 +1,132 @@
+---
+title: Work plan
+id: 202612201200
+type: map
+tags:
+  - type/map
+---
+
+> [!summary] In short
+> What has been done, what is being done, and what comes next. This page is the record. If work stops for a week or a month, start here and pick up the next unticked item.
+
+## How to use this page
+
+Every task has a status: **done**, **doing**, **next**, or **later**. When a task is finished, move it to the log at the bottom with the date and what came out of it.
+
+The rule that governs all of it: nothing goes on the site unverified. A claim either links to a source note that links to the original, or it is marked as a question. See [[Decisions so far]], decision 13.
+
+## The standing protocol
+
+Before adding anything, this is the sequence.
+
+1. Find the primary source. A government publication, a peer-reviewed paper, a national statistics release. Not a news summary, not an aggregator, not a search snippet.
+2. Read it, not a quotation of it. Where only part has been read, say which part.
+3. Write a literature note saying what it measured, what it found, and what it cannot tell you.
+4. Link the note into at least one map and one idea note.
+5. Add it to [[References]].
+6. Only then write the claim anywhere else on the site.
+
+Where a source contradicts one already here, write a disagreement note rather than picking a side. See [[Recording disagreements]].
+
+## A. Verify what is already here
+
+| # | Task | Status |
+| --- | --- | --- |
+| A1 | Read the MDLS 2025 full report beyond the first section. Only the opening has been read | next |
+| A2 | Read the MDLS report for households with children in full | next |
+| A3 | Turn the eight international sources in [[What other countries have tried]] into literature notes | next |
+| A4 | Turn the five warm expert references in [[Research agenda]] into literature notes | next |
+| A5 | Check UK-34 Digital Youth Index and UK-35 DWP research. Both notes say details to check | next |
+| A6 | Fix the Digital Poverty Alliance link, which points at a library page rather than the report | later |
+| A7 | Find the missing year on the one source in the reading list that has none | later |
+
+## B. The nations closest to Wales
+
+Australia and India are instructive. Scotland and Ireland are comparable. This workstream matters more than the one already done.
+
+| # | Task | Status |
+| --- | --- | --- |
+| B1 | Scotland: current digital inclusion policy and what is known about its results | done |
+| B2 | Ireland: current digital inclusion policy and what is known about its results | done |
+| B3 | England: what the DSIT plan means in practice at local level, beyond the national document | next |
+| B6 | Read the four Connecting Scotland evaluations in full. Only the summaries have been read | next |
+| B7 | Read Digital for Good, Ireland's Digital Inclusion Roadmap, in full | next |
+| B8 | Read the Irish HCI and usable security work on older adults, which is directly relevant to [[Research agenda]] | next |
+| B4 | Northern Ireland | later |
+| B5 | A comparison note on what the four UK nations do differently, and why Wales diverges | next |
+
+## C. Theory and the HCI literature
+
+Reading this as an HCI researcher rather than a policy analyst means the framings matter as much as the figures.
+
+| # | Task | Status |
+| --- | --- | --- |
+| C1 | The levels of the digital divide: access, skills and usage, outcomes. Van Dijk, Helsper, van Deursen, Scheerder | next |
+| C2 | ICTD literature on intermediaries and infomediaries, which is where India's model was theorised | next |
+| C3 | CHI, CSCW and ASSETS work on digital exclusion from public services | next |
+| C4 | Whether the capability approach adds anything over MDLS, or just renames it | later |
+
+## D. Wales and Swansea
+
+| # | Task | Status |
+| --- | --- | --- |
+| D1 | The latest National Survey for Wales digital figures, read from the release not a summary | next |
+| D2 | The status of the Welsh Government digital strategy, and whether a new one has been published | next |
+| D3 | Senedd Equality, Human Rights and Social Justice Committee evidence on digital inclusion | next |
+| D4 | Whether DERI publishes at a geography fine enough to show the Bay Campus and Castle ward contrast in [[Why we ask who gets online]] | next |
+| D5 | Whether a Welsh equivalent of Te Whata Kōrero exists. See [[Who defines the measure decides who counts]] | later |
+
+## F. Culture, habit and history
+
+Added 20 December. The site currently treats Wales as one place and people as individuals with skills. Both are wrong. What people do online is shaped by how they live, what they can afford, where they live, and what happened to that place before they were born. See [[Culture, habit and history in Wales]].
+
+| # | Task | Status |
+| --- | --- | --- |
+| F1 | Divide Wales into meaningful sections rather than treating it as one unit: valleys and former coalfield, rural west and north, coastal cities, border areas | drafted, needs sourcing |
+| F2 | Socioeconomic patterning: what WIMD and income data say about how digital exclusion maps onto deprivation in Wales | next |
+| F3 | Habit and everyday practice: what the research says about how people on low incomes actually use data, devices and public access, including mobile-only use | next |
+| F4 | Welsh language as a factor, not a footnote: provision, content, and whether services exist in Welsh at the point of need | next |
+| F5 | Industrial history and institutional trust: whether the legacy of deindustrialisation shapes engagement with state digital services | later |
+| F6 | Read the HCI and ICTD literature on culture and technology appropriation rather than importing a deficit model | next |
+
+## E. Method and upkeep
+
+| # | Task | Status |
+| --- | --- | --- |
+| E1 | Regenerate [[References]] whenever literature notes are added | standing |
+| E2 | Write disagreement notes wherever two sources conflict | standing |
+| E3 | Keep this page current. A task finished and not logged is a task that gets done twice | standing |
+
+## Log of what has been done
+
+Newest first. Each entry says what was produced and what it rests on.
+
+### 20 December 2026, later
+
+Added [[Scotland and Ireland]], the two closest comparators. Scotland's Connecting Scotland was evaluated four times, which makes it the best intervention evidence we have. Its phase 2 survey found 62 per cent of households with children sharing the programme device with those children and a further 18 per cent sharing with children and other adults, which is direct evidence for the household unit argument. That evidence has been added to [[Proxy and shared use is invisible in statistics]].
+
+Ireland classified digital exclusion as a social risk in its National Risk Assessment before writing a roadmap, which is a different and possibly better sequence.
+
+Opened workstream F, culture, habit and history, after Pranjal pointed out the site treats Wales as one place and people as individuals with skill scores. Drafted [[Culture, habit and history in Wales]]. Most of it is open questions, deliberately.
+
+Created this page, so that work survives between sessions.
+
+### 20 December 2026
+
+Added [[What other countries have tried]], covering Australia, New Zealand, Italy, India, the United States and Canada, with eight sources. Three idea notes came out of it: [[Human help is the part every country ends up paying for]], [[A subsidy without a duty can be switched off]], [[Who defines the measure decides who counts]]. Sources retrieved but not yet read in full, which is task A3.
+
+Recorded decision 6c: comparison for learning is in scope, building other countries' evidence bases is not.
+
+### 19 December 2026
+
+Added [[Research agenda]]: one hypothesis and five research questions with HCI methods, grounded in the warm expert literature from Bakardjieva onwards. References listed but not yet written up as notes, which is task A4.
+
+Redrew the MDLS material as two diagrams plus a tree, after establishing that the MDLS reports contain no figure of their own. Corrected an error that merged internet connection into digital goods and services.
+
+Verified the MDLS definition against the printed report rather than quotations, and established that the word support was dropped in the 2025 version. Verified the authorship.
+
+Added [[About this site]], the policy footer, and the design decisions record. Corrected the description of Digital Inclusion Wales after Pranjal pointed out it was wrong: it works with organisations and does not provide training directly to people.
+
+### 18 December 2026
+
+Built the site: Quartz, the Zettelkasten vault, 35 UK sources, the research synthesis, and the reading aids. Published to GitHub Pages.

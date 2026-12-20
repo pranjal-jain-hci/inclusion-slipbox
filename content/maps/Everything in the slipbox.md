@@ -11,11 +11,14 @@ tags:
 
 ## Start with these
 
+- [[Work plan]] what is done, what is next
+
 - [[References]] every source we have read, grouped by theme
 - [[The MDLS framework]] the baseline we build on
 
 ## Learning from elsewhere
 
+- [[Scotland and Ireland]] the closest comparators to Wales
 - [[What other countries have tried]] Australia, New Zealand, Italy, India, the US and Canada
 
 ## Where we are going
@@ -34,6 +37,7 @@ tags:
 ## By place
 
 - [[UK and Wales map]]
+- [[Culture, habit and history in Wales]]
 
 Parked until the UK and Wales work is further along: [[Italy map]], [[India map]], [[Global North and South map]].
 

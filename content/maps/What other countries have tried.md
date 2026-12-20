@@ -99,7 +99,7 @@ Every figure on this page comes from a source retrieved in December 2026, and th
 
 To do: write each of these up as a literature note with what it actually measured, and add them to [[References]]. Until that happens, treat this page as a well-sourced briefing, not as a literature review.
 
-To check: whether Scotland or Ireland have comparable schemes, which we have not looked at and which are closer analogues to Wales than any country here.
+Scotland and Ireland, the closest analogues to Wales, are now covered separately in [[Scotland and Ireland]].
 
 ## Sources
 
