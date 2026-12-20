@@ -56,14 +56,18 @@ Caution gold appears twice in the whole deck. If it appears more often it stops 
 | Context | Headings | Body | Furniture |
 | --- | --- | --- | --- |
 | Website | Lexend | Lexend | IBM Plex Mono |
-| Deck | Cambria | Calibri | Calibri |
+| Deck | Lexend | Lexend | IBM Plex Mono |
 | Diagrams | System sans | System sans | System sans |
 
 Three different answers, with reasons.
 
 The website self-hosts Lexend and IBM Plex Mono from the repository, so nothing is requested from Google, the site works on a restricted connection, and no reader ever sees a serif fallback. A site about digital inclusion should not break on a bad connection.
 
-The deck uses Cambria and Calibri because those ship with Office. The deck travels to a policymaker's laptop and has to render correctly there without the fonts going with it. This is the one place we do not use the site typeface, and portability is the reason.
+The deck uses Lexend too, as of 20 December 2026. It previously used Cambria and Calibri because those ship with Office, and the deck travels to other people's laptops. That was a documented deviation, and the deviation has now been removed: the site and the deck use one typeface.
+
+Portability is handled rather than ignored. **Send the PDF.** PDF embeds the fonts, so a recipient sees Lexend whether or not they have it. The .pptx is the editable copy, and anyone editing it who does not have Lexend installed will see a substitute. Lexend is open source under the SIL Open Font License, so it can be sent with the deck or downloaded freely, and that is the instruction to give alongside the editable file.
+
+This is the general rule for anything else we make: one typeface across every output, and where a format cannot carry the font, ship the format that can.
 
 Diagrams are SVG files loaded as images, which cannot use a web font at all, so they name the reader's own system sans.
 

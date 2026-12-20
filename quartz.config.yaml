@@ -47,7 +47,10 @@ plugins:
     layout:
       position: beforeBody
       priority: 30
+  # Upstream footer disabled: our vendored copy renders the message after the links.
   - source: "@quartz-community/footer"
+    enabled: false
+  - source: ./plugins/site-footer
     enabled: true
     options:
       links:
@@ -58,7 +61,14 @@ plugins:
         "Senedd scrutiny: Equality, Human Rights and Social Justice Committee": https://senedd.wales/committees/equality-human-rights-and-social-justice-committee/
         "Lords scrutiny: Communications and Digital Committee": https://committees.parliament.uk/committee/170/communications-and-digital-committee/
         GitHub: https://github.com/pranjal-jain-hci/inclusion-slipbox
-        "Content licence (CC BY 4.0)": https://creativecommons.org/licenses/by/4.0/
+      message: >-
+        <span class="footer-design"><strong>Design decisions.</strong>
+        Lexend throughout, on the site and in the deck, chosen for reading comfort.
+        Headings separate by weight and colour, not by size. One accent colour, used sparingly.
+        Emphasis carries colour rather than italics. Body text is capped at 70 characters a line.
+        Every figure, table and instrument has a citable identifier.
+        <a href="https://pranjal-jain-hci.github.io/inclusion-slipbox/start-here/design-system">Read the full design system</a>.</span>
+        <span class="footer-licence"><a href="https://creativecommons.org/licenses/by/4.0/">Content licence (CC BY 4.0)</a></span>
   # GitHub Pages sets the address itself, so no CNAME file is needed.
   - source: "@quartz-community/cname"
     enabled: false

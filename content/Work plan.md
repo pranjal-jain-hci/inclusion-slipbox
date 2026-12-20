@@ -188,6 +188,18 @@ Added 20 December 2026. See [[Where we can publish]] and [[How we choose where t
 | M5 | Agree authorship and CRediT roles across Pranjal, Fabio and Nervo before the first paper | next |
 | M6 | Watch for open committee calls for written evidence | ongoing |
 
+## N. Found in the audit of 20 December
+
+Things asked for earlier that were missed or left half done.
+
+| # | Task | Status |
+| --- | --- | --- |
+| N1 | Merge [[What other countries do]] and [[What other countries have tried]], which overlap. Both now carry a warning | next |
+| N2 | Write the page on AI and digital inclusion. Asked for in the brief, mentioned on four pages, has no page of its own | next |
+| N3 | Write the page reading digital inclusion alongside financial and health inclusion. Named in [[About this site]] and decided, but never written | next |
+| N4 | Fill the standing record in [[Dyfatty Junction, the record]] from what is already known | waiting on Pranjal |
+| N5 | Start five-line field notes after each hub session | waiting on Pranjal |
+
 ## Pending decisions
 
 These need Pranjal's answer before work continues on them.
@@ -201,6 +213,16 @@ These need Pranjal's answer before work continues on them.
 ## Log of what has been done
 
 Newest first. Each entry says what was produced and what it rests on.
+
+### 20 December 2026, ninth session
+
+Made the typography consistent across site and deck, which had been documented as a deviation rather than fixed. The deck now uses Lexend, matching the website. Lexend was converted to TTF so the deck could be checked visually rather than guessed at, the deck was rebuilt and revalidated, and every slide was inspected for overflow, because Lexend is wider than Calibri. One citation that wrapped badly was fixed. Portability is now handled by shipping the PDF, which embeds the font, rather than by using a different typeface.
+
+Rebuilt the footer. The upstream Quartz footer plugin renders its message before the links, and the message was wanted after them. Rather than reorder with CSS, which would have made the focus order disagree with the visual order on a site about inclusion, the plugin was vendored locally as site-footer and the component reordered. The footer now carries the policy links, then the design decisions with a link to [[Design system]], then the content licence on its own line. The deploy workflow was changed to install plugins from the config rather than from a lockfile that is deliberately not committed.
+
+Wrote [[Dyfatty Junction, the record]], the empirical record of the hub work, as a structure showing what is recorded and what is missing.
+
+Audited the whole project for things asked for and missed. Found two overlapping country pages, no page on AI despite it being in the brief, and no page on the financial and health inclusion lens despite it being a recorded decision. Opened workstream N.
 
 ### 20 December 2026, eighth session
 

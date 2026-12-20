@@ -11,6 +11,9 @@ tags:
 > [!summary] In short
 > Seven places have tried to measure digital inclusion properly. Australia built an index and kept it for ten years. New Zealand built a framework and shelved it. Canada attached a legal duty. The United States funded a subsidy and then stopped. India separates owning a device from using one, which is the single most useful thing on this page for us. This note sets out what Wales could take from each.
 
+> [!warning] Overlapping page
+> This page and [[What other countries have tried]] cover the same ground and were written five days apart. They have not been merged, and references may differ between them. Check both before citing either. Task N1.
+
 ## A note on scope
 
 [[Decisions so far]] parks Italy, India and the Global North and South comparison. This page does not reopen them as country studies. It looks outward for one purpose: to find measurement practice that Wales could adopt, and mistakes Wales could avoid. Country detail beyond that stays parked.

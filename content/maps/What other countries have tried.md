@@ -11,6 +11,9 @@ tags:
 > [!summary] In short
 > Six countries, six approaches. The clearest pattern is that every country making progress has built a layer of paid human help, and the UK is the one that just removed the word support from its standard. The second clearest is that voluntary schemes and unfunded subsidies both fail, in different ways.
 
+> [!warning] Overlapping page
+> This page and [[What other countries do]] cover the same ground and were written five days apart. They have not been merged, and references may differ between them. Check both before citing either. Task N1.
+
 ## Why this page exists, given our scope
 
 We decided in [[Decisions so far]] to work on the UK and Wales only, and to park Italy and India. This page does not reverse that. We are not building evidence bases for other countries. We are reading what they have already tried, so Wales does not spend five years discovering it.

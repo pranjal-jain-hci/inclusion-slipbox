@@ -276,3 +276,27 @@ article h4[id^="r"] {
   font-family: var(--codeFont);
   color: var(--secondary);
 }
+
+// Footer: the design-decisions note and the licence each sit on their own line,
+// below the policy links. Set as block so they never run together.
+footer .footer-message {
+  margin-top: 1rem;
+  max-width: 70ch;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--gray);
+
+  .footer-design,
+  .footer-licence {
+    display: block;
+  }
+
+  .footer-licence {
+    margin-top: 0.5rem;
+  }
+
+  strong {
+    font-weight: 600;
+    color: var(--dark);
+  }
+}

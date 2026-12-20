@@ -2,8 +2,8 @@ const pptxgen = require("pptxgenjs");
 
 const THEME = {
   name: "Inclusion Slipbox Dark",
-  headFontFace: "Cambria",
-  bodyFontFace: "Calibri",
+  headFontFace: "Lexend",
+  bodyFontFace: "Lexend",
   colors: {
     dk1: "FBF7EE", lt1: "1F1D1A",      // dk1 is the TEXT colour on this dark deck
     dk2: "D2A33C", lt2: "2A2621",
@@ -284,7 +284,7 @@ const DEC = [
   ["What gets funded?", "Sustained connection, with devices", "Devices alone", "Scotland [18]"],
   ["Is human help paid for?", "Funded facilitators in existing venues", "Informal help from relatives", "Italy [12]"],
   ["Is the standard a duty or a target?", "A duty on someone to meet it", "A target, funded year to year", "US [15] [16]"],
-  ["Who defines what counts as enough?", "Communities lead on their own measures", "Set nationally, applied locally", "New Zealand [11]"],
+  ["Who defines what counts as enough?", "Communities lead on their own measures", "Set nationally, applied locally", "NZ [11]"],
 ];
 DEC.forEach((d, i) => {
   const y = 1.78 + i * 0.75;
