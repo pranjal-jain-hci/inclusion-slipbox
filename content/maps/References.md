@@ -23,19 +23,31 @@ To cite a figure or table from this site rather than a work we read, see [[Figur
 
 #### R1
 
-Katherine Hill, Chloe Blackwell, Eleanor Balchin, Emma Stone, and Simeon Yates. 2025. *A Minimum Digital Living Standard for UK Households*. Retrieved December 2026 from https://mdls.org.uk/wp-content/uploads/2025/06/MDLS-Full-Report-Final-Tagged.pdf
+A Minimum Digital Living Standard for UK Households
+
+Katherine Hill, Chloe Blackwell, Eleanor Balchin, Emma Stone, and Simeon Yates · Retrieved December 2026 from, 2025
+
+https://mdls.org.uk/wp-content/uploads/2025/06/MDLS-Full-Report-Final-Tagged.pdf
 
 The baseline this whole site builds on. Defines what a household needs through deliberative groups rather than expert judgement. We use it in [[The MDLS framework]], and figures IS-F-001 to IS-F-003 are drawn from or against it. Contains no diagrams, which is why we drew our own.
 
 #### R2
 
-Minimum Digital Living Standard project. 2024. *A Minimum Digital Living Standard for Households with Children*. Retrieved December 2026 from https://mdls.org.uk/wp-content/uploads/2024/03/MDLS-final-report-v1.11-1.pdf
+A Minimum Digital Living Standard for Households with Children
+
+Minimum Digital Living Standard project · Retrieved December 2026 from, 2024
+
+https://mdls.org.uk/wp-content/uploads/2024/03/MDLS-final-report-v1.11-1.pdf
 
 The earlier, narrower version. We use it for the definition that includes the word support, which the 2025 report drops, and for the figure of 3.69 million households with children below the standard.
 
 #### R3
 
-Cwmpas. 2025. *Digital Inclusion Wales*. Retrieved December 2026 from https://cwmpas.coop/digital-inclusion-wales/
+Digital Inclusion Wales
+
+Cwmpas · Retrieved December 2026 from, 2025
+
+https://cwmpas.coop/digital-inclusion-wales/
 
 The Welsh Government programme, delivered by Cwmpas with Good Things Foundation and the University of Liverpool. We use it in [[About this site]] to say what we are not. Its own page states it will not provide training directly to people.
 
@@ -43,31 +55,51 @@ The Welsh Government programme, delivered by Cwmpas with Good Things Foundation 
 
 #### R4
 
-Department for Science, Innovation and Technology. 2025. *Digital Inclusion Action Plan: First Steps*. Retrieved December 2026 from https://www.gov.uk/government/publications/digital-inclusion-action-plan-first-steps
+Digital Inclusion Action Plan: First Steps
+
+Department for Science, Innovation and Technology · Retrieved December 2026 from, 2025
+
+https://www.gov.uk/government/publications/digital-inclusion-action-plan-first-steps
 
 The current Westminster plan. Linked in the site footer as one of the policies we track.
 
 #### R5
 
-Department for Science, Innovation and Technology. 2026. *Digital Inclusion Action Plan: One Year On*. Retrieved December 2026 from https://www.gov.uk/government/publications/digital-inclusion-action-plan-one-year-on
+Digital Inclusion Action Plan: One Year On
+
+Department for Science, Innovation and Technology · Retrieved December 2026 from, 2026
+
+https://www.gov.uk/government/publications/digital-inclusion-action-plan-one-year-on
 
 The progress report on R4.
 
 #### R6
 
-Welsh Government. 2026. *Digital inclusion: overview*. Retrieved December 2026 from https://www.gov.wales/digital-inclusion-overview
+Digital inclusion: overview
+
+Welsh Government · Retrieved December 2026 from, 2026
+
+https://www.gov.wales/digital-inclusion-overview
 
 Welsh Government's own statement of its digital inclusion position.
 
 #### R7
 
-House of Lords Communications and Digital Committee. 2023. *Digital exclusion*. HL Paper 219. Retrieved December 2026 from https://committees.parliament.uk/committee/170/communications-and-digital-committee/
+Digital exclusion
+
+House of Lords Communications and Digital Committee · HL Paper 219, 2023 · Retrieved December 2026 from
+
+https://committees.parliament.uk/committee/170/communications-and-digital-committee/
 
 Westminster scrutiny. The committee page is linked in the footer; the report itself is in the UK source list below.
 
 #### R8
 
-Senedd Cymru. 2026. *Equality, Human Rights and Social Justice Committee*. Retrieved December 2026 from https://senedd.wales/committees/equality-human-rights-and-social-justice-committee/
+Equality, Human Rights and Social Justice Committee
+
+Senedd Cymru · Retrieved December 2026 from, 2026
+
+https://senedd.wales/committees/equality-human-rights-and-social-justice-committee/
 
 The Senedd committee that scrutinises this area, established 16 June 2026 in the Seventh Senedd. Successor to the Equality and Social Justice Committee.
 
@@ -75,13 +107,19 @@ The Senedd committee that scrutinises this area, established 16 June 2026 in the
 
 #### R9
 
-Australian Digital Inclusion Index. 2025. *Measuring Australia's digital divide: the 2025 findings*. Retrieved December 2026 from https://digitalinclusionindex.org.au/the-2025-findings/
+Measuring Australia's digital divide: the 2025 findings
+
+Australian Digital Inclusion Index · Retrieved December 2026 from, 2025
+
+https://digitalinclusionindex.org.au/the-2025-findings/
 
 Australia's annual composite index across access, affordability and digital ability. We use it in [[What other countries have tried]] as the model of a measurement approach the UK lacks. Source of the First Nations gap and age and housing exclusion figures.
 
 #### R10
 
-Government Chief Digital Officer, Department of Internal Affairs, New Zealand. *The Digital Inclusion Blueprint: Te Mahere mō te Whakaurunga Matihiko*. Retrieved December 2026 from https://www.digital.govt.nz/dmsdocument/113-digital-inclusion-blueprint-te-mahere-mo-te-whakaurunga-matihiko/html
+The Digital Inclusion Blueprint: Te Mahere mo te Whakaurunga Matihiko
+
+Government Chief Digital Officer, Department of Internal Affairs, New Zealand Retrieved December 2026 from https://www.digital.govt.nz/dmsdocument/113-digital-inclusion-blueprint-te-mahere-mo-te-whakaurunga-matihiko/html
 
 Verified against the page, December 2026. Four elements of inclusion, motivation, access, skills and trust, all of which are needed. Four roles for government: lead, connect, support and deliver. We use it as the contrast with MDLS dropping the word support.
 
@@ -89,7 +127,11 @@ A note on the year: the page states no publication year. It plans actions for 20
 
 #### R11
 
-Digital.govt.nz, New Zealand. 2022. *Digital Inclusion Outcomes Framework*. Retrieved December 2026 from https://www.digital.govt.nz/dmsdocument/167~digital-inclusion-outcomes-framework/html
+Digital Inclusion Outcomes Framework
+
+Digital.govt.nz, New Zealand · Retrieved December 2026 from, 2022
+
+https://www.digital.govt.nz/dmsdocument/167~digital-inclusion-outcomes-framework/html
 
 Verified against the page, December 2026, last updated 8 February 2022. Includes a section on the Māori worldview of wellbeing covering tikanga, Māori cultural capital, collective thinking and Te Tiriti o Waitangi. Mentions Te Whata Kōrero, a platform asking tāngata whenua to provide leadership alongside government. The basis of [[Who defines the measure decides who counts]].
 
@@ -97,37 +139,61 @@ Verified against the page, December 2026, last updated 8 February 2022. Includes
 
 #### R12
 
-European Digital Skills and Jobs Platform. 2024. *The Network of Digital Facilitation Services, Italy*. Retrieved December 2026 from https://digital-skills-jobs.europa.eu/en/inspiration/good-practices/network-digital-facilitation-services-italy
+The Network of Digital Facilitation Services, Italy
+
+European Digital Skills and Jobs Platform · Retrieved December 2026 from, 2024
+
+https://digital-skills-jobs.europa.eu/en/inspiration/good-practices/network-digital-facilitation-services-italy
 
 Italy's funded human support layer. Source of the facilitator roles, the DigComp training basis and the two million target.
 
 #### R13
 
-Dipartimento per la trasformazione digitale, Italy. 2023. *Al via la Rete dei punti di facilitazione digitale*. Retrieved December 2026 from https://innovazione.gov.it/notizie/articoli/al-via-la-rete-dei-punti-di-facilitazione-digitale/
+Al via la Rete dei punti di facilitazione digitale
+
+Dipartimento per la trasformazione digitale, Italy · Retrieved December 2026 from, 2023
+
+https://innovazione.gov.it/notizie/articoli/al-via-la-rete-dei-punti-di-facilitazione-digitale/
 
 The official launch, with the 135 million euro budget and the 3,000 point target.
 
 #### R14
 
-Indian Council for Research on International Economic Relations. 2021. *Building an Inclusive Digital Society for Rural India*. Retrieved December 2026 from https://icrier.org/pdf/Building_an_Inclusive_Digital_Society_for_Rural_India.pdf
+Building an Inclusive Digital Society for Rural India
+
+Indian Council for Research on International Economic Relations · Retrieved December 2026 from, 2021
+
+https://icrier.org/pdf/Building_an_Inclusive_Digital_Society_for_Rural_India.pdf
 
 Evidence on Common Service Centres and PMGDISHA performance, including non-functional kiosks and uneven state achievement.
 
 #### R15
 
-Federal Communications Commission. 2024. *Affordable Connectivity Program*. Retrieved December 2026 from https://www.fcc.gov/acp
+Affordable Connectivity Program
+
+Federal Communications Commission · Retrieved December 2026 from, 2024
+
+https://www.fcc.gov/acp
 
 The official record that the programme ended on 1 June 2024 for lack of funding.
 
 #### R16
 
-The Pew Charitable Trusts. 2024. *States Reckon With Lapse of the Broadband Affordable Connectivity Program*. Retrieved December 2026 from https://www.pew.org/en/research-and-analysis/articles/2024/09/20/states-reckon-with-lapse-of-the-broadband-affordable-connectivity-program
+States Reckon With Lapse of the Broadband Affordable Connectivity Program
+
+The Pew Charitable Trusts · Retrieved December 2026 from, 2024
+
+https://www.pew.org/en/research-and-analysis/articles/2024/09/20/states-reckon-with-lapse-of-the-broadband-affordable-connectivity-program
 
 Source of the cancellation rates after the programme ended. Basis of [[A subsidy without a duty can be switched off]].
 
 #### R17
 
-Institute for Research on Public Policy. 2023. *Conquering the Next Frontier in Bridging the Digital Divide*. Retrieved December 2026 from https://irpp.org/research-studies/conquering-the-next-frontier-in-bridging-the-digital-divide/
+Conquering the Next Frontier in Bridging the Digital Divide
+
+Institute for Research on Public Policy · Retrieved December 2026 from, 2023
+
+https://irpp.org/research-studies/conquering-the-next-frontier-in-bridging-the-digital-divide/
 
 Canada's Connecting Families, its voluntary basis, its 85,000 household reach, and the Auditor General's finding on missing indicators.
 
@@ -135,43 +201,71 @@ Canada's Connecting Families, its voluntary basis, its 85,000 household reach, a
 
 #### R18
 
-Scottish Government. 2021. *Connecting Scotland: phase 1 evaluation*. Retrieved December 2026 from https://www.gov.scot/publications/connecting-scotland-phase-1-evaluation/
+Connecting Scotland: phase 1 evaluation
+
+Scottish Government · Retrieved December 2026 from, 2021
+
+https://www.gov.scot/publications/connecting-scotland-phase-1-evaluation/
 
 Source of the affordability cliff: 15 per cent reported cost as a concern during the programme, almost 30 per cent said they could not afford their own connection afterwards.
 
 #### R19
 
-Scottish Government. 2021. *Connecting Scotland: phase 2 evaluation*. Retrieved December 2026 from https://www.gov.scot/publications/connecting-scotland-phase-2-evaluation/
+Connecting Scotland: phase 2 evaluation
+
+Scottish Government · Retrieved December 2026 from, 2021
+
+https://www.gov.scot/publications/connecting-scotland-phase-2-evaluation/
 
 Source of the device sharing finding: 62 per cent of households with children shared the device with those children, a further 18 per cent with children and other adults. Our strongest evidence for the household unit problem.
 
 #### R20
 
-Scottish Government. 2022. *Connecting Scotland phase 3, digital support for employability: evaluation*. Retrieved December 2026 from https://www.gov.scot/publications/evaluation-connecting-scotland-phase-3-digital-support-employability/
+Connecting Scotland phase 3, digital support for employability: evaluation
+
+Scottish Government · Retrieved December 2026 from, 2022
+
+https://www.gov.scot/publications/evaluation-connecting-scotland-phase-3-digital-support-employability/
 
 Employment outcomes and the device and connection counts.
 
 #### R21
 
-Scottish Government. 2021. *Connecting Scotland evaluation: qualitative research with key stakeholders*. Retrieved December 2026 from https://www.gov.scot/publications/evaluation-connecting-scotland-qualitative-research-key-stakeholders-exploring-implementation-early-impact/
+Connecting Scotland evaluation: qualitative research with key stakeholders
+
+Scottish Government · Retrieved December 2026 from, 2021
+
+https://www.gov.scot/publications/evaluation-connecting-scotland-qualitative-research-key-stakeholders-exploring-implementation-early-impact/
 
 Delivery organisation views, and the warning that free data is far harder to sustain than devices.
 
 #### R22
 
-Government of Ireland. 2023. *Digital for Good: Ireland's Digital Inclusion Roadmap*. Retrieved December 2026 from https://assets.gov.ie/267401/a898d78c-e234-465f-bedd-7ccd0655b7d2.pdf
+Digital for Good: Ireland's Digital Inclusion Roadmap
+
+Government of Ireland · Retrieved December 2026 from, 2023
+
+https://assets.gov.ie/267401/a898d78c-e234-465f-bedd-7ccd0655b7d2.pdf
 
 Ireland's roadmap, and the record that digital exclusion entered the National Risk Assessment for 2021 to 2022 before the roadmap was written.
 
 #### R23
 
-Citizens Information Board. 2022. *Digital Exclusion and e-Government in Ireland*. Retrieved December 2026 from https://www.citizensinformationboard.ie/downloads/social_policy/social_policy_digital_exclusion_june2022.pdf
+Digital Exclusion and e-Government in Ireland
+
+Citizens Information Board · Retrieved December 2026 from, 2022
+
+https://www.citizensinformationboard.ie/downloads/social_policy/social_policy_digital_exclusion_june2022.pdf
 
 Who information providers see as most excluded: older people, then people with literacy difficulties, rural residents and non-native English speakers.
 
 #### R24
 
-Age and Opportunity. 2022. *Research on digital access and older persons*. Retrieved December 2026 from https://ageandopportunity.ie/wp-content/uploads/2023/03/Digital-Literacy-Final-Report-31.03.22.pdf
+Research on digital access and older persons
+
+Age and Opportunity · Retrieved December 2026 from, 2022
+
+https://ageandopportunity.ie/wp-content/uploads/2023/03/Digital-Literacy-Final-Report-31.03.22.pdf
 
 Qualitative study of digital poverty among older people in Ireland, using public and patient involvement as a core principle.
 
@@ -179,37 +273,59 @@ Qualitative study of digital poverty among older people in Ireland, using public
 
 #### R25
 
-Maria Bakardjieva. 2005. *Internet Society: The Internet in Everyday Life*. Sage, London.
+Internet Society: The Internet in Everyday Life
+
+Maria Bakardjieva · Sage, London, 2005
 
 Origin of the warm expert: someone relied on for technology help because they are both knowledgeable and socially accessible. The concept the rest of this theme builds on.
 
 #### R26
 
-Riitta Hänninen, Sakari Taipale, and Raija Luostari. 2021. Exploring heterogeneous ICT use among older adults: the warm experts' perspective. *New Media and Society*. https://journals.sagepub.com/doi/full/10.1177/1461444820917353
+Exploring heterogeneous ICT use among older adults: the warm experts' perspective
+
+Riitta Hänninen, Sakari Taipale, and Raija Luostari · New Media and Society, 2021
+
+https://journals.sagepub.com/doi/full/10.1177/1461444820917353
 
 Establishes supported use as a continuum from co-use to proxy use, where the warm expert acts on behalf of the older person rather than with them. Names digital piggybacking. Central to [[Research agenda]].
 
 #### R27
 
-Neil Selwyn, Nicola Johnson, Selena Nemorin, and Elizabeth Knight. 2017. *Going online on behalf of others*. London School of Economics. https://researchonline.lse.ac.uk/id/eprint/83436/1/Nemorin_Going%20online_2017.pdf
+Going online on behalf of others
+
+Neil Selwyn, Nicola Johnson, Selena Nemorin, and Elizabeth Knight · London School of Economics, 2017
+
+https://researchonline.lse.ac.uk/id/eprint/83436/1/Nemorin_Going%20online_2017.pdf
 
 UK evidence on proxy use, and the finding that few warm experts come from neighbourhood, community or local sources, which makes people without family nearby a distinct group.
 
 #### R28
 
-Amy Antonio et al. 2026. Community intermediary strategies and tactics to close digital divides and enhance equitable technology use in everyday life. *Journal of the Association for Information Science and Technology*. https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70076
+Community intermediary strategies and tactics to close digital divides and enhance equitable technology use in everyday life
+
+Amy Antonio et al · Journal of the Association for Information Science and Technology, 2026
+
+https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70076
 
 Interviews with nine community intermediaries and thirty people they supported. Sets out four levels intermediary strategies address, from motivation to problem-solving.
 
 #### R29
 
-Tiina Olsson and Riitta Hänninen. 2022. Enhancing older adults' digital inclusion through social support: a qualitative interview study. In *Digital Transformations in Care for Older People*. Springer. https://link.springer.com/chapter/10.1007/978-3-030-94122-2_11
+Enhancing older adults' digital inclusion through social support: a qualitative interview study
+
+Tiina Olsson and Riitta Hänninen · Digital Transformations in Care for Older People, 2022 · Springer
+
+https://link.springer.com/chapter/10.1007/978-3-030-94122-2_11
 
 Warm experts as a source of emotional, informational and instrumental support, and the reciprocal relationship between digital and social inclusion.
 
 #### R30
 
-Narrowing the digital divide for older adults and leveraging the role of digital educators in Ireland. 2025. arXiv. https://arxiv.org/pdf/2502.10166
+arXiv
+
+Narrowing the digital divide for older adults and leveraging the role of digital educators in Ireland · 2025
+
+https://arxiv.org/pdf/2502.10166
 
 Irish HCI work on digital educators, including the finding that older adults prefer informal peer learning to formal courses.
 
@@ -217,19 +333,25 @@ Irish HCI work on digital educators, including the finding that older adults pre
 
 #### R31
 
-George W. Noblit and R. Dwight Hare. 1988. *Meta-Ethnography: Synthesizing Qualitative Studies*. Sage, Newbury Park.
+Meta-Ethnography: Synthesizing Qualitative Studies
+
+George W. Noblit and R. Dwight Hare · Sage, Newbury Park, 1988
 
 Source of refutational synthesis, the named method for handling contradictions between studies. The basis of [[Recording disagreements]].
 
 #### R32
 
-Andrew Booth et al. *Desperately Seeking Dissonance: Identifying the Disconfirming Case in Qualitative Evidence Synthesis*. White Rose Research Online. https://eprints.whiterose.ac.uk/id/eprint/99440/1/Booth%20213%20Desperately%20Seeking%20Dissonance%20(author%20copy).pdf
+Desperately Seeking Dissonance: Identifying the Disconfirming Case in Qualitative Evidence Synthesis
+
+Andrew Booth and others White Rose Research Online. https://eprints.whiterose.ac.uk/id/eprint/99440/1/Booth%20213%20Desperately%20Seeking%20Dissonance%20(author%20copy).pdf
 
 Argues reviewers should actively seek discrepant findings, and notes how rarely refutational synthesis is actually carried out.
 
 #### R33
 
-Tiago Forte. 2022. *Building a Second Brain: A Proven Method to Organise Your Digital Life and Unlock Your Creative Potential*. Profile Books, London.
+Building a Second Brain: A Proven Method to Organise Your Digital Life and Unlock Your Creative Potential
+
+Tiago Forte · Profile Books, London, 2022
 
 Source of the CODE method and of the digital commonplace book framing. Used in [[How we organise, and where it comes from]] and figure IS-F-004.
 
@@ -237,7 +359,9 @@ Source of the CODE method and of the digital commonplace book framing. Used in [
 
 #### R36
 
-Virginia Braun and Victoria Clarke. 2022. *Thematic Analysis: A Practical Guide*. SAGE, Los Angeles. ISBN 978-1473953239.
+Thematic Analysis: A Practical Guide
+
+Virginia Braun and Victoria Clarke · SAGE, Los Angeles, 2022 · ISBN 978-1473953239
 
 Verified December 2026. The definitive statement of reflexive thematic analysis, building on the authors' 2006 paper. Sets out six phases. Winner of the 2022 British Psychological Society Book Award, textbook category. Braun is a Professor at the University of Auckland; Clarke is Associate Professor in Qualitative and Critical Psychology at the University of the West of England, Bristol.
 
@@ -245,7 +369,9 @@ Our analysis framework for primary data. See [[How we analyse]].
 
 #### R37
 
-Iddo Tavory and Stefan Timmermans. 2014. *Abductive Analysis: Theorizing Qualitative Research*. University of Chicago Press, Chicago. Published 30 September 2014. 176 pages. ISBN 978-0-226-18031-1 paperback, 978-0-226-18028-1 cloth.
+Abductive Analysis: Theorizing Qualitative Research
+
+Iddo Tavory and Stefan Timmermans · University of Chicago Press, Chicago, 2014 · Published 30 September 2014. 176 pages. ISBN 978-0-226-18031-1 paperback, 978-0-226-18028-1 cloth
 
 Verified December 2026. Note the author order: Tavory first, Timmermans second. Tavory is associate professor of sociology at New York University.
 
@@ -253,11 +379,53 @@ Draws on the pragmatist philosopher Charles S. Peirce, specifically his theories
 
 Paired with R36 as our analysis framework. See [[How we analyse]].
 
+## Our own work
+
+#### R40
+
+Understanding the Role of Supportive Tools in Repair: Exploring Repair as an Embodied Practice
+
+Pranjal Jain, Kinnari Gatare, Deepak Sahoo, Julian Hough, Simon Robinson, Hugo Leon-Garza, Anasol Pena-Rios, Alan Dix and Fernando Maestre Avila · Proceedings of the 23rd EUSSET Conference on Computer Supported Cooperative Work (ECSCW), 2025 · EUSSET
+
+https://doi.org/10.48340/ecscw2025_pd06
+
+An ethnomethodological study in a UK repair cafe, using immersive observation and conversations with expert repairers to examine diagnostic strategies and tools. Describes repair as experiential, collaborative and adaptive, with intuitive and systematic approaches interacting.
+
+The empirical basis for [[Repair and social inclusion]]. The finding that expertise is collaborative and adaptive rather than procedural is what transfers to digital help.
+
+#### R41
+
+Democratising Repair Expertise: Designing Socio-Technical Systems to Capture Tacit Knowledge and Support Sustainable Repair Practices
+
+Pranjal Jain · Proceedings of the 23rd EUSSET Conference on Computer Supported Cooperative Work (ECSCW) Doctoral Colloquium, 2025 · EUSSET
+
+https://dl.eusset.eu/handle/20.500.12015/5276
+
+Observes repair work in community repair cafes and uses co-design to identify effective interventions. Two findings matter here: DIY videos have not been especially useful in repairs, and a knowledge repository supporting diagnostic elimination is lacking.
+
+The first of those is directly relevant to digital inclusion policy, which leans heavily on self-serve online learning.
+
+#### R42
+
+"Who is protecting us? No one!" Vulnerabilities Experienced by Low-Income Indian Merchants Using Digital Payments
+
+Pranjal Jain, Rama Adithya Varanasi and Nicola Dell · Proceedings of the ACM SIGCAS Conference on Computing and Sustainable Societies (COMPASS), 2021 · ACM, 261 to 274
+
+https://doi.org/10.1145/3460112.3471961
+
+A qualitative study with 24 low-income merchants and 10 agents in India, using a vulnerability lens. Finds that socio-technical interactions create at least four kinds of vulnerability: access-based, identity-based, financial and informational. Proposes a cyclic model of how vulnerabilities, frauds and harms accumulate.
+
+This is the financial inclusion half of our widened lens, and it is our own work rather than borrowed. The four vulnerability types are a ready-made frame for asking what happens to people pushed online without support.
+
 ## Technology adoption and emergent users
 
 #### R38
 
-Devanuj Kanta Balkrishan and Anirudha Joshi. 2013. Technology adoption by 'emergent' users: the user-usage model. In *Proceedings of the 11th Asia Pacific Conference on Computer Human Interaction (APCHI '13)*. ACM, New York, NY, USA, 28 to 38. https://doi.org/10.1145/2525194.2525209
+Technology adoption by 'emergent' users: the user-usage model
+
+Devanuj Kanta Balkrishan and Anirudha Joshi · Proceedings of the 11th Asia Pacific Conference on Computer Human Interaction (APCHI '13), 2013 · ACM, New York, NY, USA, 28 to 38
+
+https://doi.org/10.1145/2525194.2525209
 
 Verified December 2026. Both authors at the Industrial Design Centre, IIT Bombay. The model was the subject of Balkrishan's PhD, *Technology Adoption by Emergent Users: A User-Usage Model*, supervised by Anirudha Joshi, joined 2009, defended 2018.
 
@@ -267,7 +435,11 @@ Used as the individual-level diagnostic half of our framework, paired with MDLS.
 
 #### R39
 
-Devanuj Kanta Balkrishan, Anirudha Joshi, Chandni Rajendran, Nazreen Nizam, Chinmay Parab and Sujit Devkar. 2016. Making and Breaking the User-Usage Model: WhatsApp Adoption Amongst Emergent Users in India. In *Proceedings of the 8th Indian Conference on Human-Computer Interaction*, 52 to 63. https://doi.org/10.1145/3014362.3014367
+Making and Breaking the User-Usage Model: WhatsApp Adoption Amongst Emergent Users in India
+
+Devanuj Kanta Balkrishan, Anirudha Joshi, Chandni Rajendran, Nazreen Nizam, Chinmay Parab and Sujit Devkar · Proceedings of the 8th Indian Conference on Human-Computer Interaction, 52 to 63, 2016
+
+https://doi.org/10.1145/3014362.3014367
 
 Verified December 2026. A study of 180 emergent WhatsApp users. The authors' own account of where their 2013 model holds and where it breaks, including the case where design innovation let lower user types perform tasks the model reserves for higher ones.
 
@@ -277,7 +449,11 @@ Not yet read in full. Should be read before the model is built on. Task K1.
 
 #### R34
 
-Welsh Government. 2025. *Welsh Index of Multiple Deprivation (WIMD) 2025*. Published 27 November 2025. Retrieved December 2026 from https://www.gov.wales/welsh-index-multiple-deprivation-2025
+Welsh Index of Multiple Deprivation (WIMD) 2025
+
+Welsh Government · Published 27 November 2025, 2025 · Retrieved December 2026 from
+
+https://www.gov.wales/welsh-index-multiple-deprivation-2025
 
 The official measure of relative deprivation for small areas in Wales, ranking all 1,917 Lower Layer Super Output Areas from most to least deprived. It combines 54 indicators across 8 domains, weighted: income 22 per cent, employment 20, health 15, education 14, access to services 10, housing 9, community safety 5, physical environment 5.
 
@@ -289,7 +465,11 @@ On deep-rooted deprivation the results report names Penderry 1, ranked 11 in Wal
 
 #### R35
 
-Swansea Bay City Deal. 2025. *Digital Infrastructure Programme*. Retrieved December 2026 from https://www.swanseabaycitydeal.wales/
+Digital Infrastructure Programme
+
+Swansea Bay City Deal · Retrieved December 2026 from, 2025
+
+https://www.swanseabaycitydeal.wales/
 
 Source of the connectivity investment figures in [[Why we ask who gets online]]. Not yet verified: the 44.8 million figure and the Dark Fibre East detail come from programme reporting seen in search results, not from the annual report read directly. See [[Verification status]].
 
@@ -429,3 +609,4 @@ Financial inclusion and health inclusion are named as lenses in [[About this sit
 ## The rule
 
 Every claim on this site carries either a numbered reference to this page, or a link to a source note, or an explicit marking as a question. A claim with none of those is a fault to fix. See [[Decisions so far]], decisions 13 and 17.
+

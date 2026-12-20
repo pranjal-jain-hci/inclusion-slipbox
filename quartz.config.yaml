@@ -62,6 +62,15 @@ plugins:
         "Lords scrutiny: Communications and Digital Committee": https://committees.parliament.uk/committee/170/communications-and-digital-committee/
         GitHub: https://github.com/pranjal-jain-hci/inclusion-slipbox
       message: >-
+        <span class="footer-why"><strong>Why these links are here.</strong>
+        The six policy links above are the documents and committees this work answers to, not the
+        research it rests on. The two UK ones are the current plan and its progress report. The two
+        Welsh ones are the policy and the body delivering it. The two committees are where evidence
+        gets scrutinised, and where written evidence from this project would go. The research base is
+        the Minimum Digital Living Standard and the reading list, both inside the site.
+        The GitHub link is the site's full source, open so that anyone can check how a claim was
+        reached, see what changed and when, and reuse the method. An open claim about inclusion
+        should be openly checkable.</span>
         <span class="footer-design"><strong>Design decisions.</strong>
         Lexend throughout, on the site and in the deck, chosen for reading comfort.
         Headings separate by weight and colour, not by size. One accent colour, used sparingly.

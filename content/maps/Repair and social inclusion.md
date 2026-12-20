@@ -11,8 +11,8 @@ tags:
 > [!summary] In short
 > Pranjal's PhD is on tacit knowledge and repair. This page sets out why repair is not a side interest next to digital inclusion but the same problem seen from the device end. It is a conceptual argument, not yet an evidenced one.
 
-> [!warning] Status: argument drafted, evidence not yet attached
-> The repair work itself is Pranjal's and is not yet written up on this site. The claims below about the repair studies are deliberately absent. What is here is the connection between the two fields, which stands on published work by others. See the open question at the foot of the page.
+> [!note] Status: the repair work is now attached, the connection is still argument
+> The studies below are verified from their published records. The link between repair and digital inclusion is our argument and is labelled as such. It has not been tested.
 
 ## Why repair belongs here
 
@@ -48,17 +48,38 @@ Do the mechanisms by which tacit repair knowledge transfers also describe how di
 
 Is a household's distance below the standard better predicted by device failure than by device absence?
 
-## Open question for Pranjal
+## The repair work this builds on
 
-This page is written without the repair work in front of it. To take it further the site needs, in Pranjal's own words rather than reconstructed:
+Pranjal's doctoral research at the Computational Foundry, Swansea University, investigates how tacit knowledge, the intuitive and hard-to-articulate expertise that skilled practitioners develop through experience, can be captured and shared in community repair settings. It works with volunteer repair cafes across South Wales, with fieldwork also in Bristol. Funded by the EPSRC Centre for Doctoral Training in Enhancing Human Interactions and Collaborations with Data and Intelligence Driven Systems, with support from BT Labs.
 
-What the repair studies actually did, where, with how many people, and what was found. Which papers exist, their venues and status. Whether the card sort protocol being reused here comes from one of them, and what it sorted. Whether the DiCoT actor analysis of bringer, repairer, digital tool and observer is from a published paper or unpublished.
+The project is **Repair Together**, at https://sites.google.com/view/repairexpertise/home. Public engagement has included an event titled "Don't Bin It, Fix It! Electronics Repair with AI".
 
-Nothing from the repair work will be stated on this site until that is supplied. The argument above stands on its own reasoning and on others' published work, and is labelled as argument.
+Three published studies carry the weight here.
+
+**Repair is embodied, collaborative and adaptive.** [[References#r40|40]] An ethnomethodological study in a UK repair cafe, using immersive observation and conversations with expert repairers, describes repair as experiential and adaptive, with intuitive and systematic approaches interacting rather than one replacing the other.
+
+That finding is the bridge. If expertise in repair is collaborative and adaptive rather than procedural, there is no reason to expect digital help to be procedural either. Yet UK digital inclusion policy is built almost entirely on procedural provision: courses, modules, step-by-step guides.
+
+**Self-serve video does not do the work.** [[References#r41|41]] The doctoral colloquium paper reports that DIY videos have not been especially useful in repairs, and that what is missing is a knowledge repository supporting diagnostic elimination.
+
+This is the most directly transferable finding on this page, and it is uncomfortable for policy. Learn My Way, and most national digital skills provision, is self-serve learning content. If self-serve video underperforms for repair, where the learner can see the broken object in front of them, there is little reason to expect it to carry digital skills learning on its own.
+
+**Vulnerability is produced by the system, not brought to it.** [[References#r42|42]] The COMPASS study of 24 low-income merchants and 10 agents using digital payments in India found that socio-technical interactions create at least four kinds of vulnerability: access-based, identity-based, financial and informational, accumulating in a cycle.
+
+This is where the financial inclusion half of our lens comes from, and it is our own work. The four types are usable directly as a frame for digital inclusion in Wales: what access-based, identity-based, financial and informational vulnerabilities does a person acquire by being moved online?
+
+**Repair Together and the Slipbox share a question.** Both ask how knowledge that nobody wrote down moves between people, and what happens when the person holding it leaves. One asks it of repairers, the other of the people who help others get online. That is one research programme described twice.
+
+## Still needed from Pranjal
+
+The card sort protocol being reused for the MDLS study. Which study it comes from, what it sorted, how many participants, and how the cards were produced. The published records do not describe it in enough detail to reuse.
+
+Whether the DiCoT actor analysis of bringer, repairer, digital tool and observer is published or unpublished.
 
 ## Links
 
 - [[The MDLS framework]]
+- [[References]]
 - [[Culture, habit and history in Wales]]
 - [[What does a minimum digital life mean here]]
 - [[Dyfatty Junction]]

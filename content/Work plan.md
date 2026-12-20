@@ -195,8 +195,8 @@ Things asked for earlier that were missed or left half done.
 | # | Task | Status |
 | --- | --- | --- |
 | N1 | Merge [[What other countries do]] and [[What other countries have tried]], which overlap. Both now carry a warning | next |
-| N2 | Write the page on AI and digital inclusion. Asked for in the brief, mentioned on four pages, has no page of its own | next |
-| N3 | Write the page reading digital inclusion alongside financial and health inclusion. Named in [[About this site]] and decided, but never written | next |
+| N2 | AI page. Closed 20 December 2026: Pranjal decided not to write one. AI stays mentioned where relevant | done |
+| N3 | The financial and health inclusion lens. Financial half now anchored in our own COMPASS work [[References#r42|42]] on [[Repair and social inclusion]]. Health half still unwritten | in progress |
 | N4 | Fill the standing record in [[Dyfatty Junction, the record]] from what is already known | waiting on Pranjal |
 | N5 | Start five-line field notes after each hub session | waiting on Pranjal |
 

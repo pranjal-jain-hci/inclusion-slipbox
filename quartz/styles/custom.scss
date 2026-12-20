@@ -300,3 +300,46 @@ footer .footer-message {
     color: var(--dark);
   }
 }
+
+// References: the title leads, the metadata follows quietly, matching the
+// house style on pranjal-jain-hci.github.io. Weight and colour carry the
+// hierarchy, so no bold markup is needed in the source.
+article h4[id^="r"] + p {
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 0.15rem;
+  line-height: 1.4;
+}
+
+article h4[id^="r"] + p + p {
+  margin-top: 0;
+  font-size: 0.88em;
+  color: var(--gray);
+  line-height: 1.5;
+}
+
+// Explorer: folder names were set in heavy bold, which reads poorly at small
+// sizes. Weight and colour separate them instead, as headings do elsewhere.
+.explorer {
+  .folder-title,
+  .folder-button span {
+    font-weight: 500;
+    color: var(--secondary);
+  }
+
+  .folder-container {
+    font-weight: 500;
+  }
+
+  li > a,
+  .tree-item-inner {
+    font-weight: 400;
+  }
+}
+
+// Footer: the explanation of the links sits with the design note and licence,
+// each on its own line, below the links they describe.
+footer .footer-message .footer-why {
+  display: block;
+  margin-bottom: 0.6rem;
+}
