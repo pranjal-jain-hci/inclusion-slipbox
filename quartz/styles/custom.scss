@@ -343,3 +343,25 @@ footer .footer-message .footer-why {
   display: block;
   margin-bottom: 0.6rem;
 }
+
+// Footer intro: one line introducing the numbered links, above them.
+footer .footer-intro {
+  margin-bottom: 0.4rem;
+  max-width: 70ch;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--gray);
+}
+
+// Numbered policy links: the number leads, so the note below can refer to it.
+footer ul {
+  max-width: 70ch;
+}
+
+footer .footer-message .footer-why + .footer-why {
+  margin-top: 0.5rem;
+}
+
+footer .footer-message a {
+  font-weight: 600;
+}

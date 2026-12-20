@@ -338,6 +338,7 @@ var Footer_default = ((opts) => {
         " ",
         year
       ] }),
+      opts?.intro ? /* @__PURE__ */ jsx("p", { class: "footer-intro", dangerouslySetInnerHTML: { __html: opts.intro } }) : null,
       /* @__PURE__ */ jsx("ul", { children: Object.entries(links).map(([text, link]) => /* @__PURE__ */ jsx("li", { children: /* @__PURE__ */ jsx("a", { href: link, children: text }) })) }),
       opts?.message ? /* @__PURE__ */ jsx("p", { class: "footer-message", dangerouslySetInnerHTML: { __html: opts.message } }) : null
     ] });
