@@ -16,7 +16,7 @@ A commonplace book is a reader's notebook. You copy out or summarise what is wor
 
 Zettelkasten, the slip box, is the version that puts the links first. Each idea gets its own slip with its own number, and the numbers point at each other, so the collection grows into an argument rather than a pile. Niklas Luhmann's card index is the famous example.
 
-Tiago Forte's *Building a Second Brain* (Profile Books, 2022) is the modern restatement for digital tools. His own description is that a Second Brain is a digital commonplace book: part study notebook, part personal journal, part sketchbook for new ideas. He calls his method CODE, and describes it as a map for navigating the streams of information we face daily, adapted from the commonplace book for the information age.
+Tiago Forte's *Building a Second Brain* [[References#r33|33]] is the modern restatement for digital tools. His own description is that a Second Brain is a digital commonplace book: part study notebook, part personal journal, part sketchbook for new ideas. He calls his method CODE, and describes it as a map for navigating the streams of information we face daily, adapted from the commonplace book for the information age.
 
 CODE is four steps: Capture, Organize, Distill, Express.
 
@@ -33,6 +33,8 @@ That is a decision with a reason, which is the whole point of [[Decisions so far
 ## How CODE maps onto this slipbox
 
 ![[how-we-organise.svg]]
+
+*Figure IS-F-004. How CODE maps onto this slipbox. Ours. The four CODE step names are Tiago Forte's. December 2026.*
 
 > [!warning] This diagram is ours
 > The lineage along the top and the CODE row are our arrangement. CODE and its four step names are Tiago Forte's, set out in his book. The mapping of those four steps onto our note types, and everything in the box at the bottom, is ours. Forte does not describe his method this way, and this is not a figure from his book.

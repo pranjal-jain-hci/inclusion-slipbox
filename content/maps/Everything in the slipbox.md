@@ -24,6 +24,8 @@ tags:
 ## Where we are going
 
 - [[Research agenda]] the hypothesis and the five questions
+- [[What does a minimum digital life mean here]] the card sort study
+- [[Figures, tables and instruments]] how to cite anything here
 - [[What other countries do]] what Wales can adopt from seven other places
 
 ## By question

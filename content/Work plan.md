@@ -89,6 +89,27 @@ Added 20 December. The site currently treats Wales as one place and people as in
 | F5 | Industrial history and institutional trust: whether the legacy of deindustrialisation shapes engagement with state digital services | later |
 | F6 | Read the HCI and ICTD literature on culture and technology appropriation rather than importing a deficit model | next |
 
+## G. Citation and publishing
+
+| # | Task | Status |
+| --- | --- | --- |
+| G1 | Identifier scheme for figures, tables and instruments | done |
+| G2 | Give identifiers to the four existing figures | done |
+| G3 | Build IS-T-002, the coverage table, so a paper can cite numbers not a drawing | next |
+| G4 | Pull in the repair study card sort protocol and register IS-I-001 properly | next |
+| G5 | Decide author order and affiliation wording for citations | later |
+
+## H. The MDLS meaning study
+
+| # | Task | Status |
+| --- | --- | --- |
+| H1 | Study design: research questions, hypotheses, method, analysis | done |
+| H2 | Adapt the repair card sort into the MDLS deck, bilingual | next |
+| H3 | Ethics application | next |
+| H4 | Identify community organisations in each Welsh section for recruitment | next |
+| H5 | Pilot one group before committing to the full design | next |
+| H6 | Funding route | later |
+
 ## E. Method and upkeep
 
 | # | Task | Status |
@@ -100,6 +121,14 @@ Added 20 December. The site currently treats Wales as one place and people as in
 ## Log of what has been done
 
 Newest first. Each entry says what was produced and what it rests on.
+
+### 20 December 2026, third session
+
+Added an identifier scheme so figures and tables can be cited in papers: [[Figures, tables and instruments]]. Four existing figures given numbers IS-F-001 to IS-F-004, with captions stating what is ours and what is redrawn. The withdrawn three-group MDLS diagram is registered as IS-F-000, superseded, so the error is on the record rather than erased.
+
+Designed the MDLS meaning study: [[What does a minimum digital life mean here]]. Card sorting plus focus groups in Welsh communities, four research questions, four falsifiable hypotheses with stated failure conditions, and an analysis plan. Instrument registered as IS-I-001, draft until the repair study protocol is pulled in.
+
+Opened workstreams G and H.
 
 ### 20 December 2026, later
 

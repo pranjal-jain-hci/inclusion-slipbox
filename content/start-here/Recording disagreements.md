@@ -14,11 +14,11 @@ tags:
 
 Yes, and it has a name.
 
-Meta-ethnography, set out by George Noblit and Dwight Hare in 1988, is one of the few evidence synthesis methods that pays explicit attention to incongruities and inconsistencies between studies. It offers three ways of relating studies to each other: reciprocal translation where they agree, line of argument synthesis where they build into a whole, and **refutational synthesis** where they contradict.
+Meta-ethnography, set out by George Noblit and Dwight Hare in 1988 [[References#r31|31]], is one of the few evidence synthesis methods that pays explicit attention to incongruities and inconsistencies between studies. It offers three ways of relating studies to each other: reciprocal translation where they agree, line of argument synthesis where they build into a whole, and **refutational synthesis** where they contradict.
 
 Refutational synthesis means exploring and explaining the contradictions between studies, rather than resolving them. The instruction is to characterise the opposition rather than choose between the sides, and then try to explain it: different populations, different periods, different theoretical starting points.
 
-The honest caveat, and the reason this is worth building a habit around: although Noblit and Hare proposed it in 1988, reviewers have repeatedly noted that there are few examples of it actually being carried out. Andrew Booth and colleagues wrote a paper about exactly this gap, called *Desperately Seeking Dissonance: Identifying the Disconfirming Case in Qualitative Evidence Synthesis*, arguing that reviewers should actively create opportunities to find discrepant findings rather than wait for them to appear.
+The honest caveat, and the reason this is worth building a habit around: although Noblit and Hare proposed it in 1988, reviewers have repeatedly noted that there are few examples of it actually being carried out. Andrew Booth and colleagues wrote a paper about exactly this gap [[References#r32|32]], called *Desperately Seeking Dissonance: Identifying the Disconfirming Case in Qualitative Evidence Synthesis*, arguing that reviewers should actively create opportunities to find discrepant findings rather than wait for them to appear.
 
 So the method is established, and the practice is rare. A slipbox is unusually well suited to it, because a contradiction is just another note with two links.
 

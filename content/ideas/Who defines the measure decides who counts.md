@@ -18,7 +18,7 @@ tags:
 
 ## Evidence
 
-- New Zealand's Digital Inclusion Outcomes Framework explicitly incorporates Te Ao Māori, the Māori worldview, relating Māori concepts of waiora, wellbeing, to the national Living Standards Framework ([Outcomes Framework](https://www.digital.govt.nz/dmsdocument/167~digital-inclusion-outcomes-framework/html)).
+- New Zealand's Digital Inclusion Outcomes Framework explicitly incorporates Te Ao Māori, the Māori worldview, relating Māori concepts of waiora, wellbeing, to the national Living Standards Framework [[References#r11|11]].
 - The Digital Inclusion Blueprint established Te Whata Kōrero, a platform for tāngata whenua to lead on digital inclusion as a collective and raise their own measurable goals, and treats what it holds as Māori data.
 - A government stocktake found Māori were among the most frequently targeted groups in digital inclusion initiatives, while many initiatives targeted no specific group at all.
 

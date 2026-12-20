@@ -18,8 +18,8 @@ tags:
 
 ## Evidence
 
-- The Affordable Connectivity Program reached 23.3 million households, around one in six in the United States, with a 30 dollar monthly discount, 75 dollars on tribal lands, funded by 14.2 billion dollars from the Infrastructure Investment and Jobs Act ([FCC](https://www.fcc.gov/acp)).
-- It ended on 1 June 2024 when Congress did not appropriate more funding. By July, 13 per cent of former recipients had cancelled home internet and another 12 per cent planned to ([Pew](https://www.pew.org/en/research-and-analysis/articles/2024/09/20/states-reckon-with-lapse-of-the-broadband-affordable-connectivity-program)).
+- The Affordable Connectivity Program reached 23.3 million households, around one in six in the United States, with a 30 dollar monthly discount, 75 dollars on tribal lands, funded by 14.2 billion dollars from the Infrastructure Investment and Jobs Act [[References#r15|15]].
+- It ended on 1 June 2024 when Congress did not appropriate more funding. By July, 13 per cent of former recipients had cancelled home internet and another 12 per cent planned to [[References#r16|16]].
 - The National Digital Inclusion Alliance estimate is around five million people disconnected from home internet entirely. No federal replacement has passed as of 2026.
 - The skills money went next: the Digital Equity Act's 2.75 billion dollars was terminated in May 2025, so the same households lost access support and skills support within a year of each other.
 

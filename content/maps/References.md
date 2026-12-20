@@ -7,13 +7,251 @@ tags:
 ---
 
 > [!summary] In short
-> Every source we have read, grouped by theme. Each entry links to our note on it, and each note links to the original document. If you are looking for the evidence behind a claim, start here.
+> Every work cited on this site, numbered and grouped by theme. Click a number anywhere on the site and it brings you here, to that entry. Each entry says what the work is and how we use it.
 
-How to use this page: the three theme sections answer different questions. Problems is what is wrong. What is happening is what is being done. What needs to happen is what the evidence says should change. A source can appear in more than one.
+## How citation works here
 
-The data sources section is separate because those are datasets you can query, not arguments you can cite.
+Claims in the body of a page carry a number in square brackets, like [[References#r1|1]]. The number links to the entry below. Entries use ACM reference style and keep their number permanently, so a number cited in a paper does not change meaning later.
 
-## Problems: what is wrong
+Numbers are allocated in order of first use across the whole site, not per page, so reference 9 is reference 9 everywhere.
+
+Below the numbered works is the UK source list, which is different: those are sources we have written our own notes on, one note per source. A numbered reference here and a source note there are not the same thing. The note says what we think; the reference says where it came from.
+
+To cite a figure or table from this site rather than a work we read, see [[Figures, tables and instruments]].
+
+## Standards and frameworks
+
+#### R1
+
+Katherine Hill, Chloe Blackwell, Eleanor Balchin, Emma Stone, and Simeon Yates. 2025. *A Minimum Digital Living Standard for UK Households*. Retrieved December 2026 from https://mdls.org.uk/wp-content/uploads/2025/06/MDLS-Full-Report-Final-Tagged.pdf
+
+The baseline this whole site builds on. Defines what a household needs through deliberative groups rather than expert judgement. We use it in [[The MDLS framework]], and figures IS-F-001 to IS-F-003 are drawn from or against it. Contains no diagrams, which is why we drew our own.
+
+#### R2
+
+Minimum Digital Living Standard project. 2024. *A Minimum Digital Living Standard for Households with Children*. Retrieved December 2026 from https://mdls.org.uk/wp-content/uploads/2024/03/MDLS-final-report-v1.11-1.pdf
+
+The earlier, narrower version. We use it for the definition that includes the word support, which the 2025 report drops, and for the figure of 3.69 million households with children below the standard.
+
+#### R3
+
+Cwmpas. 2025. *Digital Inclusion Wales*. Retrieved December 2026 from https://cwmpas.coop/digital-inclusion-wales/
+
+The Welsh Government programme, delivered by Cwmpas with Good Things Foundation and the University of Liverpool. We use it in [[About this site]] to say what we are not. Its own page states it will not provide training directly to people.
+
+## UK and Welsh policy
+
+#### R4
+
+Department for Science, Innovation and Technology. 2025. *Digital Inclusion Action Plan: First Steps*. Retrieved December 2026 from https://www.gov.uk/government/publications/digital-inclusion-action-plan-first-steps
+
+The current Westminster plan. Linked in the site footer as one of the policies we track.
+
+#### R5
+
+Department for Science, Innovation and Technology. 2026. *Digital Inclusion Action Plan: One Year On*. Retrieved December 2026 from https://www.gov.uk/government/publications/digital-inclusion-action-plan-one-year-on
+
+The progress report on R4.
+
+#### R6
+
+Welsh Government. 2026. *Digital inclusion: overview*. Retrieved December 2026 from https://www.gov.wales/digital-inclusion-overview
+
+Welsh Government's own statement of its digital inclusion position.
+
+#### R7
+
+House of Lords Communications and Digital Committee. 2023. *Digital exclusion*. HL Paper 219. Retrieved December 2026 from https://committees.parliament.uk/committee/170/communications-and-digital-committee/
+
+Westminster scrutiny. The committee page is linked in the footer; the report itself is in the UK source list below.
+
+#### R8
+
+Senedd Cymru. 2026. *Equality, Human Rights and Social Justice Committee*. Retrieved December 2026 from https://senedd.wales/committees/equality-human-rights-and-social-justice-committee/
+
+The Senedd committee that scrutinises this area, established 16 June 2026 in the Seventh Senedd. Successor to the Equality and Social Justice Committee.
+
+## International: measurement
+
+#### R9
+
+Australian Digital Inclusion Index. 2025. *Measuring Australia's digital divide: the 2025 findings*. Retrieved December 2026 from https://digitalinclusionindex.org.au/the-2025-findings/
+
+Australia's annual composite index across access, affordability and digital ability. We use it in [[What other countries have tried]] as the model of a measurement approach the UK lacks. Source of the First Nations gap and age and housing exclusion figures.
+
+#### R10
+
+Department of Internal Affairs, New Zealand. 2019. *The Digital Inclusion Blueprint: Te Mahere mō te Whakaurunga Matihiko*. Retrieved December 2026 from https://www.digital.govt.nz/dmsdocument/113-digital-inclusion-blueprint-te-mahere-mo-te-whakaurunga-matihiko/html
+
+Four elements of inclusion and four roles for government, one of which is support. We use it as the contrast with MDLS dropping that word.
+
+#### R11
+
+Department of Internal Affairs, New Zealand. 2020. *Digital Inclusion Outcomes Framework*. Retrieved December 2026 from https://www.digital.govt.nz/dmsdocument/167~digital-inclusion-outcomes-framework/html
+
+Incorporates Te Ao Māori and relates waiora to the Living Standards Framework. The basis of [[Who defines the measure decides who counts]].
+
+## International: programmes
+
+#### R12
+
+European Digital Skills and Jobs Platform. 2024. *The Network of Digital Facilitation Services, Italy*. Retrieved December 2026 from https://digital-skills-jobs.europa.eu/en/inspiration/good-practices/network-digital-facilitation-services-italy
+
+Italy's funded human support layer. Source of the facilitator roles, the DigComp training basis and the two million target.
+
+#### R13
+
+Dipartimento per la trasformazione digitale, Italy. 2023. *Al via la Rete dei punti di facilitazione digitale*. Retrieved December 2026 from https://innovazione.gov.it/notizie/articoli/al-via-la-rete-dei-punti-di-facilitazione-digitale/
+
+The official launch, with the 135 million euro budget and the 3,000 point target.
+
+#### R14
+
+Indian Council for Research on International Economic Relations. 2021. *Building an Inclusive Digital Society for Rural India*. Retrieved December 2026 from https://icrier.org/pdf/Building_an_Inclusive_Digital_Society_for_Rural_India.pdf
+
+Evidence on Common Service Centres and PMGDISHA performance, including non-functional kiosks and uneven state achievement.
+
+#### R15
+
+Federal Communications Commission. 2024. *Affordable Connectivity Program*. Retrieved December 2026 from https://www.fcc.gov/acp
+
+The official record that the programme ended on 1 June 2024 for lack of funding.
+
+#### R16
+
+The Pew Charitable Trusts. 2024. *States Reckon With Lapse of the Broadband Affordable Connectivity Program*. Retrieved December 2026 from https://www.pew.org/en/research-and-analysis/articles/2024/09/20/states-reckon-with-lapse-of-the-broadband-affordable-connectivity-program
+
+Source of the cancellation rates after the programme ended. Basis of [[A subsidy without a duty can be switched off]].
+
+#### R17
+
+Institute for Research on Public Policy. 2023. *Conquering the Next Frontier in Bridging the Digital Divide*. Retrieved December 2026 from https://irpp.org/research-studies/conquering-the-next-frontier-in-bridging-the-digital-divide/
+
+Canada's Connecting Families, its voluntary basis, its 85,000 household reach, and the Auditor General's finding on missing indicators.
+
+## Scotland and Ireland
+
+#### R18
+
+Scottish Government. 2021. *Connecting Scotland: phase 1 evaluation*. Retrieved December 2026 from https://www.gov.scot/publications/connecting-scotland-phase-1-evaluation/
+
+Source of the affordability cliff: 15 per cent reported cost as a concern during the programme, almost 30 per cent said they could not afford their own connection afterwards.
+
+#### R19
+
+Scottish Government. 2021. *Connecting Scotland: phase 2 evaluation*. Retrieved December 2026 from https://www.gov.scot/publications/connecting-scotland-phase-2-evaluation/
+
+Source of the device sharing finding: 62 per cent of households with children shared the device with those children, a further 18 per cent with children and other adults. Our strongest evidence for the household unit problem.
+
+#### R20
+
+Scottish Government. 2022. *Connecting Scotland phase 3, digital support for employability: evaluation*. Retrieved December 2026 from https://www.gov.scot/publications/evaluation-connecting-scotland-phase-3-digital-support-employability/
+
+Employment outcomes and the device and connection counts.
+
+#### R21
+
+Scottish Government. 2021. *Connecting Scotland evaluation: qualitative research with key stakeholders*. Retrieved December 2026 from https://www.gov.scot/publications/evaluation-connecting-scotland-qualitative-research-key-stakeholders-exploring-implementation-early-impact/
+
+Delivery organisation views, and the warning that free data is far harder to sustain than devices.
+
+#### R22
+
+Government of Ireland. 2023. *Digital for Good: Ireland's Digital Inclusion Roadmap*. Retrieved December 2026 from https://assets.gov.ie/267401/a898d78c-e234-465f-bedd-7ccd0655b7d2.pdf
+
+Ireland's roadmap, and the record that digital exclusion entered the National Risk Assessment for 2021 to 2022 before the roadmap was written.
+
+#### R23
+
+Citizens Information Board. 2022. *Digital Exclusion and e-Government in Ireland*. Retrieved December 2026 from https://www.citizensinformationboard.ie/downloads/social_policy/social_policy_digital_exclusion_june2022.pdf
+
+Who information providers see as most excluded: older people, then people with literacy difficulties, rural residents and non-native English speakers.
+
+#### R24
+
+Age and Opportunity. 2022. *Research on digital access and older persons*. Retrieved December 2026 from https://ageandopportunity.ie/wp-content/uploads/2023/03/Digital-Literacy-Final-Report-31.03.22.pdf
+
+Qualitative study of digital poverty among older people in Ireland, using public and patient involvement as a core principle.
+
+## Proxy use, warm experts and intermediaries
+
+#### R25
+
+Maria Bakardjieva. 2005. *Internet Society: The Internet in Everyday Life*. Sage, London.
+
+Origin of the warm expert: someone relied on for technology help because they are both knowledgeable and socially accessible. The concept the rest of this theme builds on.
+
+#### R26
+
+Riitta Hänninen, Sakari Taipale, and Raija Luostari. 2021. Exploring heterogeneous ICT use among older adults: the warm experts' perspective. *New Media and Society*. https://journals.sagepub.com/doi/full/10.1177/1461444820917353
+
+Establishes supported use as a continuum from co-use to proxy use, where the warm expert acts on behalf of the older person rather than with them. Names digital piggybacking. Central to [[Research agenda]].
+
+#### R27
+
+Neil Selwyn, Nicola Johnson, Selena Nemorin, and Elizabeth Knight. 2017. *Going online on behalf of others*. London School of Economics. https://researchonline.lse.ac.uk/id/eprint/83436/1/Nemorin_Going%20online_2017.pdf
+
+UK evidence on proxy use, and the finding that few warm experts come from neighbourhood, community or local sources, which makes people without family nearby a distinct group.
+
+#### R28
+
+Amy Antonio et al. 2026. Community intermediary strategies and tactics to close digital divides and enhance equitable technology use in everyday life. *Journal of the Association for Information Science and Technology*. https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70076
+
+Interviews with nine community intermediaries and thirty people they supported. Sets out four levels intermediary strategies address, from motivation to problem-solving.
+
+#### R29
+
+Tiina Olsson and Riitta Hänninen. 2022. Enhancing older adults' digital inclusion through social support: a qualitative interview study. In *Digital Transformations in Care for Older People*. Springer. https://link.springer.com/chapter/10.1007/978-3-030-94122-2_11
+
+Warm experts as a source of emotional, informational and instrumental support, and the reciprocal relationship between digital and social inclusion.
+
+#### R30
+
+Narrowing the digital divide for older adults and leveraging the role of digital educators in Ireland. 2025. arXiv. https://arxiv.org/pdf/2502.10166
+
+Irish HCI work on digital educators, including the finding that older adults prefer informal peer learning to formal courses.
+
+## Method and theory
+
+#### R31
+
+George W. Noblit and R. Dwight Hare. 1988. *Meta-Ethnography: Synthesizing Qualitative Studies*. Sage, Newbury Park.
+
+Source of refutational synthesis, the named method for handling contradictions between studies. The basis of [[Recording disagreements]].
+
+#### R32
+
+Andrew Booth et al. *Desperately Seeking Dissonance: Identifying the Disconfirming Case in Qualitative Evidence Synthesis*. White Rose Research Online. https://eprints.whiterose.ac.uk/id/eprint/99440/1/Booth%20213%20Desperately%20Seeking%20Dissonance%20(author%20copy).pdf
+
+Argues reviewers should actively seek discrepant findings, and notes how rarely refutational synthesis is actually carried out.
+
+#### R33
+
+Tiago Forte. 2022. *Building a Second Brain: A Proven Method to Organise Your Digital Life and Unlock Your Creative Potential*. Profile Books, London.
+
+Source of the CODE method and of the digital commonplace book framing. Used in [[How we organise, and where it comes from]] and figure IS-F-004.
+
+## Wales and Swansea
+
+#### R34
+
+Welsh Government. 2025. *Welsh Index of Multiple Deprivation 2025*. Retrieved December 2026 from https://www.gov.wales/welsh-index-multiple-deprivation-index-guidance
+
+Source of the Swansea and Castle ward deprivation figures used in [[Why we ask who gets online]] and [[Culture, habit and history in Wales]]. To verify: we have used figures reported in a Swansea Council briefing on WIMD 2025 and should confirm them against the index release itself.
+
+#### R35
+
+Swansea Bay City Deal. 2025. *Digital Infrastructure Programme*. Retrieved December 2026 from https://www.swanseabaycitydeal.wales/
+
+Source of the connectivity investment figures in [[Why we ask who gets online]]. To verify: the 44.8 million figure and the Dark Fibre East detail come from programme reporting and should be confirmed against the annual report itself.
+
+## The UK source list
+
+Thirty-five sources we have written our own notes on. Each links to a note saying what it measured and what it cannot tell you, and each note links to the original.
+
+These are not numbered in the scheme above because they are indexed by their own identifiers, UK-01 to UK-35.
+
+### Problems: what is wrong
 
 - [[UK-04 Digital exclusion (HL Paper 219)]]
   Lords inquiry into digital exclusion and the cost of living. Asked the government for a new strategy.
@@ -60,7 +298,7 @@ The data sources section is separate because those are datasets you can query, n
 - [[UK-35 Digital skills, channel preferences and access needs of DWP customers]]
   Named in Good Things Foundation's dataset guide. Details to check.
 
-## What is happening: policy and programmes
+### What is happening: policy and programmes
 
 - [[UK-01 Digital Inclusion Action Plan - First Steps]]
   First UK government plan on digital inclusion in about ten years. Sets 5 first actions and 4 areas for later work.
@@ -77,7 +315,7 @@ The data sources section is separate because those are datasets you can query, n
 - [[UK-26 Connected Nations 2025]]
   Yearly report on broadband and mobile coverage, with a report for each nation and data downloads.
 
-## What needs to happen
+### What needs to happen
 
 - [[UK-03 Digital Inclusion Action Plan - summary of responses]]
   What about 800 respondents said the government should do next.
@@ -92,7 +330,7 @@ The data sources section is separate because those are datasets you can query, n
 - [[UK-22 Digital justice journeys - reimagining access to welfare benefits in England]]
   Claimants and advisers suggest other routes into Universal Credit.
 
-## Data sources
+### Data sources
 
 Datasets and indices. See [[Data sources map]] for what each can and cannot tell you.
 
@@ -117,7 +355,7 @@ Datasets and indices. See [[Data sources map]] for what each can and cannot tell
 - [[UK-35 Digital skills, channel preferences and access needs of DWP customers]]
   Named in Good Things Foundation's dataset guide. Details to check.
 
-## Wales specifically
+### Wales specifically
 
 - [[UK-05 Digital Strategy for Wales]]
   Six missions. Mission 2 covers digital inclusion.
@@ -134,27 +372,12 @@ Datasets and indices. See [[Data sources map]] for what each can and cannot tell
 - [[UK-32 National Survey for Wales - internet and media]]
   The main measure of digital inclusion in Wales. Runs every year.
 
-## By discipline
+## What is still missing
 
-For reading across a field rather than a theme.
+Thirteen of the numbered works above do not yet have source notes of their own. That is task A3 and A4 in [[Work plan]], and it is the largest unpaid debt on this site. A numbered reference tells you where something came from. A source note tells you what it measured and what it cannot tell you. We owe the second for every one of them.
 
-| Discipline | Notes |
-| --- | --- |
-| Policy and government | 24 |
-| Behavioural and social science | 9 |
-| Human computer interaction | 4 |
-| Infrastructure and networks | 4 |
-
-## What is missing
-
-These gaps are as important as the list above.
-
-Italy and India are parked. Nothing here covers them yet.
-
-Financial inclusion and health inclusion are named as lenses in [[About this site]] but we have not yet read the evidence that connects them to digital exclusion. That is the next reading list to build.
-
-Nothing here is from before 2019 except where a paper is foundational. The field moves, but that also means we may be missing the longer view.
+Financial inclusion and health inclusion are named as lenses in [[About this site]] but no reading has been done on either yet.
 
 ## The rule
 
-Nothing on this site is asserted without a reference. If you find a claim with no source note behind it, that is a fault. Fix it or flag it. See [[Decisions so far]].
+Every claim on this site carries either a numbered reference to this page, or a link to a source note, or an explicit marking as a question. A claim with none of those is a fault to fix. See [[Decisions so far]], decisions 13 and 17.

@@ -75,6 +75,8 @@ Method: task-based evaluation with real benefit, health and council services, us
 
 ### RQ5. Can a valid short instrument for critical skills be co-designed?
 
+The first study toward this is designed: [[What does a minimum digital life mean here]].
+
 The gap: even if we prove the hole exists, nobody can fill it without items that work.
 
 Method: co-design workshops with households, then cognitive interviewing of draft survey items, then validation against observed behaviour from RQ1.

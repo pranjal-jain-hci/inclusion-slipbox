@@ -19,7 +19,7 @@ Comparison for learning is cheap. Comparison as a research programme is not. Thi
 
 ## Australia: measure it properly, every year
 
-The Australian Digital Inclusion Index measures three dimensions: access, affordability and digital ability. It has run since 2015, was revised in 2025, and draws on the Australian Internet Usage Survey.
+The Australian Digital Inclusion Index [[References#r9|9]] measures three dimensions: access, affordability and digital ability. It has run since 2015, was revised in 2025, and draws on the Australian Internet Usage Survey.
 
 The 2025 findings: access 76.8, up 4.8 points since 2023. Affordability 70.3, with significant affordability stress for low-income households. Digital ability 73.6, up 8.7 points.
 
@@ -31,19 +31,19 @@ The 2025 report also recommends setting targets for digital ability that cover s
 
 ## New Zealand: name who the standard belongs to
 
-The Digital Inclusion Blueprint, Te Mahere mō te Whakaurunga Matihiko, was published in 2019. It defines four elements, all of which are needed for a person to be digitally included: motivation, access, skills and trust. It sets four roles for government: lead, connect, support and deliver.
+The Digital Inclusion Blueprint, Te Mahere mō te Whakaurunga Matihiko, was published in 2019 [[References#r10|10]]. It defines four elements, all of which are needed for a person to be digitally included: motivation, access, skills and trust. It sets four roles for government: lead, connect, support and deliver.
 
 Note that support is one of the four roles, and trust is one of the four elements. Compare the MDLS contents in [[The MDLS framework]], where support has just been dropped from the definition.
 
-New Zealand also built an Outcomes Framework to measure the work, a Research Agenda, and a stocktake of digital inclusion initiatives across government. The outcomes framework explicitly incorporates Te Ao Māori, the Māori worldview, and relates Māori concepts of waiora, wellbeing, to the Living Standards Framework. The Blueprint established Te Whata Kōrero, a platform for tāngata whenua to lead on digital inclusion as a collective and raise their own measurable goals, and it treats the result as Māori data.
+New Zealand also built an Outcomes Framework to measure the work, a Research Agenda, and a stocktake of digital inclusion initiatives across government. The outcomes framework [[References#r11|11]] explicitly incorporates Te Ao Māori, the Māori worldview, and relates Māori concepts of waiora, wellbeing, to the Living Standards Framework. The Blueprint established Te Whata Kōrero, a platform for tāngata whenua to lead on digital inclusion as a collective and raise their own measurable goals, and it treats the result as Māori data.
 
 **What Wales can take.** Two things. First, publishing a research agenda and a stocktake alongside the strategy, so the gaps are public rather than internal. Second, and harder, the principle that the group being measured leads on defining the measure. Wales has an obvious parallel in Welsh language communities and in rural and post-industrial areas, and no equivalent mechanism that we have found.
 
 ## Italy: pay for the human help, at scale
 
-Italy funded a national network of Punti di Facilitazione Digitale, digital facilitation points, through the national recovery plan, Mission 1, Component 1, Investment 1.7.2. The budget is 135 million euro. The target is 3,000 points across the 21 regions and autonomous provinces, reaching at least two million citizens by 2026. More than 2,330 points had been established at the time of the European good practice write-up.
+Italy funded a national network of Punti di Facilitazione Digitale, digital facilitation points, through the national recovery plan, Mission 1, Component 1, Investment 1.7.2 [[References#r13|13]]. The budget is 135 million euro. The target is 3,000 points across the 21 regions and autonomous provinces, reaching at least two million citizens by 2026. More than 2,330 points had been established at the time of the European good practice write-up.
 
-The points are physical and mobile centres where people with limited or no digital skills get one to one guidance and blended training. The facilitators are librarians, employment centre staff, senior centre operators and educators, trained against the European DigComp framework. The service covers digital identity, SPID, electronic health records, public administration websites, online banking and spotting false information. It targets people aged 16 to 74.
+The points are physical and mobile centres where people with limited or no digital skills get one to one guidance and blended training [[References#r12|12]]. The facilitators are librarians, employment centre staff, senior centre operators and educators, trained against the European DigComp framework. The service covers digital identity, SPID, electronic health records, public administration websites, online banking and spotting false information. It targets people aged 16 to 74.
 
 Regional detail gives a sense of scale: Puglia runs 231 points in municipalities, libraries and job centres, placed deliberately in areas with lower digital literacy. Emilia-Romagna set out to reach at least 160,000 unique citizens through 199 points in 18 months. Some regions have added facilitazione digitale domiciliare, facilitation in people's homes.
 
@@ -57,7 +57,7 @@ India's Common Service Centres are entrepreneur-run kiosks, typically one room w
 
 The model is explicit about what happens there. A person who cannot navigate a payment interface goes to the centre and the operator performs the transaction on their behalf. One study of rural households found 72 per cent relying on Common Service Centres or informal intermediaries for access to government portals.
 
-The literacy side, Pradhan Mantri Gramin Digital Saksharta Abhiyan, had certified 48.3 million rural trainees by 2024, which is a large number and a fraction of roughly 500 million rural adults. Rural digital literacy was around 37 per cent in 2023. Internet penetration was 67 per 100 people in March 2024, with rural at 58.48 per cent against urban far higher.
+The literacy side, Pradhan Mantri Gramin Digital Saksharta Abhiyan [[References#r14|14]], had certified 48.3 million rural trainees by 2024, which is a large number and a fraction of roughly 500 million rural adults. Rural digital literacy was around 37 per cent in 2023. Internet penetration was 67 per 100 people in March 2024, with rural at 58.48 per cent against urban far higher.
 
 The costs are documented too. The same research raises data sovereignty concerns, fee structures, and the gap between formal access and substantive capability. Separately, the literature on national digital identity records exclusion caused by biometric failure and connectivity problems, with severe consequences reported in India.
 
@@ -65,15 +65,15 @@ The costs are documented too. The same research raises data sovereignty concerns
 
 ## United States: what happens when a subsidy has no duty behind it
 
-The Affordable Connectivity Program gave low-income households a monthly broadband discount of 30 dollars, or 75 dollars on tribal lands. At its peak it reached 23.3 million households, roughly one in six American households. It was funded with 14.2 billion dollars from the Infrastructure Investment and Jobs Act.
+The Affordable Connectivity Program gave low-income households a monthly broadband discount of 30 dollars, or 75 dollars on tribal lands. At its peak it reached 23.3 million households, roughly one in six American households. It was funded with 14.2 billion dollars from the Infrastructure Investment and Jobs Act [[References#r15|15]].
 
-It ended on 1 June 2024 because Congress did not appropriate more money. A study in July 2024 found 13 per cent of former recipients had already cancelled their home internet and another 12 per cent planned to within three months. The National Digital Inclusion Alliance estimate is that around five million people were disconnected from home internet entirely. As of 2026 there is no federal replacement; the Affordable Connectivity Program Extension Act did not pass despite bipartisan support. The fallback, Lifeline, is worth 9.25 dollars a month. In May 2025 the Digital Equity Act's 2.75 billion dollars for digital skills training was terminated.
+It ended on 1 June 2024 because Congress did not appropriate more money. A study in July 2024 found 13 per cent of former recipients had already cancelled their home internet and another 12 per cent planned to within three months [[References#r16|16]]. The National Digital Inclusion Alliance estimate is that around five million people were disconnected from home internet entirely. As of 2026 there is no federal replacement; the Affordable Connectivity Program Extension Act did not pass despite bipartisan support. The fallback, Lifeline, is worth 9.25 dollars a month. In May 2025 the Digital Equity Act's 2.75 billion dollars for digital skills training was terminated.
 
 **What Wales can take.** This is the strongest available evidence for attaching a duty to a standard rather than running a programme on discretionary funding. A scheme serving one in six households was switched off in a single budget cycle, and the disconnection was measurable within two months. It is also a warning about sequencing: the skills funding was cancelled a year after the access funding, so the same households lost both.
 
 ## Canada: voluntary participation produces small numbers
 
-Connecting Families was launched in 2018 by Innovation, Science and Economic Development Canada, offering 10 dollars a month internet to families receiving the maximum Canada Child Benefit. Connecting Families 2.0, from 2022, raised speeds to the regulator's 50/10 target, offered 200GB for 20 dollars, and extended eligibility to low-income seniors on the maximum Guaranteed Income Supplement.
+Connecting Families was launched in 2018 by Innovation, Science and Economic Development Canada [[References#r17|17]], offering 10 dollars a month internet to families receiving the maximum Canada Child Benefit. Connecting Families 2.0, from 2022, raised speeds to the regulator's 50/10 target, offered 200GB for 20 dollars, and extended eligibility to low-income seniors on the maximum Guaranteed Income Supplement.
 
 Two features matter. Participation by internet providers is voluntary, and the government does not subsidise it, so the providers carry the cost. And the reach is small: more than 85,000 low-income households as of March 2023, in a country where the regulator's own monitoring has indicated roughly three million households struggle to afford internet.
 
@@ -103,18 +103,4 @@ Scotland and Ireland, the closest analogues to Wales, are now covered separately
 
 ## Sources
 
-Australian Digital Inclusion Index, 2025 findings. [digitalinclusionindex.org.au](https://digitalinclusionindex.org.au/the-2025-findings/)
-
-New Zealand Digital Inclusion Blueprint, Outcomes Framework and Research Agenda, Department of Internal Affairs. [digital.govt.nz](https://www.digital.govt.nz/dmsdocument/113-digital-inclusion-blueprint-te-mahere-mo-te-whakaurunga-matihiko/html)
-
-Italy, Network of Digital Facilitation Services, European Digital Skills and Jobs Platform. [digital-skills-jobs.europa.eu](https://digital-skills-jobs.europa.eu/en/inspiration/good-practices/network-digital-facilitation-services-italy)
-
-Italy, Rete dei punti di facilitazione digitale, Dipartimento per la trasformazione digitale. [innovazione.gov.it](https://innovazione.gov.it/notizie/articoli/al-via-la-rete-dei-punti-di-facilitazione-digitale/)
-
-India, Common Service Centres and last-mile access, and ICRIER on rural digital inclusion. [icrier.org](https://icrier.org/pdf/Building_an_Inclusive_Digital_Society_for_Rural_India.pdf)
-
-United States, Affordable Connectivity Program, FCC. [fcc.gov/acp](https://www.fcc.gov/acp)
-
-United States, states reckon with the lapse of the ACP, Pew. [pew.org](https://www.pew.org/en/research-and-analysis/articles/2024/09/20/states-reckon-with-lapse-of-the-broadband-affordable-connectivity-program)
-
-Canada, Conquering the next frontier in bridging the digital divide, IRPP. [irpp.org](https://irpp.org/research-studies/conquering-the-next-frontier-in-bridging-the-digital-divide/)
+Every work cited above is in [[References]], with its number, what it is and how we use it.

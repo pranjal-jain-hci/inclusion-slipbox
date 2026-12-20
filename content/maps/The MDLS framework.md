@@ -21,11 +21,11 @@ It is also the framework the Welsh Government's own programme uses, so working f
 
 ## The definition
 
-The version for households with children reads:
+The version for households with children [[References#r2|2]] reads:
 
 > A minimum digital standard of living includes, but is more than, having accessible internet, adequate equipment, and the skills, knowledge and support people need.
 
-The 2025 report, which widens the work to UK households generally, prints it in section 1.1 as a minimum digital standard of living including having accessible internet, adequate equipment, and the skills and knowledge that people need. It then adds: it is about being able to communicate, connect, and engage with opportunities safely and with confidence.
+The 2025 report [[References#r1|1]], which widens the work to UK households generally, prints it in section 1.1 as a minimum digital standard of living including having accessible internet, adequate equipment, and the skills and knowledge that people need. It then adds: it is about being able to communicate, connect, and engage with opportunities safely and with confidence.
 
 Two things changed, and we have now checked both against the printed report rather than against quotations.
 
@@ -41,6 +41,8 @@ That second one is worth a note of its own, because the person who helps is exac
 
 ![[mdls-contents.svg]]
 
+*Figure IS-F-001. What is in the Minimum Digital Living Standard. Redrawn from Tables 1 to 3 of the MDLS 2025 report: content theirs, layout ours. December 2026.*
+
 > [!note] Redrawn, not invented
 > The grouping, the wording and the items above are the report's own, taken from its Tables 1 to 3. We have laid them out as a picture because the report contains no diagram of any kind.
 >
@@ -53,6 +55,8 @@ Functional skills are grouped as getting set up, doing tasks and activities onli
 ### What the UK can measure of it
 
 ![[mdls-evidence-gaps.svg]]
+
+*Figure IS-F-002. What UK data can actually see, and what it cannot. The four groups are from the MDLS 2025 report; every coverage judgement is ours. December 2026.*
 
 > [!warning] This one is ours
 > The four groups are the report's. Everything else above is our judgement: which datasets speak to which component, how well, and where the holes are. The MDLS project has not said any of this.
@@ -91,6 +95,8 @@ For households with children, digital safety came out as a key component, which 
 
 ![[evidence-tree.svg]]
 
+*Figure IS-F-003. The evidence base as a tree. Ours. Branches follow the MDLS groups; root and canopy weights are our judgement. December 2026.*
+
 > [!warning] A metaphor, not a model
 > This is the same judgement as the diagram above, drawn as dependency rather than as bars. It shows something the bars cannot: policy sits on branches, branches are fed by roots, and roots draw on soil. A branch with no root under it cannot carry weight, however much anyone wants it to.
 >
@@ -99,6 +105,10 @@ For households with children, digital safety came out as a key component, which 
 What the picture is for is the question at the bottom of it: how do you improve the soil? Four of the five answers are somebody else's to act on. The fifth is ours, and it is set out in [[Research agenda]].
 
 Other countries have tried some of these answers already. See [[What other countries do]].
+
+## Citing this page
+
+The figures above carry permanent identifiers so they can be cited in a paper. See [[Figures, tables and instruments]].
 
 ## Where we go from here
 
@@ -112,6 +122,6 @@ It says nothing directly about what being below the line costs you in money or i
 
 It defines the standard but not the duty. Nobody is obliged to get a household to the line.
 
-Reference: [mdls.org.uk](https://mdls.org.uk) holds the reports. The 2025 UK-wide report is [A Minimum Digital Living Standard for UK Households in 2025](https://mdls.org.uk/wp-content/uploads/2025/06/MDLS-Full-Report-Final-Tagged.pdf).
+Reference: see [[References#r1|1]] and [[References#r2|2]] in [[References]]. [mdls.org.uk](https://mdls.org.uk) holds the reports. The 2025 UK-wide report is [A Minimum Digital Living Standard for UK Households in 2025](https://mdls.org.uk/wp-content/uploads/2025/06/MDLS-Full-Report-Final-Tagged.pdf).
 
 To do: write this up as a literature note with a UK number, and add it to [[UK reading list]].

@@ -32,6 +32,9 @@ The rule: when we decide something, it gets a row here the same day. A decision 
 | 11 | Who can edit | The three of us. No outside pull requests | Decided |
 | 12 | Policy anchors in the footer | UK plan, Welsh policy and delivery, Senedd and Lords scrutiny | Decided |
 | 13 | References | Nothing is asserted without a reference. A claim with no source is a fault to fix | Decided |
+| 17 | Citation style | ACM numbered style. Every external work gets a number on [[References]], grouped thematically, and claims cite it inline as a bracketed number that links to the entry. One reference page for the whole site | Decided |
+| 18 | Heading weight | Headings are set in medium weight, not bold, and carry prominence through size, colour and space. Bold is kept for the one thing on a page worth taking away | Decided |
+| 16 | Identifiers for figures and tables | Every figure, table and instrument gets a permanent `IS-F`, `IS-T` or `IS-I` number, registered in [[Figures, tables and instruments]], so it can be cited in a paper. A cited figure is never silently edited; it is superseded | Decided |
 | 15 | Diagrams of other people's frameworks | Label them as our interpretation, say which parts are theirs and which are ours, and point to their publication for the citable version | Decided |
 | 14 | Provocations | Questions we cannot yet answer are written down as questions, marked as such, and kept separate from claims. See [[Why we ask who gets online]] | Decided |
 
