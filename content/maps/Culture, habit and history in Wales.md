@@ -48,6 +48,9 @@ Border and market towns. Oriented economically toward England, different service
 
 ## What we can already say, with sources
 
+> [!warning] Partly verified
+> The index itself is verified. The specific Swansea and Castle figures below come from a secondary summary and are not yet checked against the release. See [[Verification status]].
+
 Deprivation in Swansea is concentrated rather than spread. Seven small areas in Swansea account for almost a third of the areas in Wales that rank consistently among the fifty most deprived, nearly twice as many as the next local authority. Swansea's share of small areas in the most deprived tenth rose from 11.5 per cent in 2019 to 13.3 per cent in 2025, and the city is above the Welsh average on that measure, with above average proportions in the employment, income and health domains.
 
 Castle ward, covering the city centre, Brynmelin, Dyfatty, part of Mount Pleasant and Sandfields, has two of its seven small areas in the most deprived tenth in Wales.

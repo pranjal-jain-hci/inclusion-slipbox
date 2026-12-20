@@ -49,6 +49,9 @@ If it works, the test is simple: a Senedd committee adviser or a civil servant s
 
 ## Provocation one: the money went somewhere
 
+> [!warning] Not yet verified
+> The figures in this section come from programme reporting seen in search results, not from the Swansea Bay City Deal annual report read directly. Do not cite them. See [[Verification status]].
+
 The Swansea Bay City Region secured £44.8 million of investment in digital connectivity during 2024 to 2025, of which £2.2 million came through the City Deal's own Digital Infrastructure Programme, funding Dark Fibre East and a full fibre build on the public sector network. This sits inside a £55 million digital infrastructure investment approved by the UK and Welsh Governments in 2021, under the £1.3 billion Swansea Bay City Region programme covering Swansea, Carmarthenshire, Neath Port Talbot and Pembrokeshire.
 
 Look at what the money bought. Dark Fibre East linked 36 public sector sites through 46 connections, delivered by Virgin Media O2 Business for just over £1.35 million. A separate £2 million joint investment with the Welsh Government's Local Broadband Fund drove full fibre to 69 publicly owned sites.
@@ -58,6 +61,9 @@ Those are good projects. They are also, almost entirely, infrastructure for inst
 The question: when a hospital, a council office and a university campus get gigabit fibre, what reaches the household three streets away, and how long does it take? Nobody has written that down for Swansea, as far as we can find.
 
 ## Provocation two: two miles
+
+> [!warning] Partly verified
+> The Welsh Index of Multiple Deprivation 2025 itself is verified: published 27 November 2025, covering 1,917 small areas. The Castle ward figures below come from a secondary summary and have not been checked against the release. The official report names Penderry 1, Penderry 4 and Townhill 2 among Swansea's deep-rooted deprivation areas. See [[Verification status]].
 
 Swansea University's Bay Campus sits on the coast east of the city centre, a short distance from Castle ward.
 

@@ -30,13 +30,19 @@ Where a source contradicts one already here, write a disagreement note rather th
 
 ## A. Verify what is already here
 
+Status of every claim is recorded in [[Verification status]]. The order below is deliberate: fix what is on the site and unchecked before adding anything new.
+
 | # | Task | Status |
 | --- | --- | --- |
+| A0 | Check the Swansea Bay City Deal connectivity figures against the annual report, or remove them | next, first |
+| A0b | Rebuild the Swansea passages on WIMD figures read directly, and decide whether the contrast is Castle, Townhill or Penderry | next, first |
 | A1 | Read the MDLS 2025 full report beyond the first section. Only the opening has been read | next |
 | A2 | Read the MDLS report for households with children in full | next |
 | A3 | Turn the eight international sources in [[What other countries have tried]] into literature notes | next |
 | A4 | Turn the five warm expert references in [[Research agenda]] into literature notes | next |
 | A5 | Check UK-34 Digital Youth Index and UK-35 DWP research. Both notes say details to check | next |
+| A8 | Open the Auditor General of Canada report for the Connecting Families finding | next |
+| A9 | Open the ICRIER report for the India figures | next |
 | A6 | Fix the Digital Poverty Alliance link, which points at a library page rather than the report | later |
 | A7 | Find the missing year on the one source in the reading list that has none | later |
 
@@ -56,6 +62,8 @@ Australia and India are instructive. Scotland and Ireland are comparable. This w
 | B5 | A comparison note on what the four UK nations do differently, and why Wales diverges | next |
 
 ## C. Theory and the HCI literature
+
+The analysis framework is not yet chosen. See the options at the foot of this page under Pending decisions.
 
 Reading this as an HCI researcher rather than a policy analyst means the framings matter as much as the figures.
 
@@ -129,9 +137,25 @@ Added 20 December. The site currently treats Wales as one place and people as in
 | E2 | Write disagreement notes wherever two sources conflict | standing |
 | E3 | Keep this page current. A task finished and not logged is a task that gets done twice | standing |
 
+## Pending decisions
+
+These need Pranjal's answer before work continues on them.
+
+**Which analysis framework.** Options are set out in the reply of 20 December. Nothing will be applied until one is chosen, because the framework determines the coding, the methodology and what counts as a finding.
+
 ## Log of what has been done
 
 Newest first. Each entry says what was produced and what it rests on.
+
+### 20 December 2026, sixth session
+
+Checked the GitHub deploys: the last five runs all succeeded, so the build is clean.
+
+Audited the references and found two errors, both from constructing a URL instead of retrieving one. The Welsh Index of Multiple Deprivation link was wrong and is fixed; WIMD 2025 was published 27 November 2025 and covers 1,917 small areas with 54 indicators across 8 weighted domains. The New Zealand Outcomes Framework was misdated 2020 and is 2022; the Blueprint page states no year at all and is now cited without one. Both New Zealand URLs were checked and are correct.
+
+Found that the official WIMD results report names Penderry and Townhill areas, not Castle, among Swansea's deep-rooted deprivation areas. Our Swansea writing is built on Castle ward figures taken from a secondary summary, which are now flagged on the pages themselves as unverified.
+
+Created [[Verification status]], which sorts every claim into verified, partly verified, or reported only and not safe to cite. Added tasks A0, A0b, A8 and A9, which come before everything else.
 
 ### 20 December 2026, fifth session
 

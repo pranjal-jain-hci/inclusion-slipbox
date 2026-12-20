@@ -12,6 +12,7 @@ tags:
 ## Start with these
 
 - [[Work plan]] what is done, what is next
+- [[Verification status]] what has actually been checked
 
 - [[References]] every source we have read, grouped by theme
 - [[The MDLS framework]] the baseline we build on

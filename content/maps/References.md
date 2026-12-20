@@ -81,15 +81,17 @@ Australia's annual composite index across access, affordability and digital abil
 
 #### R10
 
-Department of Internal Affairs, New Zealand. 2019. *The Digital Inclusion Blueprint: Te Mahere mō te Whakaurunga Matihiko*. Retrieved December 2026 from https://www.digital.govt.nz/dmsdocument/113-digital-inclusion-blueprint-te-mahere-mo-te-whakaurunga-matihiko/html
+Government Chief Digital Officer, Department of Internal Affairs, New Zealand. *The Digital Inclusion Blueprint: Te Mahere mō te Whakaurunga Matihiko*. Retrieved December 2026 from https://www.digital.govt.nz/dmsdocument/113-digital-inclusion-blueprint-te-mahere-mo-te-whakaurunga-matihiko/html
 
-Four elements of inclusion and four roles for government, one of which is support. We use it as the contrast with MDLS dropping that word.
+Verified against the page, December 2026. Four elements of inclusion, motivation, access, skills and trust, all of which are needed. Four roles for government: lead, connect, support and deliver. We use it as the contrast with MDLS dropping the word support.
+
+A note on the year: the page states no publication year. It plans actions for 2019 and was last updated 7 December 2021. Cite it without a year rather than inventing one.
 
 #### R11
 
-Department of Internal Affairs, New Zealand. 2020. *Digital Inclusion Outcomes Framework*. Retrieved December 2026 from https://www.digital.govt.nz/dmsdocument/167~digital-inclusion-outcomes-framework/html
+Digital.govt.nz, New Zealand. 2022. *Digital Inclusion Outcomes Framework*. Retrieved December 2026 from https://www.digital.govt.nz/dmsdocument/167~digital-inclusion-outcomes-framework/html
 
-Incorporates Te Ao Māori and relates waiora to the Living Standards Framework. The basis of [[Who defines the measure decides who counts]].
+Verified against the page, December 2026, last updated 8 February 2022. Includes a section on the Māori worldview of wellbeing covering tikanga, Māori cultural capital, collective thinking and Te Tiriti o Waitangi. Mentions Te Whata Kōrero, a platform asking tāngata whenua to provide leadership alongside government. The basis of [[Who defines the measure decides who counts]].
 
 ## International: programmes
 
@@ -235,15 +237,21 @@ Source of the CODE method and of the digital commonplace book framing. Used in [
 
 #### R34
 
-Welsh Government. 2025. *Welsh Index of Multiple Deprivation 2025*. Retrieved December 2026 from https://www.gov.wales/welsh-index-multiple-deprivation-index-guidance
+Welsh Government. 2025. *Welsh Index of Multiple Deprivation (WIMD) 2025*. Published 27 November 2025. Retrieved December 2026 from https://www.gov.wales/welsh-index-multiple-deprivation-2025
 
-Source of the Swansea and Castle ward deprivation figures used in [[Why we ask who gets online]] and [[Culture, habit and history in Wales]]. To verify: we have used figures reported in a Swansea Council briefing on WIMD 2025 and should confirm them against the index release itself.
+The official measure of relative deprivation for small areas in Wales, ranking all 1,917 Lower Layer Super Output Areas from most to least deprived. It combines 54 indicators across 8 domains, weighted: income 22 per cent, employment 20, health 15, education 14, access to services 10, housing 9, community safety 5, physical environment 5.
+
+The overall index results report is at https://www.gov.wales/welsh-index-multiple-deprivation-wimd-2025-results-report-overall-index-html
+
+Correction, December 2026: an earlier version of this entry gave a URL we had constructed rather than retrieved, and it was wrong. Fixed.
+
+On deep-rooted deprivation the results report names Penderry 1, ranked 11 in Wales, Penderry 4, ranked 13, and Townhill 2 among Swansea areas. Note that these are Penderry and Townhill, not Castle.
 
 #### R35
 
 Swansea Bay City Deal. 2025. *Digital Infrastructure Programme*. Retrieved December 2026 from https://www.swanseabaycitydeal.wales/
 
-Source of the connectivity investment figures in [[Why we ask who gets online]]. To verify: the 44.8 million figure and the Dark Fibre East detail come from programme reporting and should be confirmed against the annual report itself.
+Source of the connectivity investment figures in [[Why we ask who gets online]]. Not yet verified: the 44.8 million figure and the Dark Fibre East detail come from programme reporting seen in search results, not from the annual report read directly. See [[Verification status]].
 
 ## The UK source list
 
