@@ -110,6 +110,16 @@ Added 20 December. The site currently treats Wales as one place and people as in
 | H5 | Pilot one group before committing to the full design | next |
 | H6 | Funding route | later |
 
+## I. The policy deck
+
+| # | Task | Status |
+| --- | --- | --- |
+| I1 | Build a briefing deck for funders and policymakers on Ireland, Scotland and Wales | done |
+| I2 | Template guideline, so later decks match | done |
+| I3 | Check the deck's reference numbers against [[References]] before any external use | standing |
+| I4 | A short version, four slides, for a meeting rather than a read | later |
+| I5 | Welsh language version | later |
+
 ## E. Method and upkeep
 
 | # | Task | Status |
@@ -121,6 +131,16 @@ Added 20 December. The site currently treats Wales as one place and people as in
 ## Log of what has been done
 
 Newest first. Each entry says what was produced and what it rests on.
+
+### 20 December 2026, fourth session
+
+Rebuilt [[References]] as one thematic page in ACM numbered style, covering 35 external works, each with what it is and how we use it. Claims across the site now carry bracketed numbers that link to the entry. Recorded as decision 17.
+
+Set headings in medium weight rather than bold, after Pranjal pointed out that heavy headings pull the eye away from the sentence being read. Recorded as decision 18.
+
+Built the policy deck and its template guideline: [[The policy deck]]. Thirteen slides, in `exports/deck/`, with the generator script so it can be rebuilt rather than hand-edited.
+
+Opened workstream I.
 
 ### 20 December 2026, third session
 

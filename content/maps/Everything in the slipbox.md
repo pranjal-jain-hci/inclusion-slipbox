@@ -16,6 +16,10 @@ tags:
 - [[References]] every source we have read, grouped by theme
 - [[The MDLS framework]] the baseline we build on
 
+## For funders and policymakers
+
+- [[The policy deck]] download, edit and use it
+
 ## Learning from elsewhere
 
 - [[Scotland and Ireland]] the closest comparators to Wales
