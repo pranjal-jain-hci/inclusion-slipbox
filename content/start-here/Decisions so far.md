@@ -66,6 +66,48 @@ Three consequences we are committing to. We code independently before discussing
 
 Written up in full at [[How we analyse]].
 
+## 20. English only for now, British English
+
+Decided 20 December 2026.
+
+We cannot focus on Welsh language work at this stage. Welsh language card sorts, Welsh language materials and the question of how to code them are future work, recorded as such rather than dropped.
+
+All writing on this site and in outputs uses British English spelling.
+
+This is a resourcing decision, not a position on the Welsh language. It is a limitation to state in any methods section, because a study of digital inclusion in Wales conducted only in English has a known blind spot.
+
+## 21. ATLAS.ti for coding, without its inter-coder agreement tool
+
+Decided 20 December 2026. Subscription already held.
+
+Three coders work in separate copies and merge. The inter-coder agreement function is deliberately not used, for the reasons in decision 19. Project files stay out of this public repository and contain no participant names.
+
+See [[Coding in ATLAS-ti|Coding in ATLAS.ti]].
+
+## 22. The user-usage model as the HCI half of the framework
+
+Decided 20 December 2026.
+
+Balkrishan and Joshi's user-usage model [[References#r38|38]] is used alongside MDLS. MDLS sets the policy target at household level; the user-usage model diagnoses the individual. The gap between them is where interventions are designed.
+
+We state openly that the model does not itself prescribe how to move a user, and that it has not been tested in a UK context. See [[The user-usage model]].
+
+## 23. Statistics come after the qualitative work, never before
+
+Decided 20 December 2026.
+
+Counting first would mean counting categories we did not set. The qualitative phase decides what is worth measuring. Analyses are specified before data collection, and anything unplanned is labelled exploratory.
+
+The mixed methods design framework is not yet chosen. See [[Statistics after the qualitative work]].
+
+## 24. Papers are written in Overleaf, in a separate repository
+
+Decided 20 December 2026.
+
+Draft papers never go in this repository: it is public and Quartz would publish them. A separate private papers repository syncs with Overleaf over Git. References and figures move across by identifier.
+
+See [[Writing in Overleaf]].
+
 ## Still open
 
 - Whether anyone disagrees with our coverage ratings in [[The MDLS framework]], which are judgements and not measurements

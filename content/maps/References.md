@@ -253,6 +253,26 @@ Draws on the pragmatist philosopher Charles S. Peirce, specifically his theories
 
 Paired with R36 as our analysis framework. See [[How we analyse]].
 
+## Technology adoption and emergent users
+
+#### R38
+
+Devanuj Kanta Balkrishan and Anirudha Joshi. 2013. Technology adoption by 'emergent' users: the user-usage model. In *Proceedings of the 11th Asia Pacific Conference on Computer Human Interaction (APCHI '13)*. ACM, New York, NY, USA, 28 to 38. https://doi.org/10.1145/2525194.2525209
+
+Verified December 2026. Both authors at the Industrial Design Centre, IIT Bombay. The model was the subject of Balkrishan's PhD, *Technology Adoption by Emergent Users: A User-Usage Model*, supervised by Anirudha Joshi, joined 2009, defended 2018.
+
+A two-dimensional matrix of six user types by five stages of usage, built from contextual interviews with users described as emergent, meaning less educated, economically disadvantaged, geographically dispersed and culturally heterogeneous.
+
+Used as the individual-level diagnostic half of our framework, paired with MDLS. See [[The user-usage model]]. Note that the model diagnoses position and names barriers; it does not prescribe how to move someone.
+
+#### R39
+
+Devanuj Kanta Balkrishan, Anirudha Joshi, Chandni Rajendran, Nazreen Nizam, Chinmay Parab and Sujit Devkar. 2016. Making and Breaking the User-Usage Model: WhatsApp Adoption Amongst Emergent Users in India. In *Proceedings of the 8th Indian Conference on Human-Computer Interaction*, 52 to 63. https://doi.org/10.1145/3014362.3014367
+
+Verified December 2026. A study of 180 emergent WhatsApp users. The authors' own account of where their 2013 model holds and where it breaks, including the case where design innovation let lower user types perform tasks the model reserves for higher ones.
+
+Not yet read in full. Should be read before the model is built on. Task K1.
+
 ## Wales and Swansea
 
 #### R34

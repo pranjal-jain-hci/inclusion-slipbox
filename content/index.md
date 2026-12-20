@@ -23,6 +23,9 @@ What we have found so far, in one page.
 ### [[Work plan]]
 What has been done, and what comes next.
 
+### [[Design system]]
+How the site and the deck look, and why. Fonts, colour, headings, figures.
+
 ### [[Everything in the slipbox]]
 Every map, reading list and data source.
 

@@ -144,15 +144,55 @@ Framework settled 20 December 2026. See [[How we analyse]].
 | # | Task | Status |
 | --- | --- | --- |
 | J1 | Write the analysis framework page, with both sources verified | done |
-| J2 | Decide whether to use software for coding, and which | next |
-| J3 | Decide how Welsh language sorts are coded if coders' Welsh is uneven | next |
+| J2 | Coding software. Closed 20 December 2026: ATLAS.ti, subscription held. Guide written | done |
+| J3 | Welsh language sorts. Closed 20 December 2026: English only for now, Welsh is future work | done |
 | J4 | Decide whether card sort co-occurrence is its own strand or folded into themes | next |
 | J5 | Write the short note on why no inter-rater reliability, for the policy brief | later |
 | J6 | Write the reflexive positioning statements, one per coder | later |
 
+## K. The user-usage model
+
+Added 20 December 2026. See [[The user-usage model]].
+
+| # | Task | Status |
+| --- | --- | --- |
+| K1 | Read the 2016 WhatsApp paper in full, the authors' own account of where the model breaks | next |
+| K2 | Test whether the six user types hold in a UK and Welsh population | later |
+| K3 | Build the combined MDLS and user-usage figure, with its own identifier | next |
+| K4 | Find whether anyone has applied the model outside India | next |
+| K5 | Draft the framework paper pairing the two, for COMPASS or ICTD | later |
+
+## L. Repair and Dyfatty Junction
+
+Added 20 December 2026.
+
+| # | Task | Status |
+| --- | --- | --- |
+| L1 | Pranjal supplies what the repair studies did, found, and where they are published | waiting on Pranjal |
+| L2 | Attach evidence to the repair argument, or mark it as argument permanently | blocked by L1 |
+| L3 | Record what has actually happened at Dyfatty Junction: SIMs out, sessions run, what the hub reports | waiting on Pranjal |
+| L4 | Confirm which ward Dyfatty Junction sits in | next |
+| L5 | Ethics approval before any hub contact becomes research | next |
+| L6 | Add repair items to the card sort deck and see whether groups place them | next |
+
+## M. Writing and publication
+
+Added 20 December 2026. See [[Where we can publish]] and [[How we choose where to publish]].
+
+| # | Task | Status |
+| --- | --- | --- |
+| M1 | Create the private papers repository | next |
+| M2 | Confirm the Overleaf subscription includes Git integration, and test the clone | next |
+| M3 | Export the bibliography to a .bib file with R-number keys | next |
+| M4 | Write the argument piece on counting connections rather than capability. Available now | next |
+| M5 | Agree authorship and CRediT roles across Pranjal, Fabio and Nervo before the first paper | next |
+| M6 | Watch for open committee calls for written evidence | ongoing |
+
 ## Pending decisions
 
 These need Pranjal's answer before work continues on them.
+
+**Which mixed methods design framework.** Not chosen. Candidates named with authors in [[Statistics after the qualitative work]]. Nothing applied until Pranjal picks one.
 
 **Which analysis framework.** Resolved 20 December 2026. Braun and Clarke for reflexive thematic analysis, Tavory and Timmermans for abductive analysis. See [[How we analyse]] and decision 19.
 
@@ -161,6 +201,22 @@ These need Pranjal's answer before work continues on them.
 ## Log of what has been done
 
 Newest first. Each entry says what was produced and what it rests on.
+
+### 20 December 2026, eighth session
+
+Resolved A0 and A0b, the two verification tasks that were blocking everything else.
+
+The Swansea Bay City Deal headline figures are verified. The project detail was wrong and is rewritten: Dark Fibre East connected 37 sites, not 36 through 46 connections, and the investment figure is contested between two official documents, which the page now says rather than picking one. The unverified Local Broadband Fund claim is removed.
+
+The Castle ward figures were verified against Swansea Council's WIMD 2025 briefing note, read in full. They were correct. The warning we had placed on them was itself wrong and has been removed, and the episode is recorded in [[Verification status]]. One real error came out of it: the claim about seven Swansea areas and consistently deprived rankings is not in the source and has been deleted.
+
+Fixed a navigation fault. [[Design system]] existed but was not linked from the home page or the index, so the design guidelines and the font decision inside them were unreachable. Both routes added.
+
+Wrote [[The user-usage model]] on Balkrishan and Joshi's framework, verified against the IDC IIT Bombay record and the original paper, with an honest note that the model diagnoses position without prescribing movement.
+
+Wrote [[Coding in ATLAS-ti|Coding in ATLAS.ti]], [[Statistics after the qualitative work]], [[Writing in Overleaf]], [[Where we can publish]], [[How we choose where to publish]], [[Repair and social inclusion|Repair, digital inclusion and social inclusion]] and [[Dyfatty Junction]].
+
+Recorded decisions 20 to 24. Opened workstreams K, L and M.
 
 ### 20 December 2026, seventh session
 
