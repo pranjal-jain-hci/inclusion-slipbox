@@ -91,6 +91,10 @@ The soil, in the terms of the tree on [[The MDLS framework]], is improved by RQ5
 
 No. Seven countries were checked, and none measures supported or proxy use against a threshold standard at household level. India comes closest by separating device ownership from internet use, which makes shared access visible. See [[What other countries do]].
 
+## What other countries already know
+
+Before running any of this, read [[What other countries have tried]]. Italy has been funding a human support layer since 2022 and India has institutionalised proxy use at national scale, so parts of RQ3 may already be answered somewhere, badly or well.
+
 ## Honest limits
 
 None of this is funded, and none of it has ethics approval. These are questions, not a programme.

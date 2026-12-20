@@ -23,7 +23,8 @@ The rule: when we decide something, it gets a row here the same day. A decision 
 | 5 | Note method | Zettelkasten, map notes, tag groups, abductive coding | Partly decided |
 | 5b | Contradictions between sources | Write a note about the disagreement itself, tagged `type/disagreement`. Method: refutational synthesis, Noblit and Hare 1988. See [[Recording disagreements]] | Decided |
 | 6b | Adjacent lenses | Read digital inclusion alongside financial inclusion and health inclusion | Decided |
-| 6 | Scope | UK and Wales only for now. Italy, India and the Global North and South comparison are parked | Decided |
+| 6 | Scope | UK and Wales only for now. Italy, India and the Global North and South comparison are parked as evidence bases | Decided |
+| 6c | Comparison for learning | Reading what other countries have already tried, to inform Wales, is in scope and is not the same as building their evidence base. See [[What other countries have tried]] | Decided |
 | 7 | Data sources layer | One note per database, with a gaps section | Decided |
 | 8 | Name | The Inclusion Slipbox, tagline "Who gets online?" | Decided |
 | 9 | Licences | Code: MIT, because that is the licence Quartz gave us and we must pass it on. Our writing: CC BY 4.0. Two licences because they cover different things, not because they conflict | Decided |
