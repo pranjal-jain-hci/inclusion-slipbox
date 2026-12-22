@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 840 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The user-usage model as a matrix of six user types against five stages of usage, with the four barriers that separate the stages">
+  <style>
+    .ttl { font: 700 17px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2b2925; }
+    .sub { font: 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #6b6458; }
+    .hd  { font: 700 12.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d5a8a; }
+    .ax  { font: 700 11.5px system-ui, sans-serif; fill: #1d5a8a; letter-spacing: 0.04em; }
+    .it  { font: 12.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #2b2925; }
+    .sm  { font: 11px system-ui, sans-serif; fill: #6b6458; }
+    .cap { font: 12px system-ui, sans-serif; fill: #6b6458; }
+    .cell{ fill: #ffffff; stroke: #c9bfa9; stroke-width: 1; }
+    .rowb{ fill: #efe8d8; stroke: #c9bfa9; stroke-width: 1; }
+    .colh{ fill: #e3eef6; stroke: #c9bfa9; stroke-width: 1; }
+    .bar { stroke: #b4432f; stroke-width: 2; stroke-dasharray: 4 3; }
+    .barl{ font: 10.5px system-ui, sans-serif; fill: #b4432f; }
+  </style>
+  <rect x="0" y="0" width="840" height="540" fill="#fbf7ee"/>
+
+  <text x="20" y="28" class="ttl">The user-usage model</text>
+  <text x="20" y="48" class="sub">Six user types by five stages of usage. Where a person sits is decided by age, education, gender, proactiveness and time since first use.</text>
+
+  <text x="20" y="80" class="ax">USER TYPE</text>
+  <text x="212" y="80" class="ax">STAGE OF USAGE</text>
+
+  <!-- column headers -->
+  <rect x="212" y="88" width="120" height="30" class="colh"/>
+  <rect x="337" y="88" width="120" height="30" class="colh"/>
+  <rect x="462" y="88" width="120" height="30" class="colh"/>
+  <rect x="587" y="88" width="120" height="30" class="colh"/>
+  <rect x="712" y="88" width="108" height="30" class="colh"/>
+  <text x="272" y="108" class="hd" text-anchor="middle">Unexposed</text>
+  <text x="397" y="108" class="hd" text-anchor="middle">Novice</text>
+  <text x="522" y="108" class="hd" text-anchor="middle">Rote-Learner</text>
+  <text x="647" y="108" class="hd" text-anchor="middle">Fluent</text>
+  <text x="766" y="108" class="hd" text-anchor="middle">Competent</text>
+
+  <!-- rows: most capable at the top -->
+  <g>
+    <rect x="20" y="124" width="186" height="46" class="rowb"/><text x="32" y="146" class="it">Transactors</text><text x="32" y="162" class="sm">can buy things online</text>
+    <rect x="20" y="176" width="186" height="46" class="rowb"/><text x="32" y="198" class="it">Account-Holders</text><text x="32" y="214" class="sm">manage online identities</text>
+    <rect x="20" y="228" width="186" height="46" class="rowb"/><text x="32" y="250" class="it">Savers</text><text x="32" y="266" class="sm">manage files and folders</text>
+    <rect x="20" y="280" width="186" height="46" class="rowb"/><text x="32" y="302" class="it">Text-Inputters</text><text x="32" y="318" class="sm">can type text</text>
+    <rect x="20" y="332" width="186" height="46" class="rowb"/><text x="32" y="354" class="it">Navigators</text><text x="32" y="370" class="sm">move through menus</text>
+    <rect x="20" y="384" width="186" height="46" class="rowb"/><text x="32" y="406" class="it">Basic Users</text><text x="32" y="422" class="sm">one or two button presses</text>
+  </g>
+
+  <!-- grid -->
+  <g>
+    <rect x="212" y="124" width="120" height="46" class="cell"/><rect x="337" y="124" width="120" height="46" class="cell"/><rect x="462" y="124" width="120" height="46" class="cell"/><rect x="587" y="124" width="120" height="46" class="cell"/><rect x="712" y="124" width="108" height="46" class="cell"/>
+    <rect x="212" y="176" width="120" height="46" class="cell"/><rect x="337" y="176" width="120" height="46" class="cell"/><rect x="462" y="176" width="120" height="46" class="cell"/><rect x="587" y="176" width="120" height="46" class="cell"/><rect x="712" y="176" width="108" height="46" class="cell"/>
+    <rect x="212" y="228" width="120" height="46" class="cell"/><rect x="337" y="228" width="120" height="46" class="cell"/><rect x="462" y="228" width="120" height="46" class="cell"/><rect x="587" y="228" width="120" height="46" class="cell"/><rect x="712" y="228" width="108" height="46" class="cell"/>
+    <rect x="212" y="280" width="120" height="46" class="cell"/><rect x="337" y="280" width="120" height="46" class="cell"/><rect x="462" y="280" width="120" height="46" class="cell"/><rect x="587" y="280" width="120" height="46" class="cell"/><rect x="712" y="280" width="108" height="46" class="cell"/>
+    <rect x="212" y="332" width="120" height="46" class="cell"/><rect x="337" y="332" width="120" height="46" class="cell"/><rect x="462" y="332" width="120" height="46" class="cell"/><rect x="587" y="332" width="120" height="46" class="cell"/><rect x="712" y="332" width="108" height="46" class="cell"/>
+    <rect x="212" y="384" width="120" height="46" class="cell"/><rect x="337" y="384" width="120" height="46" class="cell"/><rect x="462" y="384" width="120" height="46" class="cell"/><rect x="587" y="384" width="120" height="46" class="cell"/><rect x="712" y="384" width="108" height="46" class="cell"/>
+  </g>
+
+  <!-- the four barriers, drawn in the gaps between stage columns -->
+  <g>
+    <line x1="334.5" y1="124" x2="334.5" y2="430" class="bar"/>
+    <line x1="459.5" y1="124" x2="459.5" y2="430" class="bar"/>
+    <line x1="584.5" y1="124" x2="584.5" y2="430" class="bar"/>
+    <line x1="709.5" y1="124" x2="709.5" y2="430" class="bar"/>
+  </g>
+
+  <text x="212" y="452" class="barl">The four barriers, each sitting between two stages</text>
+  <g>
+    <text x="212" y="472" class="barl">1  Non-exposure to ICT</text>
+    <text x="212" y="488" class="barl">2  Avoidance of task complexity</text>
+    <text x="470" y="472" class="barl">3  Low frequency of usage</text>
+    <text x="470" y="488" class="barl">4  Inability to form adequate mental models</text>
+  </g>
+
+  <text x="20" y="512" class="cap">Redrawn from Balkrishan and Joshi, APCHI 2013, and the thesis record. Layout ours, content theirs.</text>
+  <text x="20" y="530" class="cap">The model locates a person and names the barrier in the way. It does not say how to remove it.</text>
+</svg>

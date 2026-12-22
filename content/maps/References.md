@@ -4,6 +4,8 @@ id: 202612190620
 type: map
 tags:
   - type/map
+cssclasses:
+  - reference-list
 ---
 
 > [!summary] In short
@@ -25,7 +27,7 @@ To cite a figure or table from this site rather than a work we read, see [[Figur
 
 A Minimum Digital Living Standard for UK Households
 
-Katherine Hill, Chloe Blackwell, Eleanor Balchin, Emma Stone, and Simeon Yates · Retrieved December 2026 from, 2025
+Katherine Hill, Chloe Blackwell, Eleanor Balchin, Emma Stone, and Simeon Yates · 2025 · Retrieved December 2026
 
 https://mdls.org.uk/wp-content/uploads/2025/06/MDLS-Full-Report-Final-Tagged.pdf
 
@@ -35,7 +37,7 @@ The baseline this whole site builds on. Defines what a household needs through d
 
 A Minimum Digital Living Standard for Households with Children
 
-Minimum Digital Living Standard project · Retrieved December 2026 from, 2024
+Minimum Digital Living Standard project · 2024 · Retrieved December 2026
 
 https://mdls.org.uk/wp-content/uploads/2024/03/MDLS-final-report-v1.11-1.pdf
 
@@ -45,7 +47,7 @@ The earlier, narrower version. We use it for the definition that includes the wo
 
 Digital Inclusion Wales
 
-Cwmpas · Retrieved December 2026 from, 2025
+Cwmpas · 2025 · Retrieved December 2026
 
 https://cwmpas.coop/digital-inclusion-wales/
 
@@ -57,37 +59,37 @@ The Welsh Government programme, delivered by Cwmpas with Good Things Foundation 
 
 Digital Inclusion Action Plan: First Steps
 
-Department for Science, Innovation and Technology · Retrieved December 2026 from, 2025
+Department for Science, Innovation and Technology · 2025 · Retrieved December 2026
 
 https://www.gov.uk/government/publications/digital-inclusion-action-plan-first-steps
 
-The current Westminster plan. Linked in the site footer as one of the policies we track.
+The first UK government plan on digital inclusion in roughly a decade. Defines digital inclusion as access, skills, support and confidence. Five first actions, four longer-term areas, five priority groups. Summarised in [[Why these sources]].
 
 #### R5
 
 Digital Inclusion Action Plan: One Year On
 
-Department for Science, Innovation and Technology · Retrieved December 2026 from, 2026
+Department for Science, Innovation and Technology · 2026 · Retrieved December 2026
 
 https://www.gov.uk/government/publications/digital-inclusion-action-plan-one-year-on
 
-The progress report on R4.
+Progress report on R4, covering the five first actions, leadership actions and industry pledges. The landing page carries no funding figures and no mention of Wales. The report itself has not been read in full. Summarised in [[Why these sources]].
 
 #### R6
 
 Digital inclusion: overview
 
-Welsh Government · Retrieved December 2026 from, 2026
+Welsh Government · 2026 · Retrieved December 2026
 
 https://www.gov.wales/digital-inclusion-overview
 
-Welsh Government's own statement of its digital inclusion position.
+Welsh Government's statement of its position: the Digital Inclusion Wales service, the minimum digital living standard, and how inclusion is measured. Inclusion is measured mainly by whether people use the internet, which is the assumption this project exists to question. Summarised in [[Why these sources]].
 
 #### R7
 
 Digital exclusion
 
-House of Lords Communications and Digital Committee · HL Paper 219, 2023 · Retrieved December 2026 from
+House of Lords Communications and Digital Committee · HL Paper 219, 2023 · Retrieved December 2026
 
 https://committees.parliament.uk/committee/170/communications-and-digital-committee/
 
@@ -97,7 +99,7 @@ Westminster scrutiny. The committee page is linked in the footer; the report its
 
 Equality, Human Rights and Social Justice Committee
 
-Senedd Cymru · Retrieved December 2026 from, 2026
+Senedd Cymru · 2026 · Retrieved December 2026
 
 https://senedd.wales/committees/equality-human-rights-and-social-justice-committee/
 
@@ -109,7 +111,7 @@ The Senedd committee that scrutinises this area, established 16 June 2026 in the
 
 Measuring Australia's digital divide: the 2025 findings
 
-Australian Digital Inclusion Index · Retrieved December 2026 from, 2025
+Australian Digital Inclusion Index · 2025 · Retrieved December 2026
 
 https://digitalinclusionindex.org.au/the-2025-findings/
 
@@ -129,7 +131,7 @@ A note on the year: the page states no publication year. It plans actions for 20
 
 Digital Inclusion Outcomes Framework
 
-Digital.govt.nz, New Zealand · Retrieved December 2026 from, 2022
+Digital.govt.nz, New Zealand · 2022 · Retrieved December 2026
 
 https://www.digital.govt.nz/dmsdocument/167~digital-inclusion-outcomes-framework/html
 
@@ -141,7 +143,7 @@ Verified against the page, December 2026, last updated 8 February 2022. Includes
 
 The Network of Digital Facilitation Services, Italy
 
-European Digital Skills and Jobs Platform · Retrieved December 2026 from, 2024
+European Digital Skills and Jobs Platform · 2024 · Retrieved December 2026
 
 https://digital-skills-jobs.europa.eu/en/inspiration/good-practices/network-digital-facilitation-services-italy
 
@@ -151,7 +153,7 @@ Italy's funded human support layer. Source of the facilitator roles, the DigComp
 
 Al via la Rete dei punti di facilitazione digitale
 
-Dipartimento per la trasformazione digitale, Italy · Retrieved December 2026 from, 2023
+Dipartimento per la trasformazione digitale, Italy · 2023 · Retrieved December 2026
 
 https://innovazione.gov.it/notizie/articoli/al-via-la-rete-dei-punti-di-facilitazione-digitale/
 
@@ -161,7 +163,7 @@ The official launch, with the 135 million euro budget and the 3,000 point target
 
 Building an Inclusive Digital Society for Rural India
 
-Indian Council for Research on International Economic Relations · Retrieved December 2026 from, 2021
+Indian Council for Research on International Economic Relations · 2021 · Retrieved December 2026
 
 https://icrier.org/pdf/Building_an_Inclusive_Digital_Society_for_Rural_India.pdf
 
@@ -171,7 +173,7 @@ Evidence on Common Service Centres and PMGDISHA performance, including non-funct
 
 Affordable Connectivity Program
 
-Federal Communications Commission · Retrieved December 2026 from, 2024
+Federal Communications Commission · 2024 · Retrieved December 2026
 
 https://www.fcc.gov/acp
 
@@ -181,7 +183,7 @@ The official record that the programme ended on 1 June 2024 for lack of funding.
 
 States Reckon With Lapse of the Broadband Affordable Connectivity Program
 
-The Pew Charitable Trusts · Retrieved December 2026 from, 2024
+The Pew Charitable Trusts · 2024 · Retrieved December 2026
 
 https://www.pew.org/en/research-and-analysis/articles/2024/09/20/states-reckon-with-lapse-of-the-broadband-affordable-connectivity-program
 
@@ -191,7 +193,7 @@ Source of the cancellation rates after the programme ended. Basis of [[A subsidy
 
 Conquering the Next Frontier in Bridging the Digital Divide
 
-Institute for Research on Public Policy · Retrieved December 2026 from, 2023
+Institute for Research on Public Policy · 2023 · Retrieved December 2026
 
 https://irpp.org/research-studies/conquering-the-next-frontier-in-bridging-the-digital-divide/
 
@@ -203,7 +205,7 @@ Canada's Connecting Families, its voluntary basis, its 85,000 household reach, a
 
 Connecting Scotland: phase 1 evaluation
 
-Scottish Government · Retrieved December 2026 from, 2021
+Scottish Government · 2021 · Retrieved December 2026
 
 https://www.gov.scot/publications/connecting-scotland-phase-1-evaluation/
 
@@ -213,7 +215,7 @@ Source of the affordability cliff: 15 per cent reported cost as a concern during
 
 Connecting Scotland: phase 2 evaluation
 
-Scottish Government · Retrieved December 2026 from, 2021
+Scottish Government · 2021 · Retrieved December 2026
 
 https://www.gov.scot/publications/connecting-scotland-phase-2-evaluation/
 
@@ -223,7 +225,7 @@ Source of the device sharing finding: 62 per cent of households with children sh
 
 Connecting Scotland phase 3, digital support for employability: evaluation
 
-Scottish Government · Retrieved December 2026 from, 2022
+Scottish Government · 2022 · Retrieved December 2026
 
 https://www.gov.scot/publications/evaluation-connecting-scotland-phase-3-digital-support-employability/
 
@@ -233,7 +235,7 @@ Employment outcomes and the device and connection counts.
 
 Connecting Scotland evaluation: qualitative research with key stakeholders
 
-Scottish Government · Retrieved December 2026 from, 2021
+Scottish Government · 2021 · Retrieved December 2026
 
 https://www.gov.scot/publications/evaluation-connecting-scotland-qualitative-research-key-stakeholders-exploring-implementation-early-impact/
 
@@ -243,7 +245,7 @@ Delivery organisation views, and the warning that free data is far harder to sus
 
 Digital for Good: Ireland's Digital Inclusion Roadmap
 
-Government of Ireland · Retrieved December 2026 from, 2023
+Government of Ireland · 2023 · Retrieved December 2026
 
 https://assets.gov.ie/267401/a898d78c-e234-465f-bedd-7ccd0655b7d2.pdf
 
@@ -253,7 +255,7 @@ Ireland's roadmap, and the record that digital exclusion entered the National Ri
 
 Digital Exclusion and e-Government in Ireland
 
-Citizens Information Board · Retrieved December 2026 from, 2022
+Citizens Information Board · 2022 · Retrieved December 2026
 
 https://www.citizensinformationboard.ie/downloads/social_policy/social_policy_digital_exclusion_june2022.pdf
 
@@ -263,7 +265,7 @@ Who information providers see as most excluded: older people, then people with l
 
 Research on digital access and older persons
 
-Age and Opportunity · Retrieved December 2026 from, 2022
+Age and Opportunity · 2022 · Retrieved December 2026
 
 https://ageandopportunity.ie/wp-content/uploads/2023/03/Digital-Literacy-Final-Report-31.03.22.pdf
 
@@ -451,7 +453,7 @@ Not yet read in full. Should be read before the model is built on. Task K1.
 
 Welsh Index of Multiple Deprivation (WIMD) 2025
 
-Welsh Government · Published 27 November 2025, 2025 · Retrieved December 2026 from
+Welsh Government · Published 27 November 2025, 2025 · Retrieved December 2026
 
 https://www.gov.wales/welsh-index-multiple-deprivation-2025
 
@@ -467,7 +469,7 @@ On deep-rooted deprivation the results report names Penderry 1, ranked 11 in Wal
 
 Digital Infrastructure Programme
 
-Swansea Bay City Deal · Retrieved December 2026 from, 2025
+Swansea Bay City Deal · 2025 · Retrieved December 2026
 
 https://www.swanseabaycitydeal.wales/
 

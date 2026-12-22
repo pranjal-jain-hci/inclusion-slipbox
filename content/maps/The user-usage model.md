@@ -40,6 +40,10 @@ A two-dimensional categorical matrix. Where a person sits is decided by user fac
 
 Unexposed, then Novice, who cannot yet handle task complexity, then Rote-Learner, who memorises tasks as recipes, then Fluent, who has done tasks often enough to show better command, then Competent, who has adequate mental models and can apply knowledge to new situations.
 
+![[user-usage-model.svg]]
+
+*Figure IS-F-006. The user-usage model as a matrix. Redrawn from the published model; the layout is ours and the content theirs.*
+
 **The four barriers.** Each stage sits between two adjacent barriers: non-exposure to ICT, avoidance of task complexity, low frequency of usage, and inability to form adequate mental models.
 
 With census data, the model can estimate how many people fall into each cell. The original work used the 2011 Indian census.

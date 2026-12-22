@@ -60,35 +60,20 @@ plugins:
         "4. Wales delivery: Digital Inclusion Wales (Cwmpas)": https://cwmpas.coop/digital-inclusion-wales/
         "5. Senedd scrutiny: Equality, Human Rights and Social Justice Committee": https://senedd.wales/committees/equality-human-rights-and-social-justice-committee/
         "6. Lords scrutiny: Communications and Digital Committee": https://committees.parliament.uk/committee/170/communications-and-digital-committee/
-        "7. Source and full history on GitHub": https://github.com/pranjal-jain-hci/inclusion-slipbox
       intro: >-
         The policy, the delivery and the scrutiny this work answers to. Every number below links out to
         the source, and is explained underneath against our own note on it.
       message: >-
-        <span class="footer-why"><strong>What these are, and what they are not.</strong>
-        Items 1 to 6 are what this work <em>answers to</em>. They are not the research it rests on.
-        The research base is the Minimum Digital Living Standard and the reading list, both inside the site.
-        <a href="https://pranjal-jain-hci.github.io/inclusion-slipbox/maps/references#r4">1</a> is the current UK plan and
-        <a href="https://pranjal-jain-hci.github.io/inclusion-slipbox/maps/references#r5">2</a> is its progress report a year on, which is where the word
-        support quietly left the standard.
-        <a href="https://pranjal-jain-hci.github.io/inclusion-slipbox/maps/references#r6">3</a> is the Welsh Government policy and
-        <a href="https://pranjal-jain-hci.github.io/inclusion-slipbox/maps/references#r3">4</a> is the programme delivering it, which does less than its name suggests.
-        <a href="https://pranjal-jain-hci.github.io/inclusion-slipbox/maps/references#r8">5</a> and
-        <a href="https://pranjal-jain-hci.github.io/inclusion-slipbox/maps/references#r7">6</a> are the two committees where evidence is scrutinised, and where
-        written evidence from this project would go.
-        Each number opens our own note on that document: what it says, what we checked, and how we use it.
-        <a href="https://pranjal-jain-hci.github.io/inclusion-slipbox/maps/references">The full reference list</a> holds the rest.
-        <a href="https://pranjal-jain-hci.github.io/inclusion-slipbox/maps/uk-reading-list">The UK reading list</a> carries the longer notes on items 1, 2, 3 and 6.</span>
-        <span class="footer-why"><strong>Why the source is public.</strong>
-        Item 7 is the whole site, including every change ever made to it. You can see how a claim was reached,
-        when it changed and why, and reuse the method. An open claim about inclusion should be openly checkable.</span>
+        <span class="footer-why">These six are what this work answers to, not the research it rests on.
+        <a href="https://pranjal-jain-hci.github.io/inclusion-slipbox/why-these-sources">What each one is, and what it says</a>.</span>
         <span class="footer-design"><strong>Design decisions.</strong>
         Lexend throughout, on the site and in the deck, chosen for reading comfort.
         Headings separate by weight and colour, not by size. One accent colour, used sparingly.
         Emphasis carries colour rather than italics. Body text is capped at 70 characters a line.
-        Every figure, table and instrument has a citable identifier.
+        Every figure, table and instrument has a citable identifier and a status.
         <a href="https://pranjal-jain-hci.github.io/inclusion-slipbox/start-here/design-system">Read the full design system</a>.</span>
         <span class="footer-licence"><a href="https://creativecommons.org/licenses/by/4.0/">Content licence (CC BY 4.0)</a></span>
+        <span class="footer-source"><a href="https://github.com/pranjal-jain-hci/inclusion-slipbox">Source and full history on GitHub</a></span>
   # GitHub Pages sets the address itself, so no CNAME file is needed.
   - source: "@quartz-community/cname"
     enabled: false

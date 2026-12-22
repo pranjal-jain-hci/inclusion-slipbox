@@ -365,3 +365,121 @@ footer .footer-message .footer-why + .footer-why {
 footer .footer-message a {
   font-weight: 600;
 }
+
+// ---------------------------------------------------------------------------
+// Spacing scale. One set of steps used everywhere, so vertical rhythm is the
+// same in the sidebars, the footer and the body. Lists of links were stacked
+// with no gap, which made them read as a block of text rather than as choices.
+// ---------------------------------------------------------------------------
+:root {
+  --sb-space-1: 0.25rem;
+  --sb-space-2: 0.5rem;
+  --sb-space-3: 0.75rem;
+  --sb-space-4: 1.25rem;
+  --sb-space-5: 2rem;
+}
+
+// Right sidebar: contents and backlinks
+.toc,
+.backlinks {
+  .toc-header h3,
+  h3 {
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: var(--secondary);
+    letter-spacing: 0.01em;
+  }
+
+  ul {
+    margin-top: var(--sb-space-2);
+  }
+
+  li {
+    margin: 0;
+    padding: var(--sb-space-1) 0;
+    line-height: 1.45;
+  }
+
+  li > a {
+    font-weight: 400;
+    font-size: 0.86rem;
+    display: block;
+    padding: var(--sb-space-1) 0;
+  }
+
+  // Nested contents entries step in rather than relying on weight
+  li.depth-1 > a { padding-left: var(--sb-space-3); }
+  li.depth-2 > a { padding-left: var(--sb-space-4); }
+
+  // An empty list item renders as a stray bullet; hide it
+  li:empty { display: none; }
+}
+
+// Left sidebar: the file explorer
+.explorer {
+  li {
+    padding: var(--sb-space-1) 0;
+    line-height: 1.45;
+  }
+
+  li > a,
+  .folder-container {
+    padding-top: var(--sb-space-1);
+    padding-bottom: var(--sb-space-1);
+    font-size: 0.86rem;
+  }
+
+  .folder-outer > ul {
+    margin-top: var(--sb-space-1);
+  }
+}
+
+// Footer link list: one link per line with room to breathe and to tap
+footer ul {
+  margin-top: var(--sb-space-2);
+
+  li {
+    margin: 0;
+    padding: var(--sb-space-1) 0;
+    line-height: 1.5;
+  }
+
+  li > a {
+    display: inline-block;
+    padding: var(--sb-space-1) 0;
+  }
+}
+
+// The source line sits last, below the licence
+footer .footer-source {
+  display: block;
+  margin-top: var(--sb-space-3);
+  padding-top: var(--sb-space-2);
+  border-top: 1px solid var(--lightgray);
+}
+
+// ---------------------------------------------------------------------------
+// References: three levels of voice. Title carries weight, the citation line is
+// quieter, and our own note on the source is grey, so it reads as commentary
+// rather than as part of the citation.
+// ---------------------------------------------------------------------------
+article.reference-list {
+  p {
+    color: var(--gray);
+  }
+
+  h4[id^="r"] {
+    margin-top: var(--sb-space-5);
+  }
+
+  h4[id^="r"] + p {
+    font-weight: 600;
+    color: var(--dark);
+    font-size: 1.02em;
+  }
+
+  h4[id^="r"] + p + p {
+    color: var(--secondary);
+    font-size: 0.88em;
+  }
+}

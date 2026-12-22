@@ -12,7 +12,8 @@ tags:
 ## Start with these
 
 - [[Work plan]] what is done, what is next
-- [[Verification status]] what has actually been checked
+- [[Verification status]]
+- [[Why these sources]] what has actually been checked
 
 - [[References]] every source we have read, grouped by theme
 - [[The MDLS framework]] the baseline we build on
@@ -67,6 +68,7 @@ Parked until the UK and Wales work is further along: [[Italy map]], [[India map]
 - [[How to make a note]]
 - [[How we organise, and where it comes from]]
 - [[Design system]]
+- [[Positionality]]
 - [[How we analyse]]
 - [[Coding in ATLAS-ti|Coding in ATLAS.ti]]
 - [[Statistics after the qualitative work]]

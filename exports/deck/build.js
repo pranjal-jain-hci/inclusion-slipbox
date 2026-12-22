@@ -146,6 +146,16 @@ function newSlide(masterName, sectionTitle) {
   return sl;
 }
 
+
+// A figure sized to the largest box that clears the title and the rail.
+function figure(sl, file, aspect, opts = {}) {
+  const boxW = opts.w || 7.95, boxTop = 1.45, boxH = 5.05;
+  let w = boxW, h = w / aspect;
+  if (h > boxH) { h = boxH; w = h * aspect; }
+  sl.addImage({ path: "img/" + file, x: opts.x === undefined ? 0.95 : opts.x, y: boxTop, w, h });
+  return { w, h };
+}
+
 /* ================= SLIDES ================= */
 pres.addSection({ title: "Introduction" });
 
@@ -161,23 +171,49 @@ s.addNotes("The argument: the evidence for what works already exists next door. 
 /* --- Introduction: who we are --- */
 s = newSlide("CONTENT", "Introduction");
 s.addText("Who is speaking, and from where", { placeholder: "title" });
-focusText(s, 0.95, 1.6, 6.5, 3.9, [
-  { t: "Pranjal Jain, PhD researcher at the Computational Foundry, Swansea University.", on: true },
-  { t: "Research on tacit knowledge: the expertise people hold but cannot easily explain, studied in community repair cafes across South Wales.", on: false },
-  { t: "Working with Fabio and Nervo on this project.", on: true },
-  { t: "An IEEE SIGHT group, with Dyfatty Junction in Swansea as our community partner. It is a hub in the National Digital Inclusion Network.", on: false },
-], 14.5);
-panel(s, 7.9, 1.6, 4.45, 3.9, "What that makes us", [
-  "Researchers who also volunteer at a hub.",
+panel(s, 0.95, 1.5, 5.6, 4.3, "Pranjal Jain", [
+  "PhD researcher, Computational Foundry, Swansea University.",
   "",
-  "Not a lobby group and not a delivery charity.",
+  "Studies tacit knowledge: the expertise people hold but cannot easily explain. Fieldwork in community repair cafes across South Wales and Bristol.",
   "",
-  "We hand out SIM cards on a Saturday and read the evidence base on a Monday, and we can tell you where the two disagree.",
+  "Earlier work on digital payments and privacy among low-income merchants in India, published at COMPASS.",
   "",
-  "That is the whole reason this briefing exists.",
+  "Volunteers at Dyfatty Junction, a hub in the National Digital Inclusion Network.",
+]);
+panel(s, 6.75, 1.5, 5.6, 4.3, "Fabio Caraffini", [
+  "Associate Professor of Artificial Intelligence, Swansea University.",
+  "",
+  "Research in optimisation and machine learning, and their application to problems in other fields.",
+  "",
+  "Chair of the IEEE Region 8 Special Interest Group on Humanitarian Technology.",
+  "",
+  "Theme lead for Foundations and Methods for Modelling, Data Science and AI at the Zienkiewicz Institute.",
+]);
+src(s, "A third collaborator, Nervo, works on the project. Full records at pranjal-jain-hci.github.io and facaraff.github.io.");
+rail(s, 0);
+s.addNotes("One qualitative researcher, one quantitative. That pairing is the point, and the next slide says why it matters.");
+
+/* --- Introduction: positionality --- */
+s = newSlide("CONTENT", "Introduction");
+s.addText("Where we are standing, and what that hides", { placeholder: "title" });
+focusText(s, 0.95, 1.5, 6.4, 4.3, [
+  { t: "Our method requires us to say this out loud.", on: true, size: 16 },
+  { t: "Reflexive thematic analysis treats the researcher as the instrument. Themes are produced through our engagement with the material, not found lying in it. So you need to know who did the engaging.", on: false },
+  { t: "All three of us are academics at one university.", on: true },
+  { t: "None of us is a member of the population this research is about. We are researching people who are digitally excluded, and we are three people for whom digital technology is a profession.", on: false },
+  { t: "Our instincts about what is hard online are the least reliable thing we bring.", gold: true },
+], 13.5);
+panel(s, 7.6, 1.5, 4.75, 4.3, "What we do about it", [
+  "One of us argues the sceptical reading in every coding session, including the dull explanation.",
+  "",
+  "Where the three of us agree easily, we treat that as a signal to look harder rather than as a finding.",
+  "",
+  "Disagreements that survive discussion get published as disagreements.",
+  "",
+  "None of this neutralises anything. It lets you discount us where you think our position is doing the work.",
 ]);
 rail(s, 0);
-s.addNotes("Establish standing without overclaiming. The volunteering is what gives us something the published evidence lacks.");
+s.addNotes("Say this plainly. A policy audience trusts researchers who name their limits more than ones who do not.");
 
 /* --- Introduction: what we are building --- */
 s = newSlide("CONTENT", "Introduction");
@@ -249,6 +285,34 @@ s.addText("The one thing you can count without asking anyone is the thing we mea
   { x: 0.95, y: 4.5, w: 11.4, h: 0.8, fontSize: 17, color: GOLD, isTextBox: true, margin: 0, lineSpacingMultiple: 1.2 });
 src(s, "Source: our mapping against the Minimum Digital Living Standard, December 2026. Figure IS-F-002.");
 rail(s, 1);
+
+s = newSlide("CONTENT", "Background");
+s.addText("What the standard actually asks for", { placeholder: "title" });
+figure(s, "mdls-contents.png", 840 / 500, { w: 8.0 });
+panel(s, 9.25, 1.45, 3.1, 5.05, "Read this first", [
+  "Four groups. A household needs all four.",
+  "",
+  "Missing any one puts the household below the standard.",
+  "",
+  "Internet connection is its own group, not part of digital goods and services. We had that wrong once and corrected it.",
+  "",
+  "Figure IS-F-001. Redrawn from the 2025 report tables. Layout ours, content theirs.",
+]);
+rail(s, 1);
+s.addNotes("The standard is not vague. It is specific, and that specificity is what makes it testable.");
+
+s = newSlide("CONTENT", "Background");
+s.addText("What UK data can actually see", { placeholder: "title" });
+figure(s, "mdls-evidence-gaps.png", 840 / 500, { w: 8.0 });
+panel(s, 9.25, 1.45, 3.1, 5.05, "The gap", [
+  "The standard asks about four groups. National datasets can see some of them well and others barely at all.",
+  "",
+  "Skills and confidence are the weakest. Support is weaker still, and is the part that was removed from the standard's wording.",
+  "",
+  "This is our reading of coverage, not the report's. Figure IS-F-002.",
+], { headColor: GOLDL });
+rail(s, 1);
+s.addNotes("This is the central slide of the background. Policy cannot manage what the data cannot see.");
 
 pres.addSection({ title: "Problem" });
 
@@ -407,6 +471,20 @@ s.addText("Already settled: a UK plan exists, Wales has a delivery programme, an
   { x: 0.95, y: 6.3, w: 11.4, h: 0.3, fontSize: 11, color: FADE, italic: true, isTextBox: true, margin: 0 });
 rail(s, 4);
 s.addNotes("Figure IS-F-005 on the site carries the same six decisions with full sources.");
+
+s = newSlide("CONTENT", "Lessons");
+s.addText("A way to say where a person actually is", { placeholder: "title" });
+figure(s, "user-usage-model.png", 840 / 540, { w: 7.9 });
+panel(s, 9.15, 1.45, 3.2, 5.05, "Why pair it with MDLS", [
+  "MDLS sets the target for a household. It cannot say why one person falls below it.",
+  "",
+  "This model locates the individual and names the barrier.",
+  "",
+  "Together the gap gets specific, and so does the intervention.",
+  "",
+  "It diagnoses position. It does not prescribe movement.",
+]);rail(s, 4);
+s.addNotes("This is the methodological contribution: a policy standard paired with an HCI diagnosis.");
 
 pres.addSection({ title: "Ask" });
 

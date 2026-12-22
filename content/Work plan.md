@@ -200,6 +200,18 @@ Things asked for earlier that were missed or left half done.
 | N4 | Fill the standing record in [[Dyfatty Junction, the record]] from what is already known | waiting on Pranjal |
 | N5 | Start five-line field notes after each hub session | waiting on Pranjal |
 
+## O. The toolkit as a design system
+
+Added 22 December 2026.
+
+| # | Task | Status |
+| --- | --- | --- |
+| O1 | Apply a status to every figure, table and instrument in the register | next |
+| O2 | Fill the UK-01 to UK-35 literature notes, which are still stubs saying "to write" | next |
+| O3 | Read the full PDFs behind items 1 and 2 in [[Why these sources]] and upgrade those notes | next |
+| O4 | Audit existing pages against the design system before the next batch of figures | next |
+| O5 | Decide whether the toolkit needs a coded prototype, or whether the site is the prototype | next |
+
 ## Pending decisions
 
 These need Pranjal's answer before work continues on them.
@@ -213,6 +225,24 @@ These need Pranjal's answer before work continues on them.
 ## Log of what has been done
 
 Newest first. Each entry says what was produced and what it rests on.
+
+### 22 December 2026, eleventh session
+
+Adopted building block statuses from the Ministry of Justice Design System: Official, To be reviewed, Experimental, Archived. Recorded in [[Design system]] with the governance rules from the Pattern Library Playbook. The MoJ system is built to sit alongside GOV.UK rather than replace it, and we take the same position.
+
+Wrote [[Why these sources]]. The six footer links now have a real summary each, read from the official landing pages. Two findings worth keeping: the UK plan's own definition includes the word support, which is the hardest part of it to measure; and the Welsh overview measures inclusion mainly by whether people use the internet, which is the assumption this project exists to question.
+
+Split the footer. The intro line and the numbered links stay; the explanation moved onto the new page, reached in one line.
+
+Fixed a formatting artefact in [[References]] that my earlier restructuring left in twenty-three entries, where the retrieval date and year had run together. Thickened the three policy notes that were one-liners.
+
+Added IS-F-006, the user-usage model drawn as a matrix, to [[The user-usage model]] and to the deck.
+
+Added the Lexend rationale to [[Design system]]: a variable family designed to reduce visual stress and crowding, which is why it is here rather than as a preference.
+
+Deck rebuilt again: both people introduced, a positionality slide, and three figure slides carrying IS-F-001, IS-F-002 and IS-F-006. Two overflow faults found in rendering and fixed.
+
+Honest note recorded: the literature notes UK-01 to UK-35 are still stubs. Their bodies say "to write". The summaries now in [[Why these sources]] are the first real notes on any of them.
 
 ### 20 December 2026, tenth session
 

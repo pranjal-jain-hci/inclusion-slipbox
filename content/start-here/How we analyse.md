@@ -109,6 +109,7 @@ These are in [[Work plan]], workstream J.
 ## Links
 
 - [[What does a minimum digital life mean here]]
+- [[Positionality]]
 - [[Research agenda]]
 - [[Recording disagreements]]
 - [[How we organise, and where it comes from]]

@@ -60,7 +60,8 @@ Content is CC BY 4.0, so reuse with credit is fine and does not need our permiss
 | IS-F-003 | The evidence base as a tree | [[The MDLS framework]] | current | Ours. Branches follow the MDLS groups, root and canopy weights are our judgement |
 | IS-F-004 | How CODE maps onto this slipbox | [[How we organise, and where it comes from]] | current | Ours. The CODE step names are Tiago Forte's |
 | IS-F-005 | Six decisions Wales still has to take | [[Decisions Wales still has to take]] | current | Ours. Options and evidence pointers are our reading; the underlying evaluations are cited |
-| IS-F-000 | The MDLS framework, three-group version | withdrawn 19 December 2026 | superseded by IS-F-001 | Contained an error merging internet connection into digital goods and services |
+| IS-F-006 | The user-usage model as a matrix | [[The user-usage model]] | to be reviewed | Redrawn from Balkrishan and Joshi 2013 and the thesis record. Layout ours, content theirs |
+| IS-F-000 | The MDLS framework, three-group version | archived 19 December 2026 | superseded by IS-F-001 | Contained an error merging internet connection into digital goods and services |
 
 ## Register: tables
 

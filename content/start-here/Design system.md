@@ -57,6 +57,10 @@ Caution gold appears twice in the whole deck. If it appears more often it stops 
 | --- | --- | --- | --- |
 | Website | Lexend | Lexend | IBM Plex Mono |
 | Deck | Lexend | Lexend | IBM Plex Mono |
+
+**Why Lexend.** It is a variable sans-serif family designed to improve reading proficiency by reducing visual stress and crowding, created by Bonnie Shaver-Troup and others. It comes in nine styles and is free to use through Google Fonts and Adobe Fonts.
+
+That origin is the reason it is here rather than a preference. A site arguing that people are excluded by things nobody designed for them should not then set its own text in something that is harder to read than it needs to be. The nine styles also give us enough range to separate headings by weight instead of by size, which is the rule below.
 | Diagrams | System sans | System sans | System sans |
 
 Three different answers, with reasons.
@@ -147,6 +151,43 @@ One message per slide. If a slide needs two, it is two slides.
 Statistics are large, with a label and a one-line explanation underneath. A number without its meaning is a number somebody will misquote.
 
 No accent stripes, no decorative bars, no underlines beneath titles, no text-only slides.
+
+## Status: how finished is this building block
+
+Adopted 22 December 2026, from the Ministry of Justice Design System, which gives every component, page and pattern a status so a reader knows how to use it. The MoJ system is built to sit alongside the GOV.UK Design System rather than replace it, and we take the same position: GOV.UK sets the accessible baseline, MoJ supplies the governance idea, and we add only what neither covers.
+
+Our building blocks are not form components. They are figures, tables, instruments, methods pages and the decision table. But the problem is identical: a reader cannot tell, by looking, whether a thing is finished and safe to reuse.
+
+Every figure, table and instrument carries one of four statuses.
+
+| Status | Safe to cite in a paper | Safe to reuse | What it means |
+| --- | --- | --- | --- |
+| Official | Yes | Yes | Checked against primary sources, documented, and maintained. The sources behind it are verified in [[Verification status]] |
+| To be reviewed | With care | Yes | Published and believed sound, but not checked recently. There may be issues, not all of them known |
+| Experimental | No | In drafts and prototypes | A starting point or an idea. Use it to think with, not to argue from |
+| Archived | No | No | Withdrawn. Do not use. Kept visible so that anything citing it can still be traced |
+
+Two rules follow.
+
+**Nothing moves to Official without the sources under it being verified.** The status describes the building block; [[Verification status]] describes the claims inside it. A figure cannot be Official if it rests on a claim marked reported only.
+
+**Archived things stay visible.** IS-F-000, the first MDLS diagram, contained an error merging internet connection into digital goods and services. It is withdrawn, not deleted, because something somewhere may cite it and a reader needs to be able to find out what happened.
+
+## Keeping this alive
+
+From the Pattern Library Playbook, which is blunt about why pattern libraries die: a library without governance is like a car without a motor, and missing owners lead to inconsistency and duplication.
+
+What that means here, at our size.
+
+**Owners.** One person owns the integrity of this system and decides what changes. For now that is Pranjal. The point is not hierarchy, it is that an unowned system drifts.
+
+**Start simple and scale up.** The playbook warns against jumping straight to a full design system. We have a typeface, a colour set, a spacing scale, a figure convention and four statuses. That is enough. Resist adding components nobody has needed twice.
+
+**Build accessibility in from the start rather than retrofitting it.** This is also the playbook's advice, and for this project it is not optional: a digital inclusion toolkit that is hard to read is self-refuting.
+
+**Version it.** Significant rework is a major change, a new or improved block is minor, a fix is a patch. Record changes in [[Work plan]] rather than a separate changelog, since that is where the project's history already lives.
+
+**Audit before adding.** The playbook's step of screenshotting existing work and matching it against components is how we found that two country pages overlapped. Do that again before the next batch of figures.
 
 ## What to avoid
 
