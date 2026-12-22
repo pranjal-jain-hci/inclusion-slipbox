@@ -8,12 +8,13 @@ by: "DSIT, UK Government"
 year: 2026
 link: https://www.gov.uk/government/publications/digital-inclusion-action-plan-one-year-on
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/policy
   - stage/happening
   - place/uk
-  - type/policy
+  - source/policy
 created: 2026-12-18
 modified: 2026-12-19
 ---

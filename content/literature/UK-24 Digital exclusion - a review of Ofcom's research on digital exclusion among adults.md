@@ -8,12 +8,13 @@ by: "Ofcom"
 year: 2022
 link: https://www.ofcom.org.uk/__data/assets/pdf_file/0022/234364/digital-exclusion-review-2022.pdf
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/policy
   - stage/problem
   - place/uk
-  - type/report
+  - source/report
 created: 2026-12-18
 modified: 2026-12-19
 ---

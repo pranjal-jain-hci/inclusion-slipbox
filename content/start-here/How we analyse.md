@@ -1,9 +1,9 @@
 ---
 title: How we analyse
 id: 202612201900
-type: map
+type: method
 tags:
-  - type/map
+  - type/method
   - discipline/method
 created: 2026-12-20
 modified: 2026-12-22

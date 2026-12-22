@@ -230,6 +230,22 @@ These need Pranjal's answer before work continues on them.
 
 Newest first. Each entry says what was produced and what it rests on.
 
+### 22 December 2026, fourteenth session
+
+Ran a consistency audit across all 122 notes. Three real inconsistencies, all now fixed.
+
+**The tag namespace was doing two jobs.** `type/` was used both for what kind of note something is and for what kind of thing it describes. A literature note on a report was tagged `type/report` while its own type field said `literature`, so the tag contradicted the field. Source kinds moved to their own `source/` namespace across 37 notes, and every note now carries a `type/` tag that matches its type field. Verified: zero mismatches.
+
+The cause was in the rule, not the files. [[Linking and tagging rules]] documented `type` as paper, report, dataset and so on. That page is corrected, so the drift does not restart, and the literature and data templates now prompt for a source tag.
+
+**The method folder was not a type.** Pages in `start-here/` were typed map, idea or method depending on the week they were written, with [[How we analyse]] a map and [[Coding in ATLAS-ti]] a method despite doing the same job. All 17 are now `type: method`, so folder and type agree everywhere in the vault.
+
+**Two status vocabularies.** Notes used stub and draft; the building block statuses adopted from the MoJ Design System use Official, To be reviewed, Experimental and Archived. Unified on the four across 36 notes.
+
+Checked and found already consistent: citation format, 94 uses with no exceptions; British spelling throughout; date formats; figure identifiers, with six figures embedded and seven registered, the seventh being the archived one; and every page except the home page carrying an In short summary.
+
+Recorded as decision 25.
+
 ### 22 December 2026, thirteenth session
 
 Checked the references page by actually looking at it, which should have happened when it was first rewritten rather than two days later.

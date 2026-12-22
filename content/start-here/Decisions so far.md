@@ -1,9 +1,9 @@
 ---
 title: Decisions so far
 id: 202612172208
-type: map
+type: method
 tags:
-  - type/map
+  - type/method
 created: 2026-12-18
 modified: 2026-12-20
 ---
@@ -109,6 +109,16 @@ Decided 20 December 2026.
 Draft papers never go in this repository: it is public and Quartz would publish them. A separate private papers repository syncs with Overleaf over Git. References and figures move across by identifier.
 
 See [[Writing in Overleaf]].
+
+## 25. One tag namespace per question, and the method folder is method
+
+Decided 22 December 2026, after a consistency audit.
+
+`type/` describes the note. `source/` describes the thing the note is about. They used to share a namespace, which meant a literature note on a report was tagged `type/report` while its own type field said `literature`.
+
+Everything in `start-here/` is now `type: method`, because the folder is the method. Previously the same kind of page was a map, an idea or a method depending on the week it was written.
+
+One status vocabulary, the four in [[Design system]]. Note statuses of `stub` and `draft` became `experimental` and `to be reviewed`.
 
 ## Still open
 

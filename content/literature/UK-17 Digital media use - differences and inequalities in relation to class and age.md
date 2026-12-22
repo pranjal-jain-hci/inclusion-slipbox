@@ -8,12 +8,13 @@ by: "Yates, Kirby, Lockley"
 year: 2015
 link: https://shura.shu.ac.uk/13080
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/behaviour
   - stage/problem
   - place/uk
-  - type/paper
+  - source/paper
 created: 2026-12-18
 modified: 2026-12-19
 ---

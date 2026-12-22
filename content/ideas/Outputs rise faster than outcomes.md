@@ -4,6 +4,7 @@ id: 202612180309
 type: idea
 author-of-note: Pranjal
 tags:
+  - type/idea
   - discipline/policy
   - stage/outcome
   - place/italy

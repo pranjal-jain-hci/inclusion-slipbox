@@ -8,12 +8,13 @@ by: "University of Liverpool for Welsh Government"
 year: 
 link: https://www.liverpool.ac.uk/humanities-and-social-sciences/research/research-themes/centre-for-digital-humanities/projects/digital-living-standard/reports
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/policy
   - stage/needed
   - place/wales
-  - type/report
+  - source/report
 created: 2026-12-18
 modified: 2026-12-19
 ---

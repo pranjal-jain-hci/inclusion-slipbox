@@ -1,9 +1,9 @@
 ---
 title: Recording disagreements
 id: 202612190520
-type: map
+type: method
 tags:
-  - type/map
+  - type/method
   - discipline/method
 created: 2026-12-19
 modified: 2026-12-20

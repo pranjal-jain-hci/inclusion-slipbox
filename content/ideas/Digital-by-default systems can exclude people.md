@@ -4,6 +4,7 @@ id: 202612180306
 type: idea
 author-of-note: Pranjal
 tags:
+  - type/idea
   - discipline/policy
   - discipline/hci
   - stage/harm

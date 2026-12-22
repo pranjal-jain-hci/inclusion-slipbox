@@ -8,13 +8,14 @@ by: "British Academy"
 year: 2022
 link: https://britac.ac.uk/publications/understanding-digital-poverty-and-inequality-in-the-uk/
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/policy
   - discipline/behaviour
   - stage/problem
   - place/uk
-  - type/report
+  - source/report
 created: 2026-12-18
 modified: 2026-12-19
 ---

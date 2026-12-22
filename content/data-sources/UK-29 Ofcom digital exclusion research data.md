@@ -8,12 +8,13 @@ by: "Ofcom"
 year: 2022
 link: https://www.ofcom.org.uk/phones-and-broadband/accessibility/exclusion/
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/data
   - discipline/infrastructure
   - stage/problem
   - place/uk
-  - type/dataset
+  - source/dataset
 created: 2026-12-18
 modified: 2026-12-19
 ---

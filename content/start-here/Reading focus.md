@@ -1,9 +1,9 @@
 ---
 title: Reading focus
 id: 202612172210
-type: idea
+type: method
 tags:
-  - type/guide
+  - type/method
 created: 2026-12-18
 modified: 2026-12-19
 ---

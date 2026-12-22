@@ -8,12 +8,13 @@ by: "Holmes, Karampour, Burgess (British Academy)"
 year: 2022
 link: https://www.thebritishacademy.ac.uk/publications/digital-poverty-in-the-uk-a-review-of-literature/
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/policy
   - stage/problem
   - place/uk
-  - type/review
+  - source/review
 created: 2026-12-18
 modified: 2026-12-19
 ---

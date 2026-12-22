@@ -8,12 +8,13 @@ by: "House of Lords Communications and Digital Committee"
 year: 2023
 link: https://dera.ioe.ac.uk/id/eprint/39923/1/digitalexclusion.pdf
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/policy
   - stage/problem
   - place/uk
-  - type/report
+  - source/report
 created: 2026-12-18
 modified: 2026-12-19
 ---

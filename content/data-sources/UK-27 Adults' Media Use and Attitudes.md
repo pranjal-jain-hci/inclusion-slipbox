@@ -8,12 +8,13 @@ by: "Ofcom"
 year: 2026
 link: https://www.ofcom.org.uk/media-use-and-attitudes/media-habits-adults/adults-media-use-and-attitudes/
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/data
   - discipline/behaviour
   - stage/problem
   - place/uk
-  - type/dataset
+  - source/dataset
 created: 2026-12-18
 modified: 2026-12-19
 ---

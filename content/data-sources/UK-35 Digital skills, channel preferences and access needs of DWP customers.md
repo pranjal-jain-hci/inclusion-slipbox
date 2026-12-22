@@ -8,12 +8,13 @@ by: "Department for Work and Pensions"
 year: 
 link: https://www.gov.uk/government/publications/digital-skills-channel-preferences-and-access-needs-dwp-customers
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/data
   - discipline/policy
   - stage/problem
   - place/uk
-  - type/dataset
+  - source/dataset
 created: 2026-12-18
 modified: 2026-12-19
 ---

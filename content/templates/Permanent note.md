@@ -3,6 +3,7 @@ id: {{date:YYYYMMDDHHmm}}
 type: idea
 author-of-note:
 tags:
+  - type/idea
   - discipline/
   - stage/
   - place/

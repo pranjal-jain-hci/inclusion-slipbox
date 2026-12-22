@@ -8,12 +8,13 @@ by: "Office for National Statistics"
 year: 2020
 link: https://www.ons.gov.uk/peoplepopulationandcommunity/householdcharacteristics/homeinternetandsocialmediausage/bulletins/internetaccesshouseholdsandindividuals/2020
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/data
   - discipline/policy
   - stage/problem
   - place/uk
-  - type/dataset
+  - source/dataset
 created: 2026-12-18
 modified: 2026-12-19
 ---

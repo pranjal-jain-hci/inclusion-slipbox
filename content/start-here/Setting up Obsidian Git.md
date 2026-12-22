@@ -1,9 +1,9 @@
 ---
 title: Setting up Obsidian Git
 id: 202612190540
-type: map
+type: method
 tags:
-  - type/map
+  - type/method
 created: 2026-12-19
 modified: 2026-12-19
 ---

@@ -8,13 +8,14 @@ by: "Greater Manchester Combined Authority"
 year: 2021
 link: https://www.greatermanchester-ca.gov.uk/what-we-do/digital/get-online-greater-manchester/greater-manchester-wide-support/digital-exclusion-risk-index-deri
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/data
   - discipline/policy
   - discipline/infrastructure
   - stage/problem
   - place/uk
-  - type/dataset
+  - source/dataset
 created: 2026-12-18
 modified: 2026-12-19
 ---

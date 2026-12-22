@@ -8,12 +8,13 @@ by: "Watson, Parnaby, Kharrufa (Newcastle University)"
 year: 2024
 link: https://eprints.ncl.ac.uk/298518
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/hci
   - stage/problem
   - place/uk
-  - type/paper
+  - source/paper
 created: 2026-12-18
 modified: 2026-12-19
 ---

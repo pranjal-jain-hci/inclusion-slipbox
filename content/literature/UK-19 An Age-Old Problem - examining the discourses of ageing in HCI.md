@@ -8,12 +8,13 @@ by: "Vines, Pritchard, Wright, Olivier, Brittain"
 year: 2015
 link: https://researchportal.northumbria.ac.uk/en/publications/an-age-old-problem-examining-the-discourses-of-ageing-in-hci-and-/
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/hci
   - stage/problem
   - place/global
-  - type/paper
+  - source/paper
 created: 2026-12-18
 modified: 2026-12-19
 ---

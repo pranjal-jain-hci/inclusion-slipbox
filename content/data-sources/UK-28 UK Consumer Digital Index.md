@@ -8,12 +8,13 @@ by: "Lloyds Banking Group"
 year: 2025
 link: https://www.lloydsbank.com/consumer-digital-index.html
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/data
   - discipline/behaviour
   - stage/problem
   - place/uk
-  - type/dataset
+  - source/dataset
 created: 2026-12-18
 modified: 2026-12-19
 ---

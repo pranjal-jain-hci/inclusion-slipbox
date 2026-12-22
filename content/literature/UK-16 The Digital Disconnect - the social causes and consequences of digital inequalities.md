@@ -8,13 +8,14 @@ by: "Ellen Helsper (LSE)"
 year: 2021
 link: https://eprints.lse.ac.uk/108985
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/behaviour
   - stage/problem
   - place/uk
   - place/global
-  - type/book
+  - source/book
 created: 2026-12-18
 modified: 2026-12-19
 ---

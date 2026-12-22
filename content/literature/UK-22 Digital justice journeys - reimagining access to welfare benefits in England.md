@@ -8,12 +8,13 @@ by: "Taha, Creutzfeldt, Varnava"
 year: 2026
 link: https://kar.kent.ac.uk/118211/
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/policy
   - stage/needed
   - place/england
-  - type/paper
+  - source/paper
 created: 2026-12-18
 modified: 2026-12-19
 ---

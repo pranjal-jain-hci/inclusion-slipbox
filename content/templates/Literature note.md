@@ -6,8 +6,10 @@ by:
 year:
 link:
 author-of-note:
-status: draft
+status: to be reviewed
 tags:
+  - type/literature
+  - source/
   - discipline/
   - stage/
   - place/

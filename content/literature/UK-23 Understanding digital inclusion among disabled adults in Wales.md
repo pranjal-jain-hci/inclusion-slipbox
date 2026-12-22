@@ -8,13 +8,14 @@ by: "PwC for Welsh Government"
 year: 2026
 link: https://www.gov.uk/government/publications/digital-inclusion-for-connection-digital-inclusion-for-disabled-adults/appendix-understanding-digital-inclusion-among-disabled-adults-in-wales
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/behaviour
   - discipline/policy
   - stage/problem
   - place/wales
-  - type/report
+  - source/report
 created: 2026-12-18
 modified: 2026-12-19
 ---

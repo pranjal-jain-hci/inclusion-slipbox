@@ -8,12 +8,13 @@ by: "Yates, Carmi, Lockley and others"
 year: 2020
 link: https://shura.shu.ac.uk/26626
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/behaviour
   - stage/problem
   - place/uk
-  - type/paper
+  - source/paper
 created: 2026-12-18
 modified: 2026-12-19
 ---

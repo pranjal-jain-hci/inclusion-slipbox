@@ -1,9 +1,9 @@
 ---
 title: How to make a note
 id: 202612182310
-type: map
+type: method
 tags:
-  - type/map
+  - type/method
 created: 2026-12-18
 modified: 2026-12-18
 ---

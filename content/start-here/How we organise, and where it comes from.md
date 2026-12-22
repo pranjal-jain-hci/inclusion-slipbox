@@ -1,9 +1,9 @@
 ---
 title: How we organise, and where it comes from
 id: 202612190640
-type: map
+type: method
 tags:
-  - type/map
+  - type/method
   - discipline/method
 created: 2026-12-19
 modified: 2026-12-20

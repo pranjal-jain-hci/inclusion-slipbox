@@ -4,6 +4,7 @@ id: 202612180301
 type: idea
 author-of-note: Pranjal
 tags:
+  - type/idea
   - discipline/behaviour
   - stage/problem
   - place/uk

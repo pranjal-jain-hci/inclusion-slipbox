@@ -4,6 +4,7 @@ id: 202612180312
 type: idea
 author-of-note: Pranjal
 tags:
+  - type/idea
   - discipline/policy
   - stage/needed
   - place/uk

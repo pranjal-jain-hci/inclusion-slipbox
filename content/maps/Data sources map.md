@@ -4,7 +4,7 @@ id: 202612180407
 type: map
 tags:
   - type/map
-  - type/dataset
+  - source/dataset
 created: 2026-12-18
 modified: 2026-12-18
 ---

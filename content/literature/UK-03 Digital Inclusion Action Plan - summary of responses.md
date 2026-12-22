@@ -8,12 +8,13 @@ by: "DSIT, UK Government"
 year: 2025
 link: https://www.gov.uk/government/calls-for-evidence/digital-inclusion-action-plan/outcome/digital-inclusion-action-plan-summary-of-responses-published-17-july-2025
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/policy
   - stage/needed
   - place/uk
-  - type/policy
+  - source/policy
 created: 2026-12-18
 modified: 2026-12-19
 ---

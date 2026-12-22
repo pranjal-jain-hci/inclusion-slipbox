@@ -8,12 +8,13 @@ by: "Good Things Foundation"
 year: 2026
 link: https://www.goodthingsfoundation.org/policy-and-research/research-and-evidence/research-2024/digital-nation
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/policy
   - stage/problem
   - place/uk
-  - type/report
+  - source/report
 created: 2026-12-18
 modified: 2026-12-19
 ---

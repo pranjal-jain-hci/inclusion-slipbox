@@ -1,9 +1,9 @@
 ---
 title: The four note types
 id: 202612172202
-type: idea
+type: method
 tags:
-  - type/guide
+  - type/method
 created: 2026-12-18
 modified: 2026-12-18
 ---

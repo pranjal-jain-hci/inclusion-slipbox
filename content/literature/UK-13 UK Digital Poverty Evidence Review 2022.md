@@ -8,12 +8,13 @@ by: "Digital Poverty Alliance"
 year: 2022
 link: https://staffblogs.le.ac.uk/socscilibrarians/2022/07/01/digital-poverty-uk/
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/policy
   - stage/problem
   - place/uk
-  - type/report
+  - source/report
 created: 2026-12-18
 modified: 2026-12-19
 ---

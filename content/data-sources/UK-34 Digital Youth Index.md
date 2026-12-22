@@ -8,12 +8,13 @@ by: "Nominet"
 year: 
 link: https://digitalyouthindex.uk/
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/data
   - discipline/behaviour
   - stage/problem
   - place/uk
-  - type/dataset
+  - source/dataset
 created: 2026-12-18
 modified: 2026-12-19
 ---

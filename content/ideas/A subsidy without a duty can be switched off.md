@@ -4,6 +4,7 @@ id: 202612201140
 type: idea
 author-of-note: Pranjal
 tags:
+  - type/idea
   - discipline/policy
   - stage/problem
   - place/usa

@@ -1,9 +1,9 @@
 ---
 title: How our system fits together
 id: 202612172203
-type: idea
+type: method
 tags:
-  - type/guide
+  - type/method
 created: 2026-12-18
 modified: 2026-12-18
 ---

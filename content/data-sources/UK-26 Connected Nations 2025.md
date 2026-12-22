@@ -8,13 +8,14 @@ by: "Ofcom"
 year: 2025
 link: https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-20252
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/data
   - discipline/infrastructure
   - stage/happening
   - place/uk
   - place/wales
-  - type/dataset
+  - source/dataset
 created: 2026-12-18
 modified: 2026-12-19
 ---

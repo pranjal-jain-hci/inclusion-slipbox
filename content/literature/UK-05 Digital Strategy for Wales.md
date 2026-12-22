@@ -8,12 +8,13 @@ by: "Welsh Government"
 year: 2021
 link: https://www.gov.wales/digital-strategy-wales
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/policy
   - stage/happening
   - place/wales
-  - type/policy
+  - source/policy
 created: 2026-12-18
 modified: 2026-12-19
 ---

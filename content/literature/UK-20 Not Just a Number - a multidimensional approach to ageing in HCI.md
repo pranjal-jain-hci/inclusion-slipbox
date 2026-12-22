@@ -8,12 +8,13 @@ by: "Knowles and others"
 year: 2025
 link: https://arxiv.org/html/2501.12924v1
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/hci
   - stage/needed
   - place/global
-  - type/paper
+  - source/paper
 created: 2026-12-18
 modified: 2026-12-19
 ---

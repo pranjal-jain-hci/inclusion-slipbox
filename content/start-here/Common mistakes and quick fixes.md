@@ -1,9 +1,9 @@
 ---
 title: Common mistakes and quick fixes
 id: 202612172207
-type: idea
+type: method
 tags:
-  - type/guide
+  - type/method
 created: 2026-12-18
 modified: 2026-12-18
 ---

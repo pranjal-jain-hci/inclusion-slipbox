@@ -8,12 +8,13 @@ by: "Welsh Government"
 year: 
 link: https://www.gov.wales/node/14062
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/data
   - discipline/policy
   - stage/problem
   - place/wales
-  - type/dataset
+  - source/dataset
 created: 2026-12-18
 modified: 2026-12-19
 ---

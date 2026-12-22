@@ -4,6 +4,7 @@ id: 202612180307
 type: idea
 author-of-note: Pranjal
 tags:
+  - type/idea
   - discipline/hci
   - stage/problem
   - place/uk

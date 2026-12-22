@@ -9,9 +9,10 @@ access: open / on request / paid
 link:
 author-of-note:
 tags:
+  - type/data
   - place/
   - stage/
-  - type/dataset
+  - source/dataset
 created: 2026-12-18
 modified: 2026-12-18
 ---

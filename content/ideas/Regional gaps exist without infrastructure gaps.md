@@ -4,6 +4,7 @@ id: 202612180305
 type: idea
 author-of-note: Pranjal
 tags:
+  - type/idea
   - discipline/economics
   - stage/problem
   - place/italy

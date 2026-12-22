@@ -8,13 +8,14 @@ by: "NHS England"
 year: 2023
 link: https://www.england.nhs.uk/long-read/inclusive-digital-healthcare-a-framework-for-nhs-action-on-digital-inclusion/
 author-of-note: Pranjal
-status: stub
+status: experimental
 tags:
+  - type/literature
   - discipline/policy
   - discipline/hci
   - stage/happening
   - place/england
-  - type/policy
+  - source/policy
 created: 2026-12-18
 modified: 2026-12-19
 ---

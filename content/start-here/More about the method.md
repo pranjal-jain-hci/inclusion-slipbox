@@ -1,9 +1,9 @@
 ---
 title: More about the method
 id: 202612182312
-type: map
+type: method
 tags:
-  - type/map
+  - type/method
 created: 2026-12-18
 modified: 2026-12-20
 ---

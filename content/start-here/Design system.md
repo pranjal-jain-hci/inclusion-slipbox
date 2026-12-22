@@ -1,9 +1,9 @@
 ---
 title: Design system
 id: 202612201700
-type: map
+type: method
 tags:
-  - type/map
+  - type/method
 created: 2026-12-20
 modified: 2026-12-22
 ---
