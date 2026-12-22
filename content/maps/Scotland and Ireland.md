@@ -7,6 +7,8 @@ tags:
   - stage/happening
   - place/scotland
   - place/ireland
+created: 2026-12-20
+modified: 2026-12-20
 ---
 
 > [!summary] In short

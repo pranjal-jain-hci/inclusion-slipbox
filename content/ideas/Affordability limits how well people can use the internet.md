@@ -9,6 +9,8 @@ tags:
   - stage/problem
   - place/uk
   - place/global-south
+created: 2026-12-18
+modified: 2026-12-18
 ---
 
 > [!summary] In short

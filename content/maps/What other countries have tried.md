@@ -6,6 +6,8 @@ tags:
   - type/map
   - stage/happening
   - place/global
+created: 2026-12-20
+modified: 2026-12-20
 ---
 
 > [!summary] In short

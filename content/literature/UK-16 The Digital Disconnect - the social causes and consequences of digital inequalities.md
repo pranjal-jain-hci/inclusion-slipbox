@@ -15,6 +15,8 @@ tags:
   - place/uk
   - place/global
   - type/book
+created: 2026-12-18
+modified: 2026-12-19
 ---
 
 > [!summary] In short

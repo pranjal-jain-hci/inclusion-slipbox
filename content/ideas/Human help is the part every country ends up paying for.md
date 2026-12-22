@@ -9,6 +9,8 @@ tags:
   - place/global
   - place/italy
   - place/india
+created: 2026-12-20
+modified: 2026-12-20
 ---
 
 > [!summary] In short

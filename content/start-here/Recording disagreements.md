@@ -5,6 +5,8 @@ type: map
 tags:
   - type/map
   - discipline/method
+created: 2026-12-19
+modified: 2026-12-20
 ---
 
 > [!summary] In short

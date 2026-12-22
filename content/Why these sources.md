@@ -5,6 +5,8 @@ type: map
 tags:
   - type/map
   - theme/policy
+created: 2026-12-22
+modified: 2026-12-22
 ---
 
 > [!summary] In short

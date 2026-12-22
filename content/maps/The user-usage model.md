@@ -6,6 +6,8 @@ tags:
   - type/map
   - discipline/hci
   - theme/framework
+created: 2026-12-20
+modified: 2026-12-22
 ---
 
 > [!summary] In short

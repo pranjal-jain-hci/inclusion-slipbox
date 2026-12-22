@@ -4,6 +4,8 @@ id: 202612201800
 type: map
 tags:
   - type/map
+created: 2026-12-20
+modified: 2026-12-20
 ---
 
 > [!summary] In short

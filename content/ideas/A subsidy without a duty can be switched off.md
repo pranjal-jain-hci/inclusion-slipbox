@@ -8,6 +8,8 @@ tags:
   - stage/problem
   - place/usa
   - place/global-north
+created: 2026-12-20
+modified: 2026-12-20
 ---
 
 > [!summary] In short

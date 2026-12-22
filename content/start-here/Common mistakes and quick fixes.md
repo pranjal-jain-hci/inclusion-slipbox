@@ -4,6 +4,8 @@ id: 202612172207
 type: idea
 tags:
   - type/guide
+created: 2026-12-18
+modified: 2026-12-18
 ---
 
 > [!summary] In short

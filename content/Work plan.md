@@ -4,6 +4,8 @@ id: 202612201200
 type: map
 tags:
   - type/map
+created: 2026-12-20
+modified: 2026-12-22
 ---
 
 > [!summary] In short
@@ -210,6 +212,8 @@ Added 22 December 2026.
 | O2 | Fill the UK-01 to UK-35 literature notes, which are still stubs saying "to write" | next |
 | O3 | Read the full PDFs behind items 1 and 2 in [[Why these sources]] and upgrade those notes | next |
 | O4 | Audit existing pages against the design system before the next batch of figures | next |
+| O6 | Decide whether to merge or close dependabot PR 1, open since 18 December | next |
+| O7 | Confirm the CLAUDE_CODE_OAUTH_TOKEN secret exists, or remove the two Claude workflows that need it | next |
 | O5 | Decide whether the toolkit needs a coded prototype, or whether the site is the prototype | next |
 
 ## Pending decisions
@@ -225,6 +229,16 @@ These need Pranjal's answer before work continues on them.
 ## Log of what has been done
 
 Newest first. Each entry says what was produced and what it rests on.
+
+### 22 December 2026, twelfth session
+
+Checked GitHub for errors. All deploys since 18 December have passed; the three failures on 18 December were the lockfile and competing-workflow problems, already fixed.
+
+Found a real defect in the build log that nobody would have noticed from the site. Every page was showing the build date rather than its own. Quartz reads git dates through isomorphic-git, which cannot read a SHA-256 repository, and this repo is SHA-256 because that was needed to make the first push work. So the lookup failed silently on every page and fell back to the build time.
+
+Fixed by writing real created and modified dates into the frontmatter of all 120 notes, taken from git history, which the date plugin reads before git. Dates are now correct and no longer depend on isomorphic-git. Tested the newer isomorphic-git from the open dependency PR: it does not add SHA-256 support, so the frontmatter fix is the durable one.
+
+One open pull request remains, from dependabot on 18 December, bumping five dependencies. All patch or minor. Dependabot's config was removed, so no further PRs will appear.
 
 ### 22 December 2026, eleventh session
 

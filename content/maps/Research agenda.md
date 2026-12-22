@@ -6,6 +6,8 @@ tags:
   - type/map
   - discipline/hci
   - stage/needed
+created: 2026-12-19
+modified: 2026-12-20
 ---
 
 > [!summary] In short

@@ -5,6 +5,8 @@ type: method
 tags:
   - type/method
   - discipline/method
+created: 2026-12-22
+modified: 2026-12-22
 ---
 
 > [!summary] In short
