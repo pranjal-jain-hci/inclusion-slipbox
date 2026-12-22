@@ -230,6 +230,18 @@ These need Pranjal's answer before work continues on them.
 
 Newest first. Each entry says what was produced and what it rests on.
 
+### 22 December 2026, thirteenth session
+
+Checked the references page by actually looking at it, which should have happened when it was first rewritten rather than two days later.
+
+The restructuring had not worked. Quartz wraps every block element in its own div, so the selectors written as h4 plus p never matched a single entry. Titles were not bold, our notes were not grey, and the raw URLs were the loudest thing on the page, set large and bold while the titles sat at body weight. The structure was right and none of the styling was reaching it.
+
+Rewritten against Quartz's real markup using the el-h4 and el-p wrappers. There are now four levels: the R marker small and quiet, the title leading in bold, the citation line neutral and smaller, the URL small and clearly a link, and our note in grey.
+
+Also corrected a false affordance: the citation line had been set in the site's blue, which reads as a link and is not one.
+
+Lesson recorded: a CSS change is not done until it has been seen rendered.
+
 ### 22 December 2026, twelfth session
 
 Checked GitHub for errors. All deploys since 18 December have passed; the three failures on 18 December were the lockfile and competing-workflow problems, already fixed.
