@@ -21,10 +21,10 @@ modified: 2026-12-18
 
 ## Evidence
 
-- [[literature note]]
+- `[[` then the literature note this came from
 
 ## Links
 
-- [[map note]]
+- `[[` then the map note this belongs under
 
 </details>

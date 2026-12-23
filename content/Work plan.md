@@ -230,6 +230,16 @@ These need Pranjal's answer before work continues on them.
 
 Newest first. Each entry says what was produced and what it rests on.
 
+### 23 December 2026, sixteenth session
+
+Cleared the last three link-check warnings, two of which were real and had been dismissed as false positives.
+
+The template at `templates/Permanent note.md` carried `[[literature note]]` and `[[map note]]` as placeholder text. Obsidian treats those as live links, so clicking one offers to create an empty note called "literature note", and every permanent note made from the template inherited both. Rewritten as syntax rather than links.
+
+The third was a genuine false positive, and the fault was in the checker: it did not skip inline code, so it flagged a `[[` that is already inside backticks and renders as text. The checker now strips fenced blocks and inline code, and lives in the repository at `scripts/linkcheck.py` rather than in a sandbox, so it can be run by anyone and exits non-zero on a break.
+
+Link check is now clean at zero, which means the next warning will mean something.
+
 ### 23 December 2026, fifteenth session
 
 Merged the two overlapping country pages, which had been flagged since 20 December.
