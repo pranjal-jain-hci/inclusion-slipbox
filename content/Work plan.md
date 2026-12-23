@@ -230,6 +230,18 @@ These need Pranjal's answer before work continues on them.
 
 Newest first. Each entry says what was produced and what it rests on.
 
+### 23 December 2026, seventeenth session
+
+Set the vault up so somebody other than its author can use it.
+
+Added [[Open this first]] at the vault root: what this is, the three things to do first, a table saying what belongs in each folder, the five rules that are not negotiable, and how the main pages fit together. It is deliberately for an editor opening Obsidian, not for a reader of the site, which is what the home page is for. Named to avoid colliding with the start-here folder's URL.
+
+Turned on Obsidian's bookmarks and committed a shared set, so every editor opens to the same spine: a numbered reading order, then three groups for reference, the argument and the method, then the templates and private folders. Because `.obsidian` is tracked, Fabio and Nervo get this without setting anything up.
+
+Fixed a config fault that would have bitten the first person to paste an image. The vault pointed attachments at a folder called `attachments` that does not exist, while every figure lives in `assets`. Pasting would have silently created a second figure folder. Now pointed at `assets`.
+
+Left `newFileLocation` pointing at `private/` as it was, because drafting in an unpublished folder and moving the note when it is ready is the right default on a vault that publishes itself. [[Open this first]] now explains that rather than leaving it to be discovered.
+
 ### 23 December 2026, sixteenth session
 
 Cleared the last three link-check warnings, two of which were real and had been dismissed as false positives.
