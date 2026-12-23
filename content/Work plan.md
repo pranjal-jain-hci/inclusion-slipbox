@@ -230,6 +230,14 @@ These need Pranjal's answer before work continues on them.
 
 Newest first. Each entry says what was produced and what it rests on.
 
+### 23 December 2026, eighteenth session
+
+Found two faults by pulling the repository onto the laptop, which is the first time anyone has set it up as a second working copy. Both would have hit Fabio on his first day.
+
+**1,550 build-cache files were tracked in git**, 28 MB of them, under `quartz/.quartz-cache`. They are regenerated on every build, so every editor who builds the site produces a different set, and the first time two people built independently they would have hit a merge conflict in files nobody wrote and nobody can read. Added to .gitignore and untracked. They stay on disk and keep working as a cache; they just stop being shared.
+
+**A stray vault config was appearing at the repository root.** Obsidian recreates `.obsidian` wherever the vault is opened, so opening the repository root rather than `content/` produces a second config that would get committed and indexes `quartz/` and `node_modules` as if they were notes. The root path is now ignored, while `content/.obsidian`, which is the real shared config, stays tracked.
+
 ### 23 December 2026, seventeenth session
 
 Set the vault up so somebody other than its author can use it.

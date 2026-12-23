@@ -7,3 +7,10 @@ content/private/*
 !content/private/README.md
 quartz.lock.json
 .quartz/
+
+# Build cache: regenerated on every build, never shared
+quartz/.quartz-cache/
+
+# A stray vault config at the repo root means someone opened the wrong
+# folder as their vault. The vault is content/, whose .obsidian IS tracked.
+/.obsidian/
