@@ -14,4 +14,6 @@ quartz/.quartz-cache/
 # Obsidian works from either the repo root or content/. Both configs are
 # tracked so every editor gets the same setup. Only per-machine layout is not.
 /.obsidian/workspace*.json
+/.obsidian/appearance.json
 content/.obsidian/workspace*.json
+content/.obsidian/appearance.json
