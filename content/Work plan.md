@@ -230,6 +230,16 @@ These need Pranjal's answer before work continues on them.
 
 Newest first. Each entry says what was produced and what it rests on.
 
+### 23 December 2026, nineteenth session
+
+Made the vault work from wherever it is opened, rather than asking anyone to open the right folder.
+
+Obsidian was open on the repository root, which showed `quartz/`, `node_modules/` and `public/` alongside the notes. Rather than treat that as user error, the root is now a configured vault in its own right: the site machinery is hidden from the file tree, templates, daily notes and the Zettelkasten prefixer point at their paths under `content/`, and the same bookmarks appear. `content/` remains a valid vault too, with its own config. Either works, with no setup.
+
+Both configs are tracked so Fabio and Nervo get them automatically. Only the per-machine window layout is ignored.
+
+Rewrote the README, which still described the old scope of Italy, India and a Global North and South comparison, parked since 19 December. It now points a newcomer at [[Open this first]], states the publish-on-push behaviour plainly, and carries the build and link-check commands.
+
 ### 23 December 2026, eighteenth session
 
 Found two faults by pulling the repository onto the laptop, which is the first time anyone has set it up as a second working copy. Both would have hit Fabio on his first day.

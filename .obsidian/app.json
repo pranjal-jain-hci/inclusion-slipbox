@@ -1,0 +1,19 @@
+{
+  "newFileLocation": "folder",
+  "newFileFolderPath": "content/private",
+  "attachmentFolderPath": "content/assets",
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "userIgnoreFilters": [
+    "quartz/",
+    "node_modules/",
+    "public/",
+    "plugins/",
+    "exports/",
+    "scripts/",
+    ".github/",
+    ".changeset/",
+    ".quartz/"
+  ],
+  "showUnsupportedFiles": false
+}

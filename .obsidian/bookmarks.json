@@ -1,0 +1,107 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "path": "content/Open this first.md",
+      "title": "1. Open this first"
+    },
+    {
+      "type": "file",
+      "path": "content/start-here/How to make a note.md",
+      "title": "2. How to make a note"
+    },
+    {
+      "type": "file",
+      "path": "content/Work plan.md",
+      "title": "3. Work plan, what is next"
+    },
+    {
+      "type": "file",
+      "path": "content/start-here/Decisions so far.md",
+      "title": "4. Decisions so far"
+    },
+    {
+      "type": "group",
+      "title": "Reference",
+      "items": [
+        {
+          "type": "file",
+          "path": "content/maps/References.md",
+          "title": "References"
+        },
+        {
+          "type": "file",
+          "path": "content/Verification status.md",
+          "title": "Verification status"
+        },
+        {
+          "type": "file",
+          "path": "content/maps/Figures, tables and instruments.md",
+          "title": "Figures and instruments"
+        },
+        {
+          "type": "file",
+          "path": "content/start-here/Design system.md",
+          "title": "Design system"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "title": "The argument",
+      "items": [
+        {
+          "type": "file",
+          "path": "content/maps/The MDLS framework.md",
+          "title": "The MDLS framework"
+        },
+        {
+          "type": "file",
+          "path": "content/maps/The user-usage model.md",
+          "title": "The user-usage model"
+        },
+        {
+          "type": "file",
+          "path": "content/maps/What other countries have tried.md",
+          "title": "What other countries have tried"
+        },
+        {
+          "type": "file",
+          "path": "content/maps/Decisions Wales still has to take.md",
+          "title": "Decisions Wales still has to take"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "title": "Method",
+      "items": [
+        {
+          "type": "file",
+          "path": "content/start-here/How we analyse.md",
+          "title": "How we analyse"
+        },
+        {
+          "type": "file",
+          "path": "content/start-here/Positionality.md",
+          "title": "Positionality"
+        },
+        {
+          "type": "file",
+          "path": "content/maps/Research agenda.md",
+          "title": "Research agenda"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "path": "content/templates",
+      "title": "Templates"
+    },
+    {
+      "type": "folder",
+      "path": "content/private",
+      "title": "Private drafts, not published"
+    }
+  ]
+}

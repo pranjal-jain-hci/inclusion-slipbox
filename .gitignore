@@ -11,6 +11,7 @@ quartz.lock.json
 # Build cache: regenerated on every build, never shared
 quartz/.quartz-cache/
 
-# A stray vault config at the repo root means someone opened the wrong
-# folder as their vault. The vault is content/, whose .obsidian IS tracked.
-/.obsidian/
+# Obsidian works from either the repo root or content/. Both configs are
+# tracked so every editor gets the same setup. Only per-machine layout is not.
+/.obsidian/workspace*.json
+content/.obsidian/workspace*.json
