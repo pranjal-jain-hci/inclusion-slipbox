@@ -230,6 +230,18 @@ These need Pranjal's answer before work continues on them.
 
 Newest first. Each entry says what was produced and what it rests on.
 
+### 23 December 2026, twentieth session
+
+Solved the OneDrive and git conflict without moving the vault, now that the reason for OneDrive is clear: the vault has to open on any machine with OneDrive access.
+
+Git allows `.git` to be a text file pointing elsewhere. The 31 MB of git internals moved to `~/Development/inclusion-slipbox.git`, outside OneDrive, and the vault now holds a 61-byte pointer file in their place. The notes still sync everywhere and open in Obsidian. OneDrive no longer touches a single git object.
+
+The failure this prevents is not hypothetical. A `git pull` had already failed that morning with `cannot open .git/FETCH_HEAD: Operation not permitted`, which is OneDrive holding a git file mid-write. It succeeded on retry and the repository was intact, but it happened within twenty minutes of setup, on a quiet repository with one user.
+
+Two things found while testing. The pointer resolves on the Mac but not from the cloud session, which sees different paths, so git work from here now passes `--git-dir` and `--work-tree` explicitly. And the laptop can fetch but cannot push, having no GitHub credentials, so pushing continues to happen from the cloud session.
+
+Documented in the README, because a `.git` file where a folder is expected looks broken to anyone who has not seen the pattern.
+
 ### 23 December 2026, nineteenth session
 
 Made the vault work from wherever it is opened, rather than asking anyone to open the right folder.

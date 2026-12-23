@@ -28,6 +28,24 @@ review gate, so draft in `content/private/`, which is ignored by git and never p
 The site is built with [Quartz](https://github.com/jackyzha0/quartz), a full copy of which lives in
 this repository. You do not need to touch it to write notes.
 
+## Where this lives, and why `.git` is a file
+
+The vault sits in OneDrive so it can be opened on any machine with OneDrive access. Git's internals
+do **not** sit in OneDrive, because OneDrive syncing a live `.git` folder can corrupt it.
+
+So `.git` here is a one-line text file pointing at the real git directory:
+
+```
+gitdir: /Users/pranjaljain/Development/inclusion-slipbox.git
+```
+
+Notes sync through OneDrive and open anywhere. Git runs only on the machine that holds that
+directory. Nothing else changes: `git status`, `commit` and `push` work normally from the vault
+on that machine.
+
+On another machine the pointer will not resolve, and that is expected. The notes still open in
+Obsidian, which is the point. To work with git there, clone the repository separately from GitHub.
+
 ## Working on it
 
 ```bash
