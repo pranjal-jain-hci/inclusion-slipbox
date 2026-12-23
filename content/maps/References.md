@@ -201,6 +201,112 @@ https://irpp.org/research-studies/conquering-the-next-frontier-in-bridging-the-d
 
 Canada's Connecting Families, its voluntary basis, its 85,000 household reach, and the Auditor General's finding on missing indicators.
 
+## Carried over from the earlier country page
+
+These nine were listed as prose on an earlier version of [[What other countries have tried]] and had no numbers. They were given numbers on 23 December 2026 when the two country pages were merged. Status: to be reviewed. They have not been checked to the standard the rest of this list meets.
+
+#### R43
+
+Telecom Regulatory Policy CRTC 2016-496
+
+Canadian Radio-television and Telecommunications Commission · 2016 · Retrieved December 2026
+
+https://crtc.gc.ca/eng/archive/2016/2016-496.pdf
+
+Establishes Canada's universal service objective: access to voice and broadband internet on fixed and mobile networks in urban, rural and remote areas, with speed and data targets attached.
+
+We use it as the clearest example of a binding supply-side duty, which is what MDLS lacks. See [[What other countries have tried]].
+
+#### R44
+
+Canadian Telecommunications Market Report 2026
+
+Canadian Radio-television and Telecommunications Commission · 2026 · Retrieved December 2026
+
+https://crtc.gc.ca/eng/publications/reports/policymonitoring/2026/ctmr.htm
+
+Source for the figure that more than 96 per cent of Canadian dwellings have access to fixed internet meeting or exceeding the universal service target.
+
+#### R45
+
+Digitalisation in Italy: evidence from a new regional index
+
+Banca d'Italia · Questioni di Economia e Finanza, 2021 · Retrieved December 2026
+
+https://www.bancaditalia.it/pubblicazioni/qef/2021-0662/index.html
+
+A regional digitalisation index finding the Centre North to South gap driven mainly by digital skills and internet usage rather than infrastructure.
+
+Used to support [[Regional gaps exist without infrastructure gaps]].
+
+#### R46
+
+Generative AI practices, literacy and divides in the Italian context
+
+arXiv preprint · 2025 · Retrieved December 2026
+
+https://arxiv.org/pdf/2512.03671
+
+Finds that older users, already the least digitally literate, show the highest reliance on generative AI for retrieving factual information while being least equipped to evaluate its outputs.
+
+The only evidence we have found bearing directly on the AI question in [[Why we ask who gets online]]. A single study on one country. Suggestive, not settled. A preprint, so not peer reviewed.
+
+#### R47
+
+National Family Health Survey convergence analysis, India
+
+International Journal of Environmental Research and Public Health, MDPI · Retrieved December 2026
+
+https://www.mdpi.com/1660-4601/23/10/1327
+
+Source for the gap between smartphone ownership and internet use among women in India, and the urban and rural split.
+
+The distinction between owning a device and using the internet is the cheapest transferable idea on [[What other countries have tried]].
+
+#### R48
+
+India's digital divide has shifted from access to agency
+
+India Data Insights · Retrieved December 2026
+
+https://indiadatainsights.com/indias-digital-divide-has-shifted-from-access-to-agency/
+
+Analysis arguing the question is no longer whether someone can get online but whose device they use and what they are permitted to do with it.
+
+Supports [[Proxy and shared use is invisible in statistics]]. A commentary site rather than a primary source, which is why it is marked to be reviewed.
+
+#### R49
+
+Raising the bar for internet access: introducing Meaningful Connectivity
+
+Alliance for Affordable Internet · 2020 · Retrieved December 2026
+
+https://adi.a4ai.org/raising-the-bar-for-internet-access-introducing-meaningful-connectivity/
+
+Proposes Meaningful Connectivity as a replacement for the binary online or offline indicator: daily use, an appropriate device, enough data and a fast connection, all four together. Also sets the affordability line of entry level broadband at no more than 2 per cent of average monthly income.
+
+The affordability target is the one number MDLS lacks and could be tested against Welsh incomes.
+
+#### R50
+
+Universal and Meaningful Connectivity
+
+International Telecommunication Union · 2022 · Retrieved December 2026
+
+https://www.itu.int/itu-d/sites/connect2recover/universal-and-meaningful-connectivity/
+
+The ITU's adoption of the broader frame, made a priority in the Kigali Declaration, with a project running to 2027.
+
+#### R51
+
+Digital Decade 2025 country report: Italy
+
+European Commission · 2025 · Retrieved December 2026
+
+https://digital-strategy.ec.europa.eu/en/factpages/italy-2025-digital-decade-country-report
+
+Source for Italy ranking 23rd of 27 EU member states on basic digital skills, and for the comparison between the Italian and European figures.
+
 ## Scotland and Ireland
 
 #### R18

@@ -37,7 +37,7 @@ Health inclusion. Appointments, prescriptions and advice have moved online too, 
 
 The UK, and Wales in particular. That is the whole scope for now.
 
-Italy, India, and the comparison between the Global North and the Global South are parked as country studies. We do look outward for measurement practice Wales could adopt, which is gathered in [[What other countries do]].
+Italy, India, and the comparison between the Global North and the Global South are parked as country studies. We do look outward for measurement practice Wales could adopt, which is gathered in [[What other countries have tried]].
 
 ## Who it is for
 

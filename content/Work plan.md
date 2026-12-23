@@ -40,7 +40,7 @@ Status of every claim is recorded in [[Verification status]]. The order below is
 | A0b | Rebuild the Swansea passages on WIMD figures read directly, and decide whether the contrast is Castle, Townhill or Penderry | next, first |
 | A1 | Read the MDLS 2025 full report beyond the first section. Only the opening has been read | next |
 | A2 | Read the MDLS report for households with children in full | next |
-| A3 | Turn the eight international sources in [[What other countries have tried]] into literature notes | next |
+| A3 | Turn the eighteen international sources in [[What other countries have tried]] into literature notes | next |
 | A4 | Turn the five warm expert references in [[Research agenda]] into literature notes | next |
 | A5 | Check UK-34 Digital Youth Index and UK-35 DWP research. Both notes say details to check | next |
 | A8 | Open the Auditor General of Canada report for the Connecting Families finding | next |
@@ -196,7 +196,7 @@ Things asked for earlier that were missed or left half done.
 
 | # | Task | Status |
 | --- | --- | --- |
-| N1 | Merge [[What other countries do]] and [[What other countries have tried]], which overlap. Both now carry a warning | next |
+| N1 | Merge the two overlapping country pages. Done 23 December 2026: merged into [[What other countries have tried]], nine unnumbered sources given numbers R43 to R51, the older page deleted and its links redirected | done |
 | N2 | AI page. Closed 20 December 2026: Pranjal decided not to write one. AI stays mentioned where relevant | done |
 | N3 | The financial and health inclusion lens. Financial half now anchored in our own COMPASS work [[References#r42|42]] on [[Repair and social inclusion]]. Health half still unwritten | in progress |
 | N4 | Fill the standing record in [[Dyfatty Junction, the record]] from what is already known | waiting on Pranjal |
@@ -229,6 +229,20 @@ These need Pranjal's answer before work continues on them.
 ## Log of what has been done
 
 Newest first. Each entry says what was produced and what it rests on.
+
+### 23 December 2026, fifteenth session
+
+Merged the two overlapping country pages, which had been flagged since 20 December.
+
+The framing I gave this task was wrong. I had described it as reconciling two sets of verified citations. In fact one page carried nine numbered references and the other carried its sources as a prose list from before we adopted ACM numbering. Neither page was simply better than the other, and neither could be dropped.
+
+Checked what each held that the other did not. The older page had Canada's 2016 universal service objective, which is the binding supply duty and the single clearest answer to the question MDLS leaves open; the Alliance for Affordable Internet and ITU work on meaningful connectivity, including the affordability line of 2 per cent of monthly income; India's separation of device ownership from internet use; the Banca d'Italia regional index; the Italian generative AI study; and the score-versus-line comparison. None of that was in the newer page. The newer page had the detail on Italy's facilitation points, India's Common Service Centres, the United States timeline and Canada's Connecting Families scheme.
+
+The merged page keeps all of it. Canada now reads properly for the first time: a binding duty on supply that took coverage past 96 per cent, and a voluntary unsubsidised scheme on affordability that reached 85,000 households out of three million who need it. Those are two different policies and the contrast is the lesson.
+
+Nine sources became R43 to R51, each with a note and marked to be reviewed, because they have not been checked to the standard the rest of the list meets. Two are weak and now say so: a commentary site and an unreviewed preprint.
+
+Verified every one of the eighteen citations on the merged page resolves to a numbered entry. Redirected five inbound links, deleted the old page, removed a duplicate index entry, and corrected the task that after redirection read "merge X and X".
 
 ### 22 December 2026, fourteenth session
 

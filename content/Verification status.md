@@ -75,6 +75,12 @@ All Swansea WIMD 2025 figures. From Swansea Council's WIMD 2025 briefing note, r
 
 One caution carried onto the pages: the council's own briefing note says WIMD 2025 outputs are not directly comparable with 2019, while the same document compares them. We report both the comparison and the caution.
 
+### To be reviewed
+
+References R43 to R51, carried over on 23 December 2026 from the earlier country page, which listed its sources as prose rather than numbered entries. They have notes and numbers but have not been checked to the standard the rest of the list meets.
+
+Two are weaker than the others and are flagged on their own entries. R48 is a commentary site rather than a primary source. R46 is an arXiv preprint, so not peer reviewed, and is a single study on one country.
+
 ### Reported only, not safe to cite
 
 India's Common Service Centre counts and PMGDISHA certification numbers. From a secondary account and an institute report seen in search results. [[References#r14|14]]

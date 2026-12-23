@@ -106,7 +106,7 @@ For households with children, digital safety came out as a key component, which 
 
 What the picture is for is the question at the bottom of it: how do you improve the soil? Four of the five answers are somebody else's to act on. The fifth is ours, and it is set out in [[Research agenda]].
 
-Other countries have tried some of these answers already. See [[What other countries do]].
+Other countries have tried some of these answers already. See [[What other countries have tried]].
 
 ## Citing this page
 

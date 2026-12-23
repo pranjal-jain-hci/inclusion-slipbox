@@ -93,7 +93,7 @@ The soil, in the terms of the tree on [[The MDLS framework]], is improved by RQ5
 
 ## Has anyone done this elsewhere
 
-No. Seven countries were checked, and none measures supported or proxy use against a threshold standard at household level. India comes closest by separating device ownership from internet use, which makes shared access visible. See [[What other countries do]].
+No. Seven countries were checked, and none measures supported or proxy use against a threshold standard at household level. India comes closest by separating device ownership from internet use, which makes shared access visible. See [[What other countries have tried]].
 
 ## What other countries already know
 

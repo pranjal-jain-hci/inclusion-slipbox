@@ -29,14 +29,13 @@ modified: 2026-12-22
 ## Learning from elsewhere
 
 - [[Scotland and Ireland]] the closest comparators to Wales
-- [[What other countries have tried]] Australia, New Zealand, Italy, India, the US and Canada
 
 ## Where we are going
 
 - [[Research agenda]] the hypothesis and the five questions
 - [[What does a minimum digital life mean here]] the card sort study
 - [[Figures, tables and instruments]] how to cite anything here
-- [[What other countries do]] what Wales can adopt from seven other places
+- [[What other countries have tried]] Australia, New Zealand, Italy, India, the US, Canada and the Global South, and what Wales can take from each
 
 ## By question
 
